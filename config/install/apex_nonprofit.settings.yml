@@ -1,0 +1,24 @@
+# APEX Nonprofit theme settings.
+#
+# This file lives in config/install/, not config/optional/: core installs only
+# config entities from config/optional, so simple config there would never be
+# installed. The block.block.*.yml files stay in config/optional because they
+# are entities that depend on this theme.
+#
+# Declare every key this theme needs here. A key that is left out resolves to
+# the global default or NULL, never to apex_theme.settings.
+
+features:
+  comment_user_picture: true
+  comment_user_verification: true
+  favicon: true
+  logo: true
+  name: true
+  node_user_picture: true
+  slogan: true
+
+logo:
+  use_default: true
+
+favicon:
+  use_default: true
