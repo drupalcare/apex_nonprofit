@@ -23,7 +23,14 @@
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
-    gap: var(--apex-px20);
+    gap: 0 var(--apex-px24);
+    padding-inline: 0;
+  }
+
+  /* Each social link is a 44px line with 8px between icon and name, as in the mockup. */
+  .hx-sc-social-links .apex-social__link {
+    gap: var(--apex-px8);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
   }
 
   .hx-sc-social-links .apex-social__icon {
@@ -35,15 +42,22 @@
     text-decoration-line: underline;
   }
 
-  /* The help menu: two columns of 44px lines, labels underlined, as in the mockup. */
+  /* The help menu: one column of 44px lines, labels underlined, as in the mockup. */
   .hx-sc-menu-block-nav-help .apex-menu__menubar {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0 var(--apex-px24);
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hx-sc-menu-block-nav-help .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     text-decoration-line: underline;
+  }
+
+  /* Footer columns 5fr, 5fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 3fr);
+      column-gap: var(--apex-px48);
+    }
   }
 }
