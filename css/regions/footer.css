@@ -1,0 +1,49 @@
+/**
+ * @file
+ * APEX Nonprofit: the footer columns (headings, menus, social links), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/nonprofit/v001/home.html.
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Nonprofit's own look; APEX has no setting for the footer
+ * heading style or a menu shown as a column. The column widths are the APEX setting
+ * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
+ * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
+ * in Paragraphs Bundles replaces them).
+ */
+
+@layer apex.subtheme {
+  /* Column headings: the heading font at the APEX lg text size (20px at desktop) bold, 12px above the lines, as in the mockup. */
+  :where(.hx-sc-footer-block-block-nonprofit-footer-need, .hx-sc-menu-block-nav-help, .hx-sc-footer-block-block-nonprofit-footer-office) h2 {
+    margin: 0 0 var(--apex-px12);
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+  }
+
+  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    justify-content: flex-start;
+    gap: var(--apex-px20);
+  }
+
+  .hx-sc-social-links .apex-social__icon {
+    inline-size: calc(var(--apex-px24) + var(--apex-px4));
+    block-size: calc(var(--apex-px24) + var(--apex-px4));
+  }
+
+  .hx-sc-social-links .apex-social__label {
+    text-decoration-line: underline;
+  }
+
+  /* The help menu: two columns of 44px lines, labels underlined, as in the mockup. */
+  .hx-sc-menu-block-nav-help .apex-menu__menubar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 var(--apex-px24);
+  }
+
+  .hx-sc-menu-block-nav-help .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    text-decoration-line: underline;
+  }
+}

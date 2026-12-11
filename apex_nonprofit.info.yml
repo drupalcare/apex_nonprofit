@@ -1,3 +1,4 @@
+# cspell:ignore offcanvas
 name: 'APEX Nonprofit'
 type: theme
 description: 'Sub-theme of APEX Theme for nonprofit organizations.'
@@ -11,6 +12,7 @@ php: 8.3
 
 libraries:
   - apex_nonprofit/global
+  - apex_nonprofit/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not
 # inherit regions from a base theme.

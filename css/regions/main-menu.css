@@ -1,0 +1,27 @@
+/**
+ * @file
+ * APEX Nonprofit: the main menu, layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/nonprofit/v001/home.html.
+ * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight or the underline.
+ */
+
+@layer apex.subtheme {
+  /* 24px between labels: 8px gap plus APEX's own 8px label padding on each side, as in the mockup. */
+  .hx-sc-main-menu {
+    --apex-menu-toggler-size: var(--apex-px24);
+    --apex-menu-toggler-icon-size: var(--apex-px16);
+  }
+
+  .hx-sc-main-menu .apex-menu__menubar {
+    gap: var(--apex-px8);
+  }
+
+  /* Semibold labels and an underline on the current page (mockup 3px; 2px, a token, CSS-36). */
+  .hx-sc-main-menu .apex-menu__link {
+    border-width: 0 0 var(--apex-px2);
+    border-style: solid;
+    font-weight: var(--apex-font-semibold);
+  }
+}

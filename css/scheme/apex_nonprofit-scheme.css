@@ -1,0 +1,23 @@
+/**
+ * @file
+ * APEX Nonprofit: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_nonprofit/scheme library.
+ */
+
+/* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
+.hx-sc-site-logo .apex-branding__logo-svg {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* Main menu underline (css/regions/main-menu.css sets its width): none, and the
+   header region's heading color on the current page, as the mockup draws it. */
+.hx-sc-main-menu :where(.apex-menu__link) {
+  border-color: transparent;
+}
+
+.hx-sc-main-menu [aria-current="page"],
+.hx-sc-main-menu :where(.is-active > .apex-menu__link) {
+  border-color: transparent transparent var(--r-heading);
+}
