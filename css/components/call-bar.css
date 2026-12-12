@@ -1,0 +1,83 @@
+/**
+ * @file
+ * APEX Nonprofit: the help call bar on phones, layout and type only.
+ *
+ * js/call-bar.js adds the bar below the main breakpoint and toggles
+ * .apex-nonprofit-has-call-bar on <html> while it shows. Colors are not here:
+ * they belong in css/scheme/apex_nonprofit-scheme.css (CSS-87, CSS-98).
+ * Bar height: a 44px link (WCAG 2.5.5 target) plus 8px above and below, plus
+ * the phone's bottom safe area; the page and APEX's back-to-top button move up
+ * by the same amount so the bar covers no content and no control.
+ */
+
+@layer apex.subtheme {
+  .apex-nonprofit-call-bar {
+    position: fixed;
+    z-index: var(--apex-z-sticky);
+    display: flex;
+    justify-content: center;
+    animation: apex-nonprofit-call-bar-in var(--apex-duration-normal) var(--apex-ease-out);
+    border-block-start: var(--apex-px2) solid;
+    inset-block-end: 0;
+    inset-inline: 0;
+    padding-block: var(--apex-px8) calc(var(--apex-px8) + env(safe-area-inset-bottom, 0px));
+    padding-inline: var(--apex-px16);
+  }
+
+  .apex-nonprofit-call-bar[hidden] {
+    display: none;
+  }
+
+  .apex-nonprofit-call-bar__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    inline-size: 100%;
+    padding-inline: var(--apex-px16);
+    border-radius: var(--apex-radius-md);
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+    text-decoration-line: none;
+  }
+
+  /* While the bar shows: the end of the page and any focused element stay above it. */
+  .apex-nonprofit-has-call-bar {
+    scroll-padding-block-end: calc(var(--apex-px32) + var(--apex-px12) + var(--apex-px16) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .apex-nonprofit-has-call-bar body {
+    padding-block-end: calc(var(--apex-px32) + var(--apex-px12) + var(--apex-px16) + env(safe-area-inset-bottom, 0px));
+  }
+
+  .apex-nonprofit-has-call-bar .apex-back-to-top {
+    inset-block-end: calc(var(--apex-back-to-top-margin-vertical) + var(--apex-px32) + var(--apex-px12) + var(--apex-px16) + env(safe-area-inset-bottom, 0px));
+  }
+
+  @keyframes apex-nonprofit-call-bar-in {
+    from {
+      transform: translateY(100%);
+    }
+
+    to {
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .apex-nonprofit-call-bar {
+      animation: none;
+    }
+  }
+
+  @media print {
+    .apex-nonprofit-call-bar {
+      display: none;
+    }
+
+    .apex-nonprofit-has-call-bar body {
+      padding-block-end: 0;
+    }
+  }
+}

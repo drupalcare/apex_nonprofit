@@ -18,3 +18,27 @@ scheme:
       css/scheme/apex_nonprofit-scheme.css: {}
   dependencies:
     - apex_nonprofit/global
+
+# Help call bar on phones (feature NP1).
+call_bar:
+  css:
+    component:
+      css/components/call-bar.css: {}
+  js:
+    js/call-bar.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_nonprofit/global
+
+# Listen to this page, read aloud by the browser (feature NP2).
+listen:
+  css:
+    component:
+      css/components/listen.css: {}
+  js:
+    js/listen.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - apex_nonprofit/global

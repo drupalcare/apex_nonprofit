@@ -12,6 +12,8 @@ php: 8.3
 
 libraries:
   - apex_nonprofit/global
+  - apex_nonprofit/listen
+  - apex_nonprofit/call_bar
   - apex_nonprofit/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not

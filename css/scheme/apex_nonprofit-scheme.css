@@ -34,3 +34,20 @@
   background-color: color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
   box-shadow: 0 0 0 100vmax color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
 }
+
+/* Help call bar (css/components/call-bar.css sets its layout): page ground with a top rule, the link as a button. */
+.apex-nonprofit-call-bar {
+  border-block-start-color: var(--r-border);
+  background-color: var(--r-background);
+}
+
+.apex-nonprofit-call-bar__link {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.apex-nonprofit-call-bar__link:hover,
+.apex-nonprofit-call-bar__link:focus-visible {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
