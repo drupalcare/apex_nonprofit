@@ -34,4 +34,41 @@
     font-family: var(--apex-font-heading, inherit);
     font-weight: var(--apex-font-bold);
   }
+
+  /* As in the mockup: the help line as a band across the top, then one 80px bar with the logo on the left and the main menu on the right. Placed by grid lines, because APEX's header preset orders the logo first. */
+  .apex-header__inner:has(> .hx-sc-header-block) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 0 var(--apex-px16);
+  }
+
+  .apex-header__inner > :where(.apex-skip-target) {
+    grid-area: 1 / 1;
+  }
+
+  /* The help band runs the full window width behind the centered text. */
+  .hx-sc-header-block {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    padding-block: var(--apex-px8);
+    clip-path: inset(0 -100vmax);
+  }
+
+  .hx-sc-header-block :where(p) {
+    margin: 0;
+  }
+
+  .hx-sc-site-logo {
+    grid-row: 2;
+    grid-column: 1;
+    min-block-size: calc(var(--apex-px48) + var(--apex-px32));
+  }
+
+  .apex-header__inner > .hx-sc-main-menu {
+    grid-row: 2;
+    grid-column: 2;
+    justify-self: end;
+    margin-inline-start: 0;
+  }
 }

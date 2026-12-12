@@ -21,3 +21,16 @@
 .hx-sc-main-menu :where(.is-active > .apex-menu__link) {
   border-color: transparent transparent var(--r-heading);
 }
+
+/* The help band: a light tint of the scheme's secondary color with dark ink, as
+   the mockup's sand band (css/regions/header.css sets its layout). The tint
+   runs past the container edges through a spread shadow. */
+.hx-sc-header-block {
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-link: var(--apex-scheme-ink-dark);
+  --r-link-hover: var(--apex-scheme-ink-dark);
+
+  color: var(--r-text);
+  background-color: color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
+  box-shadow: 0 0 0 100vmax color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
+}

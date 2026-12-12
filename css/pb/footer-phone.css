@@ -1,0 +1,17 @@
+/**
+ * @file
+ * APEX Nonprofit: the Food Helpline number in the footer, large and bold.
+ *
+ * The number is a link in a Paragraphs Bundles text paragraph whose text
+ * format keeps no class on links, and Paragraphs Bundles styles its links
+ * outside any cascade layer, so this override lives here, also outside a
+ * layer, naming the PB class (CSS-88 exception).
+ * Source: mockups/view/nonprofit/v001/home.html (.np-phone, 28px bold).
+ */
+
+.hx-sc-footer-block-block-nonprofit-footer-need .paragraphs-bundles p a[href^="tel:"] {
+  text-decoration-line: none;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: var(--apex-text-2xl);
+  font-weight: var(--apex-font-bold);
+}
