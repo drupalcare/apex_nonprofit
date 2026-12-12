@@ -22,6 +22,20 @@
   border-color: transparent transparent var(--r-heading);
 }
 
+/* "Ways to Give" button (css/regions/main-menu.css sets its shape): the scheme's button roles, in the
+   same states as the other buttons; set after the underline rules above so they do not draw on it. */
+.hx-sc-main-menu .hx-sc-menu-give {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-menu-give:is(:hover, :focus-visible) {
+  color: var(--r-button-text-hover);
+  border-color: var(--r-button-background-hover);
+  background-color: var(--r-button-background-hover);
+}
+
 /* The help band: a light tint of the scheme's secondary color with dark ink, as
    the mockup's sand band (css/regions/header.css sets its layout). The tint
    runs past the container edges through a spread shadow. */

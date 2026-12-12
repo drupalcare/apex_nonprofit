@@ -24,4 +24,16 @@
     border-style: solid;
     font-weight: var(--apex-font-semibold);
   }
+
+  /* "Ways to Give" as a filled pill at the end of the row, as in the mockup. The class hx-sc-menu-give is set on that menu link by the lead's script (menu-link-class.php); until it is set this rule matches nothing. 48px high, 2px border, full-round ends, bold. */
+  .hx-sc-main-menu .hx-sc-menu-give {
+    min-block-size: var(--apex-px48);
+    padding-block: var(--apex-px4);
+    padding-inline: calc(var(--apex-px24) - var(--apex-px2));
+    border-width: var(--apex-px2);
+    border-style: solid;
+    border-radius: var(--apex-px48);
+    font-weight: var(--apex-font-bold);
+    text-decoration-line: none;
+  }
 }

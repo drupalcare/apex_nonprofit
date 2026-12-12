@@ -42,10 +42,11 @@
     text-decoration-line: underline;
   }
 
-  /* The help menu: one column of 44px lines, labels underlined, as in the mockup. */
+  /* The help menu: two equal columns of 44px lines with 24px between them, labels underlined, as in the mockup (.np-links, 1fr 1fr). */
   .hx-sc-menu-block-nav-help .apex-menu__menubar {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--apex-px24);
   }
 
   .hx-sc-menu-block-nav-help .apex-menu__link {
