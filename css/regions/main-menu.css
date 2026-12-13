@@ -18,6 +18,12 @@
     gap: var(--apex-px8);
   }
 
+  /* Menu icons 22px, as in the mockup (.np-nav svg). Each link's icon carries its own inline width (16px, from the menu link), so the box size is set here directly. */
+  .hx-sc-main-menu .apex-menu__icon {
+    inline-size: calc(var(--apex-px20) + var(--apex-px2));
+    block-size: calc(var(--apex-px20) + var(--apex-px2));
+  }
+
   /* Semibold labels and an underline on the current page (mockup 3px; 2px, a token, CSS-36). */
   .hx-sc-main-menu .apex-menu__link {
     border-width: 0 0 var(--apex-px2);

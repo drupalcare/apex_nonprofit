@@ -1,8 +1,9 @@
+/* cspell:ignore unlayered */
 /**
  * @file
  * APEX Nonprofit: the demo notice in the highlight region (an alert holding an accordion).
  *
- * Colours: only the highlight region's own --r-* variables (website rule CSS-98).
+ * Colors: only the highlight region's own --r-* variables (website rule CSS-98).
  * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
  * In css/pb/ because it overrides Paragraphs Bundles' own unlayered styles
  * (website rule CSS-88); every selector names a Paragraphs Bundles class.
@@ -14,7 +15,7 @@
   background-color: var(--r-background);
 }
 
-/* Paragraphs Bundles colours its inner text with --pb-tx; nested bundles inherit it. */
+/* Paragraphs Bundles colors its inner text with --pb-tx; nested bundles inherit it. */
 .apex-highlight .paragraphs-bundles {
   --pb-tx: var(--r-text);
 }
@@ -31,11 +32,19 @@
   display: none;
 }
 
+/* The notice bar is 38px high as in the mockup: a 36px summary line at 16px/600 plus the 2px rule; the pattern's own 2 to 6px above and below goes. */
+.apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
+  padding-block: 0;
+}
+
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button {
-  padding-block: 4px;
+  min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+  padding-block: 0;
   color: var(--r-heading);
   background-color: transparent;
+  font-size: var(--apex-px16);
   font-weight: 600;
+  line-height: 1.15;
 }
 
 /* Hover and focus change nothing but the text. */

@@ -1,7 +1,7 @@
 # cspell:ignore offcanvas
 name: 'APEX Nonprofit'
 type: theme
-description: 'Sub-theme of APEX Theme for nonprofit organizations.'
+description: 'Sub-theme of APEX Theme for nonprofit organizations. <a href="https://docs.flashwebcenter.com/apex-nonprofit">Documentation</a>, <a href="https://nonprofit.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

@@ -119,6 +119,27 @@
   color: var(--r-heading);
 }
 
+/* Round 5, stats band: the mockup's stats intro heading is the primary color like the other light bands (it measured #24332a); the
+   band ground is set in the scheme file. Same past-the-reset rule as above. */
+.hx-pg-home .hx-sc-prose-simple .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Round 5, lede paragraphs: the mockup gives them classes (.np-state, .np-lead) the package text format cannot carry, so the size
+   is set by position. Mockup home.html lines 114 and 149: intro column text 1.875rem (500, DM Sans) on a wide screen, story column
+   text 1.4375rem. Font family follows --apex-font-heading (needs checking: only if the heading font is DM Sans). */
+@media (min-width: 62rem) {
+  .hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p {
+    font-size: 1.875rem;
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  .hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner .field > p {
+    font-size: 1.4375rem;
+  }
+}
+
 /* Two columns read from the middle on a wide screen. */
 @media (min-width: 62rem) {
   :is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text) .pb-two-columns {

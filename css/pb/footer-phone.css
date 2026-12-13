@@ -15,3 +15,14 @@
   font-size: calc(var(--apex-px24) + var(--apex-px4));
   font-weight: var(--apex-font-bold);
 }
+
+/* The phone icon is 34px, the size of the 28px number's line, and sits centered beside it, as in the mockup. The paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so a fixed size is used. */
+.hx-sc-footer-block-block-nonprofit-footer-need .pb-icon .pb-content__full {
+  align-items: center;
+}
+
+.hx-sc-footer-block-block-nonprofit-footer-need .pb-svg,
+.hx-sc-footer-block-block-nonprofit-footer-need .pb-svg svg {
+  inline-size: calc(var(--apex-px32) + var(--apex-px2));
+  block-size: calc(var(--apex-px32) + var(--apex-px2));
+}

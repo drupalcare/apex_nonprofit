@@ -48,6 +48,13 @@
   }
 
   /* The help band runs the full window width behind the centered text. */
+  /* The mockup bar has no space above the help band or below the logo row (122px in all); APEX's header inner adds 12px each side. */
+  .apex-header__inner:has(> .hx-sc-header-block) {
+    padding-block: 0;
+    /* The mockup's page edge: 20px on a phone, 48px at 1440. */
+    padding-inline: clamp(1.25rem, 3.34vw, 3rem);
+  }
+
   .hx-sc-header-block {
     grid-row: 1;
     grid-column: 1 / -1;
@@ -57,6 +64,7 @@
 
   .hx-sc-header-block :where(p) {
     margin: 0;
+    font-size: 1.0625rem;
   }
 
   .hx-sc-site-logo {

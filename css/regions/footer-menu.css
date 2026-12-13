@@ -1,3 +1,4 @@
+/* cspell:ignore fmenu */
 /**
  * @file
  * APEX Nonprofit: the footer menu row (the nav_footer region), layout only.
@@ -7,13 +8,40 @@
  */
 
 @layer apex.subtheme {
-  /* One row from the left, 24px between links, labels underlined, as in the mockup. */
+  /* One row from the left, 28px between links and 4px between rows, labels underlined, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
-    gap: 0 var(--apex-px24);
+    gap: var(--apex-px4) calc(var(--apex-px24) + var(--apex-px4));
   }
 
+  /* No side padding on the links, 8px between icon and label, 22px icons, as in the mockup (.np-fmenu a: gap .5rem). */
+  .hx-sc-menu-block-footer-menu {
+    --apex-menu-padding-inline: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__icon {
+    inline-size: calc(var(--apex-px20) + var(--apex-px2));
+    block-size: calc(var(--apex-px20) + var(--apex-px2));
+    margin-inline-end: var(--apex-px8);
+  }
+
+  /* Footer regions keep the mockup's 18px text on a phone (body 1.125rem at every width); APEX's fluid base would give 15px. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
+  /* Regular weight, 44px lines, 16px above and below the row and a 1px rule on top (its color is in the scheme), as in the mockup (.np-fmenu, .np-fmenu a). */
   .hx-sc-menu-block-footer-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    padding-block: 0;
     text-decoration-line: underline;
+    font-weight: var(--apex-font-normal);
+  }
+
+  .apex-nav-footer__inner {
+    padding-block: var(--apex-px16);
+    border-block-start: 1px solid transparent;
   }
 }

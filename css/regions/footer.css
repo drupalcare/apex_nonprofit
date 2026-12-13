@@ -57,11 +57,38 @@
     text-decoration-line: underline;
   }
 
-  /* The copyright line starts at the left edge at 16px, as in the mockup (.np-copy). */
+  /* The copyright line starts at the left edge at 16px, links included, with 17.6px above and below, as in the mockup (.np-copy: padding-block 1.1rem, font-size 1rem). */
   .hx-sc-copyright,
-  .hx-sc-copyright :where(p) {
+  .hx-sc-copyright :where(p, a, span) {
     text-align: start;
     font-size: var(--apex-px16);
+  }
+
+  .apex-copyright__inner {
+    padding-block: calc(var(--apex-px16) * 1.1);
+  }
+
+  /* Footer text 18px (the mockup sets --apex-text-base to 1.125rem), no space around the slots, 56px above and 40px below the columns, paragraphs without their own margins, as in the mockup (.np-foot, padding-block 3.5rem 2.5rem). */
+  .apex-footer {
+    font-size: calc(var(--apex-px16) + var(--apex-px2));
+  }
+
+  .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  .apex-footer :where(p) {
+    margin-block: 0;
+  }
+
+  /* The vision line: 16px above it and semi-bold, as in the mockup (.np-vision). */
+  .hx-sc-footer-block-block-nonprofit-footer-need .pb-simple__inner p:last-child {
+    margin-block-start: var(--apex-px16);
+    font-weight: 600;
+  }
+
+  .apex-footer__inner.apex-grid {
+    padding-block: calc(var(--apex-px48) + var(--apex-px8)) calc(var(--apex-px32) + var(--apex-px8));
   }
 
   /* One column on phones (mockup max-width 30rem). */
@@ -76,6 +103,22 @@
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 3fr);
       column-gap: var(--apex-px48);
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it (mockup .np-copy wraps its two parts; the second is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }

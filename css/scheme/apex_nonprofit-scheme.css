@@ -1,3 +1,4 @@
+/* cspell:ignore vvjf */
 /**
  * @file
  * APEX Nonprofit: color declarations of the theme's own CSS (website rule CSS-87).
@@ -46,17 +47,22 @@
    runs past the container edges through a spread shadow. */
 .hx-sc-header-block {
   --r-text: var(--apex-scheme-ink-dark);
-  --r-link: var(--apex-scheme-ink-dark);
-  --r-link-hover: var(--apex-scheme-ink-dark);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 75%, var(--apex-scheme-ink-dark));
+  --r-link-hover: var(--r-link);
 
   color: var(--r-text);
-  background-color: color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
-  box-shadow: 0 0 0 100vmax color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
+  background-color: color-mix(in lab, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
+  box-shadow: 0 0 0 100vmax color-mix(in lab, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
 }
 
 /* Footer "Get involved" links sit on the footer ground, with no tile of their own, as in the mockup (css/regions/footer.css sets their layout). */
 .hx-sc-menu-block-nav-help .apex-menu__link {
   background-color: transparent;
+}
+
+/* Footer menu row: the top rule in the region's border color (css/regions/footer-menu.css sets its width). */
+.apex-nav-footer__inner {
+  border-block-start-color: var(--r-border);
 }
 
 /* Help call bar (css/components/call-bar.css sets its layout): page ground with a top rule, the link as a button. */
@@ -129,6 +135,26 @@
 
 .hx-sc-hero-left-panel .pb-hero__text-inner {
   color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+/* Round 5: the mockup's own tint #e9efe8 (its .np-g-tint; the mix above gives #e9efea), as a named role on the home page, and the stats band
+   (intro heading and figures) on it with the primary-color heading. */
+.hx-pg-home {
+  --hx-ground-tint: #e9efe8;
+}
+
+.hx-pg-home :is(.hx-sc-band-grid, .hx-sc-tabs-image-side, .hx-sc-prose-simple, .hx-sc-rows-vvjf-figures) {
+  --r-background: var(--hx-ground-tint);
+}
+
+.hx-sc-prose-simple {
+  --r-heading: var(--apex-scheme-primary);
+
+  background-color: var(--r-background);
+}
+
+.hx-sc-rows-vvjf-figures {
   background-color: var(--r-background);
 }
 
