@@ -22,6 +22,11 @@
   border-color: transparent transparent var(--r-heading);
 }
 
+/* Hover and keyboard focus draw the same underline as the current page, as the mockup does (.np-menu a:hover). Before the pill rules below, which must win. */
+.hx-sc-main-menu :where(.apex-menu__link):is(:hover, :focus-visible) {
+  border-color: transparent transparent currentColor;
+}
+
 /* "Ways to Give" button (css/regions/main-menu.css sets its shape): the scheme's button roles, in the
    same states as the other buttons; set after the underline rules above so they do not draw on it. */
 .hx-sc-main-menu .hx-sc-menu-give {
@@ -49,6 +54,11 @@
   box-shadow: 0 0 0 100vmax color-mix(in sRGB, var(--apex-scheme-secondary) 22%, var(--apex-scheme-ink-light));
 }
 
+/* Footer "Get involved" links sit on the footer ground, with no tile of their own, as in the mockup (css/regions/footer.css sets their layout). */
+.hx-sc-menu-block-nav-help .apex-menu__link {
+  background-color: transparent;
+}
+
 /* Help call bar (css/components/call-bar.css sets its layout): page ground with a top rule, the link as a button. */
 .apex-nonprofit-call-bar {
   border-block-start-color: var(--r-border);
@@ -64,4 +74,11 @@
 .apex-nonprofit-call-bar__link:focus-visible {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
+}
+
+/* The open phone menu drops under the header (css/regions/main-menu.css), so it carries the header's own ground. */
+@media (max-width: 74.9988rem) {
+  .hx-sc-main-menu .apex-menu__responsive {
+    background-color: var(--r-background);
+  }
 }

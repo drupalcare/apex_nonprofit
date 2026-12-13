@@ -12,12 +12,13 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX lg text size (20px at desktop) bold, 12px above the lines, as in the mockup. */
+  /* Column headings: the heading font at 22px (the mockup, fixed at every width) bold, 12px above the lines, as in the mockup. */
   :where(.hx-sc-footer-block-block-nonprofit-footer-need, .hx-sc-menu-block-nav-help, .hx-sc-footer-block-block-nonprofit-footer-office) h2 {
     margin: 0 0 var(--apex-px12);
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: calc(var(--apex-px20) + var(--apex-px2));
     font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-display);
   }
 
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
@@ -50,8 +51,24 @@
   }
 
   .hx-sc-menu-block-nav-help .apex-menu__link {
+    inline-size: fit-content;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    padding: 0;
     text-decoration-line: underline;
+  }
+
+  /* The copyright line starts at the left edge at 16px, as in the mockup (.np-copy). */
+  .hx-sc-copyright,
+  .hx-sc-copyright :where(p) {
+    text-align: start;
+    font-size: var(--apex-px16);
+  }
+
+  /* One column on phones (mockup max-width 30rem). */
+  @media (max-width: 30rem) {
+    .hx-sc-menu-block-nav-help .apex-menu__menubar {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 
   /* Footer columns 5fr, 5fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */

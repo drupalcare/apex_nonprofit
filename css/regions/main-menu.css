@@ -32,8 +32,59 @@
     padding-inline: calc(var(--apex-px24) - var(--apex-px2));
     border-width: var(--apex-px2);
     border-style: solid;
-    border-radius: var(--apex-px48);
+    border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-bold);
     text-decoration-line: none;
+  }
+
+  /* From APEX's 1200px fold: labels with no side padding, 20px between them (mockup 20.16px at 1440), 44px high lines, line height 1.5. The pill keeps its own padding above. */
+  @media (min-width: 75rem) {
+    .hx-sc-main-menu .apex-menu__menubar {
+      gap: var(--apex-px20);
+    }
+
+    .hx-sc-main-menu .apex-menu__link {
+      min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+      padding-block: 0;
+      padding-inline: 0;
+      line-height: var(--apex-leading-base);
+    }
+
+    .hx-sc-main-menu .hx-sc-menu-give {
+      padding-block: var(--apex-px4);
+      padding-inline: calc(var(--apex-px24) - var(--apex-px2));
+    }
+  }
+
+  /* Below the fold (APEX's 1200 menu breakpoint) the menu button stays in the header row, as in the mockup (91px
+   * "Menu"); the open list drops under the header at full width. APEX puts the whole
+   * nav on its own row (apex_menu breakpoints/standard/apex-menu-standard-1200.css:138) and stretches the button
+   * (apex_theme css/base/apex-svg-toggle.css:21). */
+  @media (max-width: 74.9988rem) {
+    .apex-header__inner {
+      position: relative;
+      z-index: var(--apex-z-dropdown);
+    }
+
+    .apex-header__inner > .hx-sc-main-menu {
+      position: static;
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__inner {
+      position: static;
+    }
+
+    .hx-sc-main-menu .apex-menu__mobile,
+    .hx-sc-main-menu .mobile-menubar-toggler-button {
+      inline-size: auto;
+    }
+
+    .hx-sc-main-menu .apex-menu__responsive {
+      position: absolute;
+      inset-block-start: 100%;
+      inset-inline: 0;
+      z-index: var(--apex-menu-z-base);
+    }
   }
 }

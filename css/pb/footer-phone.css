@@ -6,12 +6,12 @@
  * format keeps no class on links, and Paragraphs Bundles styles its links
  * outside any cascade layer, so this override lives here, also outside a
  * layer, naming the PB class (CSS-88 exception).
- * Source: mockups/view/nonprofit/v001/home.html (.np-phone, 28px bold).
+ * Source: mockups/view/nonprofit/v001/home.html (.np-phone, 28px bold, underlined as every link there).
  */
 
 .hx-sc-footer-block-block-nonprofit-footer-need .paragraphs-bundles p a[href^="tel:"] {
-  text-decoration-line: none;
+  text-decoration-line: underline;
   font-family: var(--apex-font-heading, inherit);
-  font-size: var(--apex-text-2xl);
+  font-size: calc(var(--apex-px24) + var(--apex-px4));
   font-weight: var(--apex-font-bold);
 }

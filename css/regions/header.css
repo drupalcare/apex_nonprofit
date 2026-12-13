@@ -71,4 +71,23 @@
     justify-self: end;
     margin-inline-start: 0;
   }
+
+  /* Phone widths (mockup max-width 30rem): site name 18px, logo 34px by 28px on a 6px tile, 8px before the name, as in the mockup. */
+  @media (max-width: 30rem) {
+    .hx-sc-site-logo .site-name {
+      font-size: calc(var(--apex-px16) + var(--apex-px2));
+    }
+
+    .hx-sc-site-logo .apex-branding__logo-svg {
+      padding: var(--apex-px6);
+    }
+
+    .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+      block-size: calc(var(--apex-px24) + var(--apex-px4));
+    }
+
+    .hx-sc-site-logo .apex-branding__wrapper {
+      gap: var(--apex-px8);
+    }
+  }
 }
