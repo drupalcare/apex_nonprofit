@@ -1,0 +1,178 @@
+/**
+ * @file
+ * APEX Nonprofit: the home page content sections, layout only (sections round 1).
+ *
+ * Source: mockups/view/nonprofit/v001/home.html, its .np-hero, .np-band and
+ * .np-closing rules and their @media blocks (62rem; the mockup's phone
+ * breakpoint is max-width 61.99rem). Colors are in css/scheme/apex_nonprofit-scheme.css (CSS-87).
+ * Outside any cascade layer because Paragraphs Bundles CSS sits outside any layer
+ * and resets links and buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99); selectors name the
+ * hx-sc section class, at most 0,2,0 (CSS-88). The mockup's literal lengths
+ * have no token in apex_theme (apex-variables.css:102-114 has only fixed
+ * 2 to 48px steps), so its own clamp() values are kept.
+ */
+
+/* Hero, left panel: the picture 35 to 44rem tall, the panel over its left side. */
+.hx-sc-hero-left-panel .hero-bundle-inner,
+.hx-sc-hero-left-panel .pb-u-image-full,
+.hx-sc-hero-left-panel .pb-svg,
+.hx-sc-hero-left-panel svg {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: clamp(35rem, 44vw, 44rem);
+}
+
+.hx-sc-hero-left-panel .pb-hero__text-inner {
+  align-content: center;
+  margin: 0;
+  transform: none;
+  border-radius: 0;
+  inset-block: 0;
+  inset-inline: 0 auto;
+  inline-size: calc(var(--apex-region-padding-inline) + 36rem);
+  max-inline-size: none;
+  block-size: 100%;
+  padding-block: var(--apex-px32);
+  padding-inline: var(--apex-region-padding-inline) var(--apex-px48);
+  gap: var(--apex-px20);
+}
+
+.hx-sc-hero-left-panel h1 {
+  margin: 0;
+  font-size: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+  line-height: 1.12;
+}
+
+.hx-sc-hero-left-panel .field > p:first-child {
+  font-size: 1.375rem;
+  line-height: 1.45;
+}
+
+.hx-sc-hero-left-panel .field > p:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--apex-px12);
+  margin-block-start: var(--apex-px24);
+}
+
+/* Bands: the section's own padding, no frame; the ground is the scheme's. */
+:is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text, .hx-sc-band-slideshow-pillar, .hx-sc-band-grid, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side) {
+  margin: 0;
+  padding: 0;
+}
+
+:is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text, .hx-sc-band-slideshow-pillar, .hx-sc-band-grid, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side) > .pb-ui-inner {
+  max-inline-size: none;
+  inline-size: 100%;
+  padding-block: clamp(3rem, 2rem + 4vw, 5.5rem);
+  padding-inline: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+/* Section headings: 46px at full width, 30px on a phone (clamp). */
+:is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-picture-text, .hx-sc-band-grid, .hx-sc-tabs-image-side) :where(h2) {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+  font-weight: 750;
+  line-height: 1.14;
+}
+
+/* Round 2: the PB patterns size their titles from --apex-text-* tokens (or a literal clamp),
+   so the token is set on the title itself. Beaten rules: pb-sl-two-col.css
+   `.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner) .pb-content__title` (xl),
+   the media-row variants (2xl), and pb-sl-hero.css `.paragraphs-bundles.pb-sl-hero .pb-hero__text-inner :is(h2, h3, .pb-content__title)` (2xl, 3xl). */
+:is(.hx-sc-hero-left-panel, .hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text) .pb-content__title {
+  --apex-text-xl: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+  --apex-text-2xl: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+  --apex-text-3xl: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+}
+
+.hx-sc-hero-left-panel .pb-content__title {
+  --apex-text-2xl: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+}
+
+/* Equal-strength selectors (CSS-88 exception): pb-pattern-link-directory.css and pb-pattern-simple-action-band.css set a literal clamp. */
+.hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-content__title,
+.hx-sc-band-image-background .paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band .pb-content__title {
+  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+  font-weight: 750;
+  line-height: 1.14;
+}
+
+/* Round 3, heading size: inside .pb-sl the h2 size comes from the nested rule
+   apex_patterns css/pb-sl-base.css:146-149 (--apex-text-2xl), and outside it from apex_theme
+   css/typography/apex-typography-base.css:166-167 (--apex-h2-font-size, layer apex.tokens). Both are set on the title itself,
+   so quotes and body text in the section keep their tokens. Beaten: the 35px tabs title. */
+:is(.hx-sc-tabs-image-side, .hx-sc-band-grid, .hx-sc-band-slideshow-pillar, .hx-sc-features-two-columns-layout) .pb-content__title {
+  --apex-h2-font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+  --apex-text-2xl: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
+}
+
+/* Round 3, heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121
+   (`.paragraphs-bundles .pb-ui-inner :where(h1..h6) { color: inherit }`, 0,2,0, no layer) makes the heading take the text color;
+   the scheme's :where() rule has no weight against it. Only the four light bands whose heading is the primary color
+   (--r-heading is set to it in the scheme file); the other sections already measure right and stay untouched. */
+.hx-pg-home :is(.hx-sc-band-slideshow-pillar, .hx-sc-band-grid, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side) .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Two columns read from the middle on a wide screen. */
+@media (min-width: 62rem) {
+  :is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text) .pb-two-columns {
+    align-items: center;
+  }
+
+  .hx-sc-features-two-columns-layout .pb-two-columns {
+    gap: var(--apex-px48);
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Closing band: a message and its button on the left, its drawing on the right. */
+.hx-sc-band-image-background {
+  overflow: hidden;
+}
+
+.hx-sc-band-image-background > .pb-ui-inner {
+  background: none;
+}
+
+@media (min-width: 62rem) {
+  .hx-sc-band-image-background > .pb-ui-inner {
+    display: grid;
+    align-content: center;
+    min-block-size: clamp(18rem, 22vw, 30rem);
+    padding-block: var(--apex-px48);
+  }
+}
+
+/* Phone: the picture first, then the panel on the full width. */
+@media (max-width: 61.99rem) {
+  .hx-sc-hero-left-panel .hero-bundle-inner {
+    display: flex;
+    overflow: visible;
+    flex-direction: column;
+    block-size: auto;
+  }
+
+  .hx-sc-hero-left-panel :is(.pb-u-image-full, .pb-svg),
+  .hx-sc-hero-left-panel svg {
+    block-size: clamp(15rem, 50vw, 24rem);
+    min-block-size: 0;
+  }
+
+  .hx-sc-hero-left-panel .pb-hero__text-inner {
+    position: static;
+    inline-size: 100%;
+    block-size: auto;
+    padding-block: var(--apex-px32) var(--apex-px48);
+    padding-inline: var(--apex-region-padding-inline);
+  }
+
+  .hx-sc-band-image-background > .pb-ui-inner {
+    padding-block-end: calc(45vw + var(--apex-px24));
+  }
+}

@@ -82,3 +82,56 @@
     background-color: var(--r-background);
   }
 }
+
+/* Home page content sections (css/pb/sections.css sets their layout). Grounds as in the mockup: .np-hero and .np-g-green
+   the scheme's primary with light ink, .np-closing its secondary, .np-g-tint a 10% tint of the primary
+   (mockup #e9efe8; this mix gives #e9efea). The ground runs past the container edges through a spread shadow. */
+.hx-sc-hero-left-panel,
+.hx-sc-features-two-columns-picture-text,
+.hx-sc-band-image-background,
+.hx-sc-band-grid,
+.hx-sc-tabs-image-side {
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+.hx-sc-hero-left-panel,
+.hx-sc-features-two-columns-picture-text {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+}
+
+.hx-sc-band-image-background {
+  --r-background: var(--apex-scheme-secondary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+}
+
+.hx-sc-band-grid,
+.hx-sc-tabs-image-side {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-primary) 10%, var(--apex-scheme-ink-light));
+}
+
+/* Light bands: the heading is the scheme's primary, as the mockup's #29612d (css/pb/sections.css applies it past the PB reset). */
+.hx-sc-band-slideshow-pillar,
+.hx-sc-band-grid,
+.hx-sc-features-two-columns-layout,
+.hx-sc-tabs-image-side {
+  --r-heading: var(--apex-scheme-primary);
+}
+
+.hx-sc-hero-left-panel .pb-hero__text-inner {
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+:is(.hx-sc-hero-left-panel, .hx-sc-features-two-columns-picture-text, .hx-sc-band-image-background, .hx-sc-band-grid, .hx-sc-tabs-image-side) :where(h1, h2) {
+  color: var(--r-heading);
+}
