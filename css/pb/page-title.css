@@ -1,0 +1,63 @@
+/**
+ * @file
+ * APEX Nonprofit: the page heading (h1) of inner pages built from Paragraphs Bundles sections, drawn as in the mockup.
+ *
+ * Source: the approved mockup, mockups/view/nonprofit/v001: `h1, h2, h3` weight 750 on a 1.14 line;
+ * `#content .np-hero h1` (location, person: 2.1rem to 3.25rem, 1.12 line), `#content .np-lede h1` (contact), `#content .np-essay h1` (news article, the
+ * same size), `#content .np-cap h1` (news list: 3rem to 5rem), `#content .np-mist h1` (ways to give: 2.6rem to 4.75rem)
+ * and the system pages' `.sys h1.sys__title` (2.1rem to 3.2rem, 1.1 line, the same on all 12 sites).
+ * Outside any cascade layer: apex_patterns and the Paragraphs Bundles hero patterns set these titles outside any layer
+ * (css/pb-sl-two-col.css up to 0,6,0; the hero pattern files), so a layered rule loses. Each selector names
+ * `.paragraphs-bundles` and the pattern's class (CSS-88 exception for css/pb/).
+ */
+
+/* Location and person heads (text beside a picture, two columns). */
+.apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--hero-text :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
+  margin: 0;
+  font-size: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+  font-weight: 750;
+  line-height: 1.12;
+}
+
+/* Location and person heads: mockup location.html and person.html (the only two pages built on the hero-text columns
+   there, `#content .np-face h1`), which set no weight, so the 700 of the heading face, on a 1.15 line, 1rem under it. */
+:is(.page-node-type-apex-location, .page-node-type-apex-person) .apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--hero-text :is(h1.pb-content__title.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
+  margin: 0 0 1rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Lede heads (contact and other plain pages): mockup `#content .np-lede h1`. */
+.paragraphs-bundles.pb-sl.hx-sc-intro-simple-lede h1.pb-content__title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+  font-weight: 750;
+}
+
+/* News article head (Essay pattern placed in the hero region, where APEX scales every h1). */
+.paragraphs-bundles.pb-sl.pb-sl-text--essay h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.3rem + 2.3vw, 3.25rem);
+  font-weight: 750;
+  line-height: 1.06;
+}
+
+/* News list head (Capsule hero): mockup news-list.html `#content .np-cap h1`, set only from 62rem up; below that the
+   pattern's own size stays (32px at 390). */
+@media (min-width: 62rem) {
+  .apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-capsule .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+    font-size: clamp(3rem, 5vw, 5rem);
+  }
+}
+
+/* Ways to give head (Mist hero). */
+.apex-main .paragraphs-bundles.pb-hero.hx-sc-hero-mist .pb-hero__text-inner h1.pb-content__title.pb-content__title {
+  margin-block: 0 1rem;
+  font-size: clamp(2.6rem, 5vw, 4.75rem);
+  font-weight: 750;
+}
+
+/* The system pages (page not found, site map). */
+:is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
+  font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
+  line-height: 1.1;
+}
