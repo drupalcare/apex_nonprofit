@@ -35,4 +35,24 @@
       display: none;
     }
   }
+
+  /* Desktop: the control sits at the end of the breadcrumb row (on the opening picture where a page has no breadcrumb), so the first section starts at the top as in the mockup. */
+  @media (min-width: 62rem) {
+    .apex-main__slot--content {
+      position: relative;
+    }
+
+    .apex-nonprofit-listen {
+      position: absolute;
+      z-index: 2;
+      inset-block-start: 0;
+      inset-inline-end: 0;
+      margin: 0;
+    }
+
+    .apex-page:has(.apex-breadcrumb) .apex-nonprofit-listen {
+      inset-block-start: -44px;
+      inset-inline-end: clamp(1.25rem, 4vw, 3rem);
+    }
+  }
 }

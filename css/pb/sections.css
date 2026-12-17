@@ -57,6 +57,43 @@
   margin-block-start: var(--apex-px24);
 }
 
+/* Round 6, hero height: the mockup's .np-hero has no band padding (hero 634px, text panel fills it). Winning rule beaten:
+   apex_patterns css/pb-sl-base.css `.paragraphs-bundles.pb-sl { padding-block: var(--pb-sl-band) }` (0,2,0, 54px each side). */
+.hx-pg-home .paragraphs-bundles.pb-sl.hx-sc-hero-left-panel {
+  padding-block: 0;
+}
+
+/* Round 6, bands: the same rule wins over the `padding: 0` below on every pb-sl band (54px each side on top of the inner 88px);
+   the mockup's .np-band has only its own padding. Page-scoped, 0,4,0. */
+.hx-pg-home .paragraphs-bundles.pb-sl:is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text, .hx-sc-band-slideshow-pillar, .hx-sc-band-grid, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side) {
+  padding-block: 0;
+}
+
+/* Round 7, "the number going the wrong way" band (+91 at 1440): the mockup's text column has no card padding and a 16px heading gap.
+   Winning rules beaten: apex_patterns pb-sl-two-col `:where(.pb-sl-two-col .pb-simple__inner...) padding: var(--apex-space-l)` (36px) and
+   `.paragraphs-bundles.pb-sl-two-col :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *)` gap xs + h2 margin-block 0 (0,4,0). */
+.hx-pg-home .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-picture-text :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) {
+  padding: 0;
+  gap: 0;
+}
+
+.hx-pg-home .paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-picture-text :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) h2 {
+  margin-block: 0 var(--apex-px16);
+}
+
+/* Round 7, "check our numbers" tabs (+408 at 1440): the mockup shows the open panel as two columns, picture 5fr and text 4fr, gap 2rem,
+   panel padding 2rem, centred (mockup home.html:139 `.pb-tabs__panel[aria-hidden=false]`). Built panel was one column (picture 563px tall,
+   text below). Only the open panel, so hidden panels stay hidden. Desktop only, as the mockup (home.html:139): on a phone the panel stays one column. */
+@media (min-width: 62rem) {
+  .hx-pg-home .paragraphs-bundles.hx-sc-tabs-image-side .pb-tabs__panel:not([hidden], [aria-hidden="true"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+  }
+}
+
 /* Bands: the section's own padding, no frame; the ground is the scheme's. */
 :is(.hx-sc-features-two-columns-media-row-reverse, .hx-sc-features-two-columns-story-carousel, .hx-sc-features-two-columns-picture-text, .hx-sc-band-slideshow-pillar, .hx-sc-band-grid, .hx-sc-features-two-columns-layout, .hx-sc-tabs-image-side) {
   margin: 0;
@@ -196,4 +233,2442 @@
   .hx-sc-band-image-background > .pb-ui-inner {
     padding-block-end: calc(45vw + var(--apex-px24));
   }
+}
+
+/* Phone type scale: the mockup fixes --apex-text-xs/base at 1rem/1.125rem and uses its own clamps for lg..4xl (module-css/apex-tokens.css:44-48);
+   the theme's fluid scale gives 14.6px body text at 390. At 1440 both reach 18px, so this is phone only (home.html:64, 114, 119, 134, 141). */
+@media (max-width: 61.99rem) {
+  .hx-pg-home main .paragraphs-bundles:not(.hx-sc-hero-left-panel) {
+    --apex-text-xs: 1rem;
+    --apex-text-base: 1.125rem;
+    --apex-text-lg: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+    --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+    --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+    --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
+    --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
+  }
+
+  .hx-pg-home .paragraphs-bundles .pb-simple__inner p {
+    font-size: 1.1875rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles blockquote p {
+    font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .hx-pg-home .paragraphs-bundles p.np-state {
+    font-size: clamp(1.3rem, 1.1rem + 0.9vw, 1.75rem);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__inner h3 {
+    font-size: 1.375rem;
+  }
+
+  /* News and events link lists: the mockup lifts the directory rows to 18px text, 16px labels, 20px links and drops the 8px side padding (home.html:143, 214-216); pb-pattern-link-directory.css wins at 0,5,0 without these. */
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section {
+    padding-inline: 0;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section > :first-child:not(:last-child) {
+    letter-spacing: 0;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section:not(:last-child) a {
+    font-size: 1.25rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-content__title {
+    line-height: 1.25;
+  }
+
+  /* The mockup's link field sits 20px under its label on a phone (measured 54px offset vs 34px built). */
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section > :nth-child(2) {
+    margin-block-start: 1.25rem;
+  }
+
+  /* Meet Denise (home.html:108, 118-119, 134-135): pb-sl-two-col.css wins at 0,5,0 on p size and h2 margin, so these carry 0,5,1 or more. */
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-simple__inner .pb-content__title {
+    margin-block-end: 1rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-simple__inner blockquote {
+    padding-block: 0;
+    padding-inline: 1.25rem 0;
+    margin-block: 0 1rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-simple__inner blockquote p {
+    font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+    line-height: 1.3;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-simple__inner .apex-field > p {
+    margin-block: 0;
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-simple__inner .apex-field > p + p {
+    margin-block-start: 1rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-content__full > .apex-field:last-child {
+    margin-block-start: 1.25rem;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-col-left .pb-content__full > .apex-field:last-child a {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__inner h3 {
+    margin: 1rem 4.5rem 0.25rem 1.5rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__desc,
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__desc .apex-field p {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__desc {
+    margin: 0 4.5rem 1.25rem 1.5rem;
+  }
+
+  .hx-pg-home .paragraphs-bundles.pb-sl-two-col--story-carousel .pb-carousel .pb-image__desc .apex-field p {
+    margin-block: 0;
+  }
+
+  /* Three ways: the paragraph's own generated rule (#pb-3d-flip-box-N .pb-3d-flip-box__scene, height 400px) is an id rule a class cannot beat; the mockup shortens the scene to 340px on a phone (home.html:174). max-block-size wins over height. */
+  .hx-pg-home .hx-sc-band-grid .pb-3d-flip-box__scene {
+    max-block-size: 340px;
+  }
+
+  /* News and events (home.html:211-212, 59): drawing margin 24, title margin 16, no link padding, second column 32 lower on a phone. Winning built rules: pb-sl-two-col.css; these are one class deeper. */
+  .hx-pg-home .hx-sc-features-two-columns-layout .pb-layout-col__content > .paragraphs-bundles.pb-image {
+    margin-block-end: 1.5rem;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link__inner {
+    padding-block: 0;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link__inner .pb-content__title {
+    margin-block-end: 1rem;
+  }
+
+  .hx-pg-home .hx-sc-features-two-columns-layout .pb-two-columns > .pb-col-right {
+    margin-block-start: 2rem;
+  }
+}
+
+/* Site map: the mockup puts the nine contents lists in `.sys-map` (columns: 3 19rem, gap 3rem, lists never split, list heading 1.25rem with .5rem below, 2rem under each list, no gutter inside the lists, the gutter on the box, link text 1.125rem, row padding .75rem). The built page has no wrapper, so the node content is the column box (page class repeated: PB nests the gutter rules under .page-node-type-pb-content) (it takes the gutter the lists give up) and the page head spans all columns. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  padding-block-start: clamp(1.5rem, 1rem + 2vw, 3rem);
+  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
+  padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 90rem) / 2));
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap .node__content {
+    columns: 3 19rem;
+    column-gap: 3rem;
+  }
+
+  .hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text {
+    column-span: all;
+  }
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro {
+  margin: 0 0 calc(clamp(1.6rem, 1.4815rem + 0.5926vw, 2rem) + clamp(1.5rem, 1rem + 1.5vw, 2.5rem));
+  padding: calc(clamp(1.6rem, 1.4815rem + 0.5926vw, 2rem) + 1px) 0 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .pb-content__title {
+  margin-block-end: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.pb-sl-text--intro.hx-sc-intro-simple-intro .pb-content__full,
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.pb-sl-text--intro.hx-sc-intro-simple-intro .field--name-pb-content-body {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .pb-content__full {
+  row-gap: clamp(0.6rem, 0.5556rem + 0.2222vw, 0.75rem);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .field--name-pb-content-body {
+  margin-block-start: 0;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__full {
+  columns: auto;
+  padding-inline: 0;
+  font-size: 1.0625rem;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section {
+  column-gap: clamp(0.8rem, 0.7407rem + 0.2963vw, 1rem);
+  padding-block: clamp(0.6rem, 0.5556rem + 0.2222vw, 0.75rem);
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section::before {
+  font-size: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section a {
+  gap: clamp(0.4rem, 0.3704rem + 0.1481vw, 0.5rem);
+  font-size: 1.125rem;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__full {
+    padding-inline: clamp(1.2rem, 1.1111rem + 0.4444vw, 1.5rem);
+  }
+}
+
+/* Search results (round 9): the mockup's `.sys-rows` list. Each result is one row, padding-block 1.25rem, a 1px --r-border line under it, title (and the address) on the left third, snippet on the right (2fr / 3fr from 48rem), about 94px tall. Built rows were the full card image (681px) or a 33px title above a stack of field output. Scoped to the search page body class (path /search is the apex_search view). */
+.page-view-apex-search .view-apex-search {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The mockup puts the search form first and the "N results" line under it; the view prints the line first. */
+.page-view-apex-search .view-apex-search .view-filters {
+  order: -1;
+}
+
+.page-view-apex-search .view-apex-search .view-content {
+  margin-block-start: 1rem;
+  border-block-start: 1px solid var(--r-border);
+}
+
+.page-view-apex-search .view-apex-search .view-content .apex-search-result {
+  margin: 0;
+  border-block-end: 1px solid var(--r-border);
+  font-size: 1.0625rem; /* the mockup's .sys type size */
+  padding-block: 1.25rem;
+  padding-inline: 0;
+}
+
+/* PB Content result: title left, excerpt right. */
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.25rem 2.5rem;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__header {
+  margin: 0;
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) h3.node__title {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__title a {
+  color: var(--r-link);
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .apex-search-result__excerpt {
+  margin: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page h3.apex-listing__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+/* Landing-page result: the featured image becomes the same 4rem thumbnail as a card result. */
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media {
+  min-block-size: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .node--type-apex-landing-page .apex-field--media img {
+  display: block;
+  inline-size: 4rem;
+  block-size: 4rem;
+  object-fit: cover;
+}
+
+/* Card result (apex_* content): a small square thumbnail, then the same title / summary pair. */
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 0.25rem 1.5rem;
+}
+
+/* Only a result that has a thumbnail gets the 4rem column; an FAQ card has none and its body would be squeezed into it. */
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct:has(> .apex-ct__media) {
+  grid-template-columns: 4rem minmax(0, 1fr);
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media {
+  inline-size: 4rem;
+  margin: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__media img {
+  display: block;
+  inline-size: 4rem;
+  block-size: 4rem;
+  object-fit: cover;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
+  display: grid;
+  gap: 0.25rem 2.5rem;
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__summary {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .page-view-apex-search .view-apex-search .apex-search-result :is(.node--type-pb-content, .node--type-apex-landing-page) .node__content {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .page-view-apex-search .view-apex-search .apex-search-result .apex-ct .apex-ct__body {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+  }
+}
+
+/* "Try these instead": the mockup's `.sys` links are a single column, each link a 50px row. */
+.page-view-apex-search .pb-sl-links--quick .pb-content__full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* The mockup's search form is 78px: label, 6px gap, 48px field, with the button level with the field; the built form carried 17px above the button and 16px below. */
+.page-view-apex-search .view-apex-search .view-filters .form-actions {
+  padding-block-start: 0;
+}
+
+.page-view-apex-search .view-apex-search .view-filters .views-exposed-form {
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
+  margin: clamp(1.5rem, 1rem + 1.5vw, 2.5rem) 0 0; /* the mockup's .sys grid gap above the results line */
+}
+
+/* The mockup's "N results" line is body size, and its page-head band has no bottom padding (the section grid gap does the spacing). */
+.page-view-apex-search .view-apex-search .view-header .apex-search-summary {
+  font-size: 1.0625rem;
+  line-height: inherit;
+}
+
+.page-view-apex-search .hx-sc-intro-block-above-search .paragraphs-bundles.pb-sl-text--intro {
+  padding-block-end: 0;
+}
+
+/* Round 15d (page match): contact page. The mockup is a 1fr 2fr pair (l4-l8, 16px gap) in a band with 88px (48px on phones) block padding. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .paragraphs-bundles.pb-sl-two-col--sticky-aside {
+  padding-block: 48px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .paragraphs-bundles.pb-sl-two-col--sticky-aside {
+    padding-block: 88px;
+  }
+
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-two-columns.pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}
+
+/* Left stack: the two text blocks are 20px under the previous block, no side or bottom padding; headings 26px with 16px under them. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner {
+  padding: 20px 0 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner h2 {
+  margin: 0 0 16px;
+  font-size: 1.625rem;
+}
+
+/* Right column: the form block and its demo note sit flush, with no panel padding of their own. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-layout-col__content {
+  gap: 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-simple__inner {
+  padding: 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right h2 {
+  margin: 0 0 16px;
+  font-size: 1.9rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right h2 {
+    font-size: 2.75rem;
+  }
+}
+
+/* Form fields: 52px inputs, 20px between fields (the mockup's form rhythm). */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .form-item {
+  margin-block: 20px 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right :is(input, select):not([type="checkbox"], [type="radio"], [type="submit"]) {
+  min-block-size: 52px;
+}
+
+/* Phone type scale: the mockup holds the base at 1.125rem; the built fluid scale gives 15px at 390. */
+@media (max-width: 61.99rem) {
+  .hx-pg-contact.hx-pg-contact main {
+    --apex-text-xs: 1rem;
+    --apex-text-2xs: 1rem;
+    --apex-text-base: 1.125rem;
+  }
+}
+
+/* Round 15d, second block: the left text blocks (19px body, 16px between paragraphs, the helpline number at 2rem) and the form's textarea, button and note. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner p {
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner p + p {
+  margin-block-start: 16px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner a[href^="tel:"] {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right textarea {
+  min-block-size: 224px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .form-actions {
+  margin-block: 20px 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right :is(.button, button, [type="submit"]) {
+  min-block-size: 48px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-simple__inner p {
+  margin: 16px 0 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-contact.hx-pg-contact main {
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* Round 15d, third block: the mockup's left text blocks keep 16px under their last line. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner {
+  padding-block-end: 16px;
+}
+
+/* Phone text size (round 17): below the desktop breakpoint the mockups set body text to 18px, while APEX's fluid
+   --apex-text-base gives about 14px at 390 and the patterns read either that token or 1em. Setting both on main fixes
+   each kind; the header and footer keep their own sizes. Page rules above still win. Measured 2026-12-15 on all pages. */
+@media (max-width: 61.99rem) {
+  main {
+    --apex-text-base: 1.125rem;
+
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* Round 17, every page but home (which has its own rules): the tabs panel is picture and text side by side, the figures grid fills the page width with
+   210px cards, and the tabs band carries no bottom padding, as in the mockup. */
+@media (min-width: 62rem) {
+  .node.node:not(.hx-pg-home) .pb-sl-tabs--image .pb-tabs__panel:not([aria-hidden="true"]) {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 32px;
+    align-items: center;
+    padding-block: 32px;
+    padding-inline: 32px;
+  }
+
+  .node.node:not(.hx-pg-home) .hx-sc-tabs-image-side {
+    padding-block-end: 0;
+  }
+
+  .node.node:not(.hx-pg-home) .hx-sc-rows-vvjf-figures vvjf-flipbox {
+    inline-size: 100%;
+    max-inline-size: none;
+    padding-inline: 0;
+    padding-block: 32px 88px;
+  }
+
+  /* The figures heading sits on one row with its line of text, 88px below the tabs band, as the mockup's .np-head. */
+  .node.node:not(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-figures) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0.5rem 3rem;
+    padding-block-start: 88px;
+  }
+
+  .node.node:not(.hx-pg-home) .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-figures) .pb-content__full > h2 {
+    margin: 0;
+    inline-size: auto;
+  }
+
+  .node.node:not(.hx-pg-home) .pb-sl-tabs--image .pb-tabs__panel :is(.pb-image, .pb-image__inner, .pb-image__wrapper) {
+    block-size: auto;
+    min-block-size: 0;
+  }
+
+  .node.node:not(.hx-pg-home) .hx-sc-rows-vvjf-figures .flipbox-inner {
+    grid-template-rows: repeat(2, 210px);
+  }
+
+  .node.node:not(.hx-pg-home) .hx-sc-rows-vvjf-figures .flipbox-item {
+    block-size: auto;
+  }
+}
+
+/* Round 18, ways-to-give: the "Before you give" heading sits on one row with its line, 88px below the band above, and the accordion fills the page
+   width with the mockup's 32px / 48px / 88px padding, as the mockup's .np-head and .vvja-pattern. */
+@media (min-width: 62rem) {
+  .hx-pg-landing-ways-to-give.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0.5rem 3rem;
+    padding-block-start: 88px;
+  }
+
+  .hx-pg-landing-ways-to-give.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) .pb-content__full > h2 {
+    margin: 0;
+    inline-size: auto;
+  }
+
+  .hx-pg-landing-ways-to-give.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) .pb-content__full p {
+    margin: 0;
+  }
+
+  .hx-pg-landing-ways-to-give.node .hx-sc-rows-vvja-faq vvja-accordion {
+    padding-block: 32px 88px;
+    padding-inline: 0;
+  }
+
+  .hx-pg-landing-ways-to-give.node .hx-sc-rows-vvja-faq .vvja-inner {
+    padding-inline: 0;
+  }
+}
+
+/* Round 18, events-list: the "Coming up" heading sits on one row with its line, 88px below the hero, on the mockup's 249 ground;
+   the supper band has the mockup's sage ground and one 88px padding (not the .pb-sl 54px on top), its columns centred;
+   the tabs band has the mockup's 249 ground (the scheme gave it the sage). */
+@media (min-width: 62rem) {
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda),
+  .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda,
+  .hx-pg-listing-events.node .paragraphs-bundles.hx-sc-tabs-image-side {
+    background-color: rgb(249, 249, 249);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0.5rem 3rem;
+    padding-block-start: 88px;
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full > h2 {
+    margin: 0;
+    inline-size: auto;
+    color: rgb(41, 97, 45);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full p {
+    margin: 0;
+  }
+
+  .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda vvja-accordion {
+    padding-block: 32px 88px;
+    padding-inline: 0;
+  }
+
+  .hx-pg-listing-events.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-story-carousel {
+    padding-block: 0;
+    background-color: rgb(233, 239, 232);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-features-two-columns-story-carousel .pb-two-columns {
+    align-items: center;
+  }
+}
+
+/* Shared look (round 19): VVJ patterns use this theme's fonts, as the mockups do; their own stacks are a system serif
+   for titles and the system font for text. */
+.apex-page .vvj-pattern.vvj-pattern.vvj-pattern {
+  --vvj-font-display: var(--apex-font-heading), var(--apex-font-heading-fallback, sans-serif);
+  --vvj-font-ui: var(--apex-font-global);
+
+  font-family: var(--apex-font-global);
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .vvj-pattern.vvj-pattern.vvj-pattern .vvj-kicker:empty {
+  display: none;
+}
+
+/* Accordion spacing (round 19): the mockups' own values; the pattern pads its frame and its rows for a card. */
+.apex-page .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+  padding: 32px 0 48px;
+}
+
+.apex-page .vvj-pattern.vvja.vvj-pattern--vvja-agenda {
+  padding: 32px 0 48px;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .vvj-pattern.vvja.vvj-pattern--vvja-faq {
+    padding: 32px 0 88px;
+  }
+
+  .apex-page .vvj-pattern.vvja.vvj-pattern--vvja-agenda {
+    padding: 32px 0 88px;
+  }
+}
+
+/* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
+   Each section starts and ends at the distance its mockup section has. */
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline,
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4),
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2),
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
+  padding-block-end: 0;
+}
+
+.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+  padding-block-end: 0.5rem;
+}
+
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3),
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4) {
+  padding-block-end: 1rem;
+}
+
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar,
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+  padding-block-end: 1.5rem;
+}
+
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+  padding-block-end: 2rem;
+}
+
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule,
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule {
+  padding-block-end: 2.5rem;
+}
+
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+  padding-block-end: 3rem;
+}
+
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers {
+  padding-block-end: 3.5rem;
+}
+
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-end: 4.5rem;
+}
+
+.apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel {
+  padding-block-end: 6rem;
+}
+
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  padding-block-start: 0;
+}
+
+.apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers {
+  padding-block-start: 0.5rem;
+}
+
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4) {
+  padding-block-start: 1rem;
+}
+
+.apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2),
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
+  padding-block-start: 1.5rem;
+}
+
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
+  padding-block-start: 2rem;
+}
+
+.apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block-start: 2.5rem;
+}
+
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+.apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
+.apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
+.apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+.apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+.apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  padding-block-start: 3rem;
+}
+
+.apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 3.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule,
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4),
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3),
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4),
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text {
+    padding-block-end: 0;
+  }
+
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+    padding-block-end: 0.5rem;
+  }
+
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
+    padding-block-end: 1rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
+    padding-block-end: 1.5rem;
+  }
+
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2) {
+    padding-block-end: 2rem;
+  }
+
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede,
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
+    padding-block-end: 2.5rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
+    padding-block-end: 3rem;
+  }
+
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-end: 3.5rem;
+  }
+
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline {
+    padding-block-end: 4rem;
+  }
+
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel {
+    padding-block-end: 4.5rem;
+  }
+
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top {
+    padding-block-end: 5rem;
+  }
+
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-end: 5.5rem;
+  }
+
+  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers {
+    padding-block-end: 6rem;
+  }
+
+  .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block-end: 6.5rem;
+  }
+
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 7.5rem;
+  }
+
+  .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents:nth-child(8) {
+    padding-block-end: 8rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-end: 9rem;
+  }
+
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 10rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4),
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers {
+    padding-block-start: 0;
+  }
+
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel {
+    padding-block-start: 0.5rem;
+  }
+
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2) {
+    padding-block-start: 1.5rem;
+  }
+
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+    padding-block-start: 2rem;
+  }
+
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede {
+    padding-block-start: 2.5rem;
+  }
+
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    padding-block-start: 3.5rem;
+  }
+
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel {
+    padding-block-start: 4rem;
+  }
+
+  .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-start: 5rem;
+  }
+
+  .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+  .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
+  .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
+  .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
+  .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+    padding-block-start: 5.5rem;
+  }
+
+  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+    padding-block-start: 6rem;
+  }
+
+  .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel {
+    padding-block-start: 6.5rem;
+  }
+
+  .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row {
+    padding-block-start: 7rem;
+  }
+
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-start: 7.5rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+    padding-block-start: 8rem;
+  }
+
+  .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+    padding-block-start: 10rem;
+  }
+}
+
+/* Section heads: heading left, its line and link right, the rule under both. */
+@media (min-width: 62rem) {
+  :is(.apex-page .hx-pg-page-financials .hx-sc-prose-simple, .apex-page .hx-pg-landing-find-help .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-impact .hx-sc-prose-simple, .apex-page .hx-pg-page-volunteer .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-home .hx-sc-prose-simple) .pb-content__full {
+    display: grid;
+    grid-template-rows: 1fr auto auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: end;
+    column-gap: 2rem;
+  }
+
+  :is(.apex-page .hx-pg-page-financials .hx-sc-prose-simple, .apex-page .hx-pg-landing-find-help .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-impact .hx-sc-prose-simple, .apex-page .hx-pg-page-volunteer .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-home .hx-sc-prose-simple) .field--name-pb-content-body {
+    display: contents;
+  }
+
+  :is(.apex-page .hx-pg-page-financials .hx-sc-prose-simple, .apex-page .hx-pg-landing-find-help .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-impact .hx-sc-prose-simple, .apex-page .hx-pg-page-volunteer .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-home .hx-sc-prose-simple) .pb-content__full :is(p, .field--name-pb-content-link) {
+    grid-column: 2;
+    justify-self: start;
+    margin-block: 0 0.5rem;
+    text-align: start;
+  }
+
+  :is(.apex-page .hx-pg-page-financials .hx-sc-prose-simple, .apex-page .hx-pg-landing-find-help .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-page-impact .hx-sc-prose-simple, .apex-page .hx-pg-page-volunteer .hx-sc-prose-simple:nth-child(7), .apex-page .hx-pg-home .hx-sc-prose-simple) .pb-content__full h2 {
+    grid-row: 1 / span 3;
+    grid-column: 1;
+    margin-block: 0;
+  }
+}
+
+/* End of the generated section spacing. */
+
+/* Type of the sections (round 22), taken from the mockups by lead_type.py. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-cube h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-pattern--3d-flip-box-cube h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar h3.pb-content__title > .field--name-pb-content-title {
+  line-height: 1.14;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line h2.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--accordion-agenda .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--link-directory h2.pb-content__title > .field--name-pb-content-title {
+  font-family: var(--apex-font-heading);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-content__full > .field--name-pb-content-link > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .paragraph--type--wg-tier-bundle > .pb-content__full > div > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p > a {
+  font-weight: 700;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps .pb-content__full > div > h2,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > h2,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > h2,
+.apex-page .hx-pg-page-event-detail.hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title,
+.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.9rem, 1.5843rem + 1.3vw, 2.75rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps .pb-content__full > div > ol > li > p,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > ul > li,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > ul > li > strong,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child {
+  font-size: 1.25rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps .pb-content__full > div > ol > li > span {
+  font-family: var(--apex-font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.1875rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.5rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .paragraph--type--wg-tier-bundle > .pb-content__full > div > h3 {
+  font-size: 1.625rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-page-event-detail.hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.3194rem, 1.1594rem + 0.656vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-lead .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-lead .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.3125rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.6rem, 1.3251rem + 1.13vw, 2.34rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.3194rem, 1.113rem + 0.847vw, 1.875rem);
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.apex-page .hx-pg-about-person.hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .hx-pg-about-person.hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(1.1875rem, 1.1643rem + 0.0952vw, 1.25rem);
+}
+
+.apex-page .hx-pg-about.hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-landing-work.hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.3194rem, 1.113rem + 0.847vw, 1.875rem);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.apex-page .hx-pg-landing-get-involved.hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-landing-leadership.hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-page-impact.hx-pg-page-impact .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-service-program.hx-pg-service-program .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .hx-pg-landing-ways-to-give.hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.875rem;
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(1.3194rem, 1.1594rem + 0.656vw, 1.75rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > ul > li,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-faq.hx-sc-rows-vvja-faq .vvja-button > span > .vvj-num {
+  font-size: 1rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.1rem, 1.6729rem + 1.75vw, 3.25rem);
+}
+
+.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a {
+  font-size: clamp(1.1875rem, 1.1411rem + 0.19vw, 1.3125rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section.paragraph--type--link-section-bundle > .field--name-pb-content-link-section-title {
+  font-weight: 400;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-content__full > .field--name-pb-content-body > blockquote > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.5rem, 1.2771rem + 0.914vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1.3194rem, 1.2755rem + 0.18vw, 1.4375rem);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child {
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.0595rem, 1.0601rem + 4.1vw, 4.75rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-ui-row.pb-hero__text-inner > .field--name-pb-content-body > p:first-child {
+  font-size: 1.375rem;
+  line-height: 1.45;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full > .field--name-pb-content-body > p > strong,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: 1.375rem;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(2.1rem, 1.6914rem + 1.68vw, 3.2rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda .vvja-dock-track > .vvja-chip {
+  font-family: var(--apex-font-heading);
+  font-size: clamp(1rem, 0.6286rem + 1.52vw, 2rem);
+  font-weight: 650;
+  line-height: 1;
+}
+
+.apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .vvj-figure > .vvj-count > span {
+  font-size: clamp(3.25rem, 2.7603rem + 2.01vw, 4.5684rem);
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side h3.pb-content__title > .field--name-pb-content-title,
+.apex-page .apex-main .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top h3.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1.1786rem, 1.036rem + 0.585vw, 1.5625rem);
+}
+
+/* End of the type of the sections. */
+
+/* Round 22, home page by its mockup (home.html). */
+
+/* The year in figures: the grid fills the gutter and every number fits its card. */
+.apex-page .apex-main .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures:is(.hx-sc-rows-vvjf-figures, .hx-sc-rows-vvjf-figures *) {
+  max-inline-size: none;
+  padding-inline: 0;
+}
+
+.apex-page .apex-main .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures:is(.hx-sc-rows-vvjf-figures, .hx-sc-rows-vvjf-figures *) .flipbox-item:first-child .vvj-count {
+  font-size: clamp(3.5rem, 10cqi, 8.75rem);
+}
+
+.apex-page .apex-main .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures:is(.hx-sc-rows-vvjf-figures, .hx-sc-rows-vvjf-figures *) .flipbox-item:is(:nth-child(2), :nth-child(5)) .vvj-count {
+  white-space: nowrap;
+  font-size: clamp(2rem, 3.3cqi, 2.9rem);
+}
+
+/* Meet Denise Carver: the quote stands upright. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel blockquote p {
+  font-style: normal;
+}
+
+/* The number going the wrong way: a plain ruled table without the box. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-simple__inner.pb-simple__inner {
+  border: 0;
+}
+
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text :is(td, th) {
+  padding: 8px 12px;
+  border: 0;
+  border-block-end: 1px solid;
+}
+
+/* Our programs and the opening: round buttons. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .field--name-pb-content-link a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 1.4rem;
+  text-decoration: none;
+  border: 2px solid;
+  border-radius: 999px;
+  font-weight: 700;
+  min-block-size: 48px;
+}
+
+@media (min-width: 62rem) {
+  /* News and events stay inside the page gutter. */
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns.pb-two-columns {
+    gap: 48px;
+    padding-inline: 48px;
+  }
+
+  /* The letter: words at the left, clear of the drawing. */
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band > .pb-ui-inner.pb-simple__inner {
+    padding-inline: 48px;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band > .pb-ui-inner > .pb-content__full.pb-content__full {
+    max-inline-size: 34rem;
+    margin-inline: 0 auto;
+  }
+
+  .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band .field--name-pb-content-link.field--name-pb-content-link {
+    margin-inline: 0;
+  }
+}
+
+/* Opening: the first button is an outline. */
+.hx-pg-home .apex-main .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner p:last-child a:first-child:not(.pb-ui-link) {
+  border: 2px solid;
+}
+
+/* Dates strip: each date stays on one line; on a phone the strip scrolls sideways. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvja-agenda .vvja-dock-track > .vvja-chip {
+  flex: none;
+  min-block-size: 44px;
+  padding-inline: 14px;
+  white-space: nowrap;
+}
+
+/* The gutter is read here, on the entry: patterns.css sets the region value to 0 inside some openings. */
+.apex-page .apex-main article.apex-ct-sections {
+  --entry-gutter: var(--apex-region-padding-inline);
+}
+
+/* Entry pages: the content slot keeps its gutter, so the opening panel takes it back to run edge to edge, up to the breadcrumb row. */
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel:first-child {
+  inline-size: auto;
+  max-inline-size: none;
+  margin-block-start: calc(-1 * var(--apex-region-padding-block));
+  margin-inline: calc(-1 * var(--entry-gutter));
+}
+
+/* Entry pages: the closing color band touches the footer. */
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles:is(.hx-sc-band-two-columns, .hx-sc-band-image-background):last-child {
+  margin-block-end: calc(-1 * var(--apex-region-padding-block));
+}
+
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-features-two-columns-hero-text:first-child {
+  margin-block-start: calc(-1 * var(--apex-region-padding-block));
+}
+
+/* Opening panel: the drawing fills the panel's height. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-hero-left-panel .pb-u-image-full .pb-svg svg {
+    block-size: clamp(35rem, 44vw, 44rem);
+    max-inline-size: none;
+  }
+}
+
+/* Location: two equal columns, no frame round the words, facts as ruled rows, pictures as wide bands. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-page-location .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns--l8-l4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text .pb-two-columns--l8-l4 > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text .pb-simple__inner {
+  border: 0;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  margin: 16px 0 0;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout :is(dt, dd) {
+  margin: 0;
+  padding: 10px 0;
+  border-block-end: 1px solid var(--r-border);
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout .pb-image__wrapper {
+  overflow: hidden;
+  aspect-ratio: 15 / 8;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout .pb-image__wrapper {
+  position: relative;
+}
+
+.apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout .pb-image .pb-svg svg {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  translate: 0 -50%;
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-inline: var(--entry-gutter);
+  }
+}
+
+/* Openings and closings, round 28: the round drawing with its shadow edge, the two
+   opening buttons, the cards of the dark carousel and the closing band. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .hero-bundle-inner {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full {
+  isolation: isolate;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full::before {
+  z-index: -1;
+  border-radius: 999px;
+  translate: 12px 12px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full > .pb-svg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full > .pb-svg > svg {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  min-inline-size: 100%;
+  max-inline-size: none;
+  block-size: 100%;
+  translate: -50% 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .hero-bundle-inner {
+    grid-template-columns: 540px minmax(0, 1fr);
+    column-gap: 54px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full {
+    inline-size: 540px;
+    block-size: 540px;
+    aspect-ratio: 1;
+  }
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule, .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist) .field--name-pb-content-body > p:last-child:has(> a) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-start: 8px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule, .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist) .field--name-pb-content-body > p:last-child:has(> a) > a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 22px;
+  text-decoration: none;
+  border: 2px solid currentColor;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  min-block-size: 46px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-hero__text-inner,
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-hero__text-inner {
+  row-gap: 8px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist {
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist.hx-sc-hero-mist .pb-hero__text-inner {
+    inline-size: min(100%, 560px);
+    max-inline-size: none;
+    margin: 0;
+    padding-inline: 48px 0;
+  }
+}
+
+/* Dark carousel: heading at the column edge, pictures fill the top of each card. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard > .pb-ui-inner {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard h2.pb-content__title {
+  padding-inline: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide .pb-image__wrapper {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  min-block-size: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide .pb-image__wrapper svg {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  min-inline-size: 100%;
+  max-inline-size: none;
+  block-size: 100%;
+  translate: -50% 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide :is(.pb-content__title, .pb-image__desc, .pb-image__desc p) {
+  margin-block: 4px;
+  padding-block: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide .pb-image__inner {
+  justify-content: flex-start;
+}
+
+/* News cards: every picture fills the same opening. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+  position: relative;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper svg {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 50%;
+  inline-size: auto;
+  min-inline-size: 100%;
+  max-inline-size: none;
+  block-size: 100%;
+  translate: -50% 0;
+}
+
+/* Gift levels: the amount is the largest thing on its card. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .apex-wg-tier__amount {
+  font-family: var(--apex-font-heading, inherit);
+  font-size: clamp(2.75rem, 5.5vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers.hx-sc-features-grid-tiers .apex-wg-tier__link {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 22px;
+  text-decoration: none;
+  border-radius: 999px;
+  min-block-size: 46px;
+}
+
+/* Tables read as ruled rows, without gray cells. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-tabs-image-side, .hx-sc-tabs-image-top, .hx-sc-features-two-columns-picture-text) table :is(th, td) {
+  padding-inline: 8px;
+}
+
+/* Question heads: the note stays at the right end of the heading's row. */
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) > .pb-ui-inner > .pb-content__full.pb-content__full {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-faq) > .pb-ui-inner > .pb-content__full > :is(.pb-content__title, .field--name-pb-content-body) {
+    flex: 0 1 auto;
+    inline-size: auto;
+    max-inline-size: none;
+    margin: 0;
+  }
+}
+
+/* Closing band: words at the left edge, its drawing at the right. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background > .pb-ui-inner {
+  min-block-size: 317px;
+  padding-inline: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background > .pb-svg {
+    overflow: hidden;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background > .pb-svg > svg {
+    position: absolute;
+    inset-block: auto 0;
+    inset-inline: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+  }
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-simple__inner {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: none;
+  padding: 0 clamp(1.25rem, 4vw, 48px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-simple__inner > .pb-content__full {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  max-inline-size: 576px;
+  margin: 0;
+  padding: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-content__full :is(h2.pb-content__title, .field--name-pb-content-body) {
+  flex: 1 1 100%;
+  margin: 0;
+  text-align: start;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-content__full h2.pb-content__title {
+  max-inline-size: 440px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-content__full :is(.field--name-pb-content-link, .field--name-pb-content-link-secondary) {
+  flex: none;
+  inline-size: auto;
+  margin: 0;
+  padding: 0;
+}
+
+/* The wide drawing that has no spare width runs to both edges of the circle. */
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule.hx-sc-hero-capsule .pb-u-image-full > .pb-svg > svg {
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+}
+
+/* Entry pages: the closing band and the dark carousel use the slot's own gutter. */
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background {
+  inline-size: auto;
+  max-inline-size: none;
+  margin-inline: calc(-1 * var(--entry-gutter));
+}
+
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard > .pb-ui-inner {
+  padding-inline: 0;
+}
+
+/* Phone: the cards of the dark carousel keep their words. */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide .pb-image__desc {
+    display: block;
+    grid-column: 2;
+    padding-inline: 6px;
+    font-size: 0.9375rem;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide .pb-image__wrapper {
+    grid-row: 1 / span 3;
+  }
+
+  /* Closing band: its words, then the drawing on the full width. */
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background > .pb-ui-inner {
+    padding-block: 32px calc(42vw + 16px);
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background > .pb-svg > svg {
+    inset-block: auto 0;
+    block-size: auto;
+    inline-size: 170%;
+    max-inline-size: none;
+    margin-inline-start: -70%;
+  }
+}
+
+/* Drawings in the four cards stand on their own round ground. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .icon-wrapper {
+  --apex-icon-ground: transparent;
+
+  inline-size: 96px;
+  block-size: 96px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .icon-wrapper::before {
+  display: none;
+}
+
+/* Figures: the four small cards share one size, so every number fits its line. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .flipbox-item:not(:first-child) .flipbox-front .vvj-count {
+  white-space: nowrap;
+  font-size: clamp(2.5rem, 4.2vw, 3.75rem);
+  line-height: 1.1;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-work .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures .flipbox-item:nth-child(4) .flipbox-front .vvj-count {
+  font-size: clamp(2rem, 2.9vw, 2.75rem);
+}
+
+/* A carousel beside words keeps one band of room above and below. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel {
+  padding-block: 0;
+}
+
+/* Dates and their links read across; the picture stays inside the gutter. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout > .pb-ui-inner > .pb-content__full {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+  padding-inline: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link-section {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: center;
+    min-block-size: 52px;
+    padding-block: 4px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-image__wrapper {
+    overflow: hidden;
+    aspect-ratio: 7 / 3;
+  }
+
+  /* Picture with a sheet at its side: the sheet runs the height of the picture. */
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner {
+    min-block-size: 664px;
+    padding-block: 0;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner > .paragraphs-bundles {
+    align-self: stretch;
+    block-size: 100%;
+  }
+}
+
+/* News cards: title and lines share one edge. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-content__title .field--name-pb-content-title {
+  padding-inline: 0;
+}
+
+/* Wide tables fill the column. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table table {
+  display: table;
+  inline-size: 100%;
+  font-size: 1.125rem;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table table caption {
+  white-space: nowrap;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-tabs-image-side, .hx-sc-tabs-image-top) table {
+  font-size: 1rem;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text table {
+  font-size: 1.125rem;
+}
+
+/* Form or date list beside a picture: the two columns stay inside the gutter. */
+body:not(.hx-pg-home) .apex-page .apex-main :is(.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup, .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout) > .pb-ui-inner > .pb-content__full {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup > .pb-ui-inner > .pb-content__full {
+  padding-inline: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link-section {
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: center;
+    min-block-size: 84px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 8 / 5;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-image__wrapper svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+}
+
+/* Words under the picture: no box and no bullets, as drawn. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left .pb-simple__inner {
+  padding: 16px 0 0;
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left ul > li {
+  padding: 0;
+  margin-block: 0 12px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-left ul > li::before {
+  display: none;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .webform-actions {
+  padding-block-start: 0;
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .webform-actions .button {
+  padding: 10px 24px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+/* The row of dates under a date list repeats the list; the mockup leaves it out. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-sc-rows-vvja-agenda.hx-sc-rows-vvja-agenda .vvja-dock {
+  display: none;
+}
+
+/* The button of an open story. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .field--name-pb-content-link > a {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 22px;
+  text-decoration: none;
+  border-radius: 999px;
+  min-block-size: 46px;
+}
+
+/* Article beside its facts: the text takes the wide column. */
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns {
+    grid-template-columns: minmax(0, 1fr) 442px;
+    column-gap: 72px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+    padding: 0;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link-section {
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: center;
+    min-block-size: 66px;
+  }
+}
+
+/* Story opening: edge to edge, up to the breadcrumb row. */
+.apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline.hx-sc-hero-coverline:first-child {
+  inline-size: auto;
+  max-inline-size: none;
+  margin-block-start: calc(-1 * var(--apex-region-padding-block));
+  margin-inline: calc(-1 * var(--entry-gutter));
+}
+
+/* The quote beside the story stands on its own panel. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-simple__inner {
+  padding: clamp(1.5rem, 4vw, 56px);
+}
+
+/* Short lead: plain words, no large first letter. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-letter {
+  /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
+  float: none;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-line {
+  letter-spacing: normal;
+  font-variant: normal;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside table {
+  font-size: 1rem;
+}
+
+/* Link lists beside a picture read across: label, then link. */
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person, .hx-pg-page-event-detail, .hx-pg-page-location) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person, .hx-pg-page-event-detail, .hx-pg-page-location) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link-section {
+    display: grid;
+    flex: 0 0 auto;
+    grid-template-columns: 200px minmax(0, 1fr);
+    align-items: center;
+    min-block-size: 76px;
+  }
+
+  /* Person opening: portrait and words in two equal halves, with room around them. */
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+    padding-block: 88px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: auto;
+    min-block-size: 0;
+    aspect-ratio: 664 / 420;
+    border-radius: 4px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: auto;
+    aspect-ratio: 632 / 554;
+    border-radius: 4px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+}
+
+/* Words beside a picture stand free, without a box. */
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text, .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text) .pb-simple__inner {
+  border: 0;
+}
+
+/* Contact: the form on a card, the addresses plain. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  padding-block: 88px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner {
+  border: 0;
+  padding-block: 8px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content {
+  gap: 0;
+  padding: 32px;
+  border: 1px solid var(--r-border);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .webform-actions {
+  padding-block-start: 0;
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .webform-actions .button {
+  padding: 10px 24px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+/* The form and its note share one card. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right > .pb-layout-col__content {
+  gap: 0;
+  border: 1px solid var(--r-border);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right .pb-simple__inner {
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right .paragraphs-bundles:last-child .pb-simple__inner {
+  padding-block-start: 0;
+}
+
+/* Quotes: the name follows its short line on one row. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote .pb-content__title,
+body:not(.hx-pg-home) .apex-page .apex-main .pb-pattern--simple-pull-quote.pb-pattern--simple-pull-quote.pb-pattern--simple-pull-quote .pb-content__title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Second button of the green opening keeps a visible edge. */
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel p > a {
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+
+/* Rows of a link list share the height of the picture beside them. */
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person, .hx-pg-page-event-detail, .hx-pg-page-location, .hx-pg-article-story, .hx-pg-page-volunteer) .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link-section {
+  flex: 1 1 auto;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-col-right :is(.paragraphs-bundles, .webform-submission-form, .pb-simple__inner) {
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-event-detail .vvja-dock,
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-event-detail [class*="dock"][role="navigation"] {
+  display: none;
+}
+
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+    padding-block: 48px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-simple__inner {
+    padding: 24px 0 0;
+  }
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .pb-pattern-agenda-track.pb-pattern-agenda-track {
+  display: none;
+}
+
+/* Log in, round 32: the words in a full panel at the left, the form at the right, the other account page under it. */
+.path-user-login.path-user-login {
+  --apex-auth-max-width: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner {
+  box-shadow: none;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner.apex-main__slot-inner {
+  padding-inline: 0;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin: 22px 0;
+  padding: 0;
+  border: 1px solid;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content .paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro::before,
+body.page-view-apex-search .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro::before {
+  content: none;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content .hx-sc-intro-simple-intro + .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles {
+  margin-block-start: 32px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .user-login-form > .form-item {
+  margin-block: 0 16px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-local-tasks-block {
+  grid-column: auto;
+  order: 5;
+  margin: 0;
+  padding: 0 clamp(1.5rem, 3.6vw, 52px) clamp(1.5rem, 3.6vw, 52px);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-system-main-block {
+  display: grid;
+  align-content: end;
+  margin: 0;
+  padding: clamp(1.5rem, 3.6vw, 52px) clamp(1.5rem, 3.6vw, 52px) 16px;
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+  display: grid;
+  align-content: center;
+  margin: 0;
+  padding: clamp(1.5rem, 3.6vw, 52px);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles,
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles > .pb-ui-inner {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions {
+  padding: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions input.form-submit {
+  padding: 10px 26px;
+  border: 0;
+  border-radius: 99px;
+  font-weight: 700;
+  min-block-size: 48px;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary {
+  flex-flow: row wrap;
+  gap: 8px 24px;
+  margin: 0;
+  border: 0;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+  align-items: center;
+  inline-size: auto;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > svg {
+  position: static;
+  order: -1;
+  inline-size: 18px;
+  block-size: 18px;
+  margin: 0;
+  translate: none;
+  transform: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a {
+  padding: 4px 0;
+  text-decoration: underline;
+  border: 0;
+  border-radius: 0;
+  text-underline-offset: 0.2em;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local.is-active > a {
+  text-decoration: none;
+  font-weight: 700;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a::before {
+  content: none;
+}
+
+@media (min-width: 62rem) {
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+    grid-template-rows: 1fr auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-block-size: 25rem;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-system-main-block {
+    grid-area: 1 / 2;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-local-tasks-block {
+    grid-area: 2 / 2;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+    grid-column: 1;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block):only-of-type,
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content:not(:has(> section:nth-of-type(4))) > section:not(.block-local-tasks-block, .block-system-main-block) {
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Search results: plain rows, every title at the left, every summary at the right, a card's picture at the end. */
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-search-result__excerpt,
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .node__content {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result.apex-search-result {
+  border-inline: 0;
+  border-radius: 0;
+  background: none;
+}
+
+@media (min-width: 48rem) {
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct {
+    border: 0;
+    background: none;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct.apex-ct:has(> .apex-ct__media) {
+    grid-template-columns: minmax(0, 1fr) 4rem;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__media.apex-ct__media {
+    grid-area: 1 / 2;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body {
+    display: grid;
+    grid-area: 1 / 1;
+    grid-template-columns: calc(40% + 2.25rem) minmax(0, 1fr);
+    align-content: start;
+    padding: 0;
+    gap: 0 1.5rem;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct:not(:has(> .apex-ct__media)) .apex-ct__body.apex-ct__body {
+    grid-template-columns: calc(40% - 0.6rem) minmax(0, 1fr);
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > * {
+    grid-column: 1;
+    margin: 0;
+  }
+
+  body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct .apex-ct__body.apex-ct__body > .apex-ct__summary {
+    grid-row: 1 / span 5;
+    grid-column: 2;
+  }
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* End of log in. */
+
+/* Last details, round 37. */
+/* Page not found: the words on a colored half, the links beside them. */
+body .apex-page .apex-main .hx-pg-error-page .node__content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin: clamp(1.5rem, 1rem + 2vw, 3rem) clamp(16px, 3vw, 40px) clamp(2.5rem, 2rem + 2vw, 4rem);
+  border: 1px solid var(--r-border);
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links {
+  display: grid;
+  align-content: center;
+  margin: 0;
+  padding: clamp(1.5rem, 1rem + 2.5vw, 4rem);
+  border: 0;
+  border-radius: 0;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(.pb-ui-inner, .pb-content__full, h1, p, div),
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links > .pb-ui-inner,
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links > .pb-ui-inner > .pb-content__full {
+  max-inline-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro h1 {
+  margin-block-end: 16px;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links > .pb-ui-inner > .pb-content__full {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section {
+  display: flex;
+  flex-direction: column;
+  inline-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .field--name-pb-content-link-section-title {
+  order: 1;
+  padding: 0 0 12px;
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .field--name-pb-content-link-section-url a {
+  display: flex;
+  justify-content: space-between;
+  inline-size: 100%;
+  padding: 10px 0 4px;
+  border: 0;
+  border-block-start: 1px solid var(--r-border);
+  border-radius: 0;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-error-page .node__content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-block-size: 24rem;
+  }
+}
+
+/* Site map: the title has no frame and starts on the page margin. */
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 48px;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(.pb-ui-inner, .pb-content__full, .pb-content__title, p, div) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
 }
