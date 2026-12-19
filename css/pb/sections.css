@@ -827,7 +827,7 @@
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda),
   .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda,
   .hx-pg-listing-events.node .paragraphs-bundles.hx-sc-tabs-image-side {
-    background-color: rgb(249, 249, 249);
+    background-color: #f9f9f9;
   }
 
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full {
@@ -842,7 +842,7 @@
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full > h2 {
     margin: 0;
     inline-size: auto;
-    color: rgb(41, 97, 45);
+    color: #29612d;
   }
 
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full p {
@@ -856,7 +856,7 @@
 
   .hx-pg-listing-events.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-story-carousel {
     padding-block: 0;
-    background-color: rgb(233, 239, 232);
+    background-color: #e9efe8;
   }
 
   .hx-pg-listing-events.node .hx-sc-features-two-columns-story-carousel .pb-two-columns {
@@ -2671,4 +2671,201 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
   margin-inline: 0;
   padding-inline: 0;
   border: 0;
+}
+
+/* Round 38, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Home mission: third paragraph is body size and the stack is tighter. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner .pb-content__title {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p {
+    margin-block: 16px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p:first-child {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p:nth-child(n + 3) {
+    font-size: 1.4375rem;
+  }
+
+  /* Home: sections end on their own inner padding, no extra tail. */
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  body .apex-page .apex-main .hx-pg-home .paragraphs-bundles.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar {
+    padding-block-end: 0;
+  }
+
+  /* Home figures title fits one line. */
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full {
+    grid-template-columns: auto auto;
+    align-items: end;
+    justify-content: space-between;
+    column-gap: 24px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__title {
+    max-inline-size: none;
+  }
+
+  /* Home figures: cards sit under the title row and the block ends like the mockup. */
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures vvjf-flipbox {
+    padding-block: 32px 88px;
+  }
+
+  /* Home mission button sits clear of the text. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner .field--name-pb-content-link {
+    margin-block-start: 28px;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* News article: tighter band under the title and above the body. */
+  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block-end: 96px;
+  }
+
+  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: 40px 96px;
+  }
+}
+
+/* Round 38b */
+@media (min-width: 62rem) {
+  /* Home story: quote and paragraphs stack as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner .pb-content__title {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner blockquote {
+    margin-block: 0 16px;
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner p:nth-of-type(n + 2) {
+    margin-block-start: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left .pb-simple__inner .field--name-pb-content-link {
+    margin-block-start: 20px;
+  }
+
+  /* Home story card: caption text sits tight under its title. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-right .pb-image__desc p {
+    margin-block: 0;
+    line-height: 1.55;
+  }
+
+  /* Home facts table: body size, tight rows, margins as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner :is(td, th) {
+    font-size: 1rem;
+    padding-block: 8px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner table {
+    margin-block: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner .apex-table__wrapper {
+    margin-block: 0;
+  }
+}
+
+/* Round 38c, phone */
+@media (max-width: 47.9375rem) {
+  /* Home closing band: one bottom pad for the picture, not two. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background > .pb-ui-inner {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background .pb-simple__inner {
+    padding-block-start: 48px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background .pb-content__title {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background .field--name-pb-content-link {
+    margin-block-start: 24px;
+  }
+
+  /* Home hero: text block padded as in the mockup, tight paragraphs. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-block: 32px 40px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner p + p {
+    margin-block-start: 24px;
+  }
+
+  /* Home mission pair: no extra gap above the picture, paragraphs as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-right {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p {
+    margin-block: 0;
+    line-height: 1.4;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner p + p {
+    margin-block-start: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-content__title {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .apex-field--label-hidden:last-child {
+    margin-block-start: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-content__title .apex-field {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .apex-field--text-format p {
+    line-height: 1.4;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .apex-field--text-format p:nth-child(2) {
+    font-size: 1.3195rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .apex-field--text-format p:nth-child(3) {
+    font-size: 1.1875rem;
+  }
+
+  /* Impact page dollar cards: 340px tall with a taller picture, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-page-impact .hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__scene {
+    max-block-size: 340px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-impact .hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-image__wrapper {
+    block-size: 243px;
+  }
 }
