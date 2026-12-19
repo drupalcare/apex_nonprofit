@@ -2959,3 +2959,24 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
     margin-block-start: 20px;
   }
 }
+
+/* Round 40, nonprofit home: the news and events lists keep only a top gap, as in the mockup. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link.pb-pattern--link-directory .pb-link__inner.pb-link__inner {
+    padding-block: 28px 0;
+  }
+}
+
+/* Round 40, nonprofit home phone: slideshow tabs show their labels in a scrolling row, as in the mockup. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-slideshow__stage > .pb-slideshow__nav.pb-slideshow__number > .pb-slideshow__nav-btn[data-pb-pattern-label] {
+    flex: 0 0 auto;
+    font-size: 1rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-slideshow__stage > .pb-slideshow__nav.pb-slideshow__number > .pb-slideshow__nav-btn[data-pb-pattern-label]::before {
+    overflow: visible;
+    max-inline-size: none;
+    content: attr(data-pb-pattern-label);
+  }
+}
