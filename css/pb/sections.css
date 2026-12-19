@@ -2980,3 +2980,57 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
     content: attr(data-pb-pattern-label);
   }
 }
+
+/* Round 42, nonprofit leadership: the board-seats words sit without the extra panel padding and with the mockup's even gaps. */
+body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
+  padding-block: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-content__title {
+  margin-block-end: 16px;
+}
+
+body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted > p {
+  margin-block: 16px 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted > p:first-child {
+  margin-block-start: 0;
+}
+
+body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted + .apex-field {
+  margin-block-start: 18px;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
+    padding-inline: 32px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted > p:not(:first-child) {
+    font-size: 1.1875rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .pb-simple__inner {
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-band-grid.hx-sc-band-grid .pb-image__desc p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__scene {
+    max-block-size: 340px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner {
+    padding-block: 32px 23px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-hero-left-panel.hx-sc-hero-left-panel .pb-hero__text-inner .apex-field--text-formatted > p:first-child {
+    margin-block-start: 0;
+  }
+}
