@@ -2869,3 +2869,93 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
     block-size: 243px;
   }
 }
+
+/* Round 39, home, closing band: the panel sets the height, the outer box adds none. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background > .pb-ui-inner {
+    min-block-size: 0;
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band .pb-content__title {
+    margin-block-end: 16px;
+    line-height: 1.2;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-image-background.hx-sc-band-image-background .pb-pattern--simple-action-band .field--name-pb-content-link {
+    margin-block-start: 24px;
+  }
+}
+
+/* Round 39, home, phone: story, picture and number table, and slideshow close up to the mockup. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel .pb-col-left blockquote > p:first-child {
+    margin-block-start: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted > p:first-child {
+    margin-block-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right .apex-field--text-formatted > div {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right table {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-col-right :is(td, th) {
+    padding-block: 6px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-slideshow__slide-inner .pb-col-right .apex-field--text-formatted > p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-pillar.hx-sc-band-slideshow-pillar .pb-slideshow__slide-inner .pb-col-right .pb-content__full > .apex-field--label-hidden:last-child {
+    margin-block-start: 20px;
+  }
+}
+
+/* Round 39b, home: mission column, figures heading and the two link lists match the mockup rows. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner .apex-field--text-formatted > p:first-child {
+    font-size: 1.75rem;
+    line-height: 1.66;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left .pb-simple__inner .pb-content__full > .apex-field--label-hidden:last-child {
+    margin-block-start: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-right .pb-image__wrapper > .pb-svg {
+    display: block;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full p {
+    font-size: 1.125rem;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link.pb-pattern--link-directory .pb-link__inner {
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section.pb-link-section {
+    display: grid;
+    grid-template-columns: 176px minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 25.62px;
+    padding-block: 8px;
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link.pb-pattern--link-directory .pb-link-section.pb-link-section.pb-link-section > .apex-field--label-hidden {
+    margin-block-start: 20px;
+  }
+}
