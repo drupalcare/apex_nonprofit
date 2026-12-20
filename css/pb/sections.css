@@ -2309,7 +2309,7 @@ body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person .paragraphs-
 /* Contact: the form on a card, the addresses plain. */
 @media (min-width: 48rem) {
   body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
-    padding-block: 88px;
+    padding-block: clamp(3rem, 2rem + 4vw, 5.5rem);
   }
 }
 
@@ -3314,5 +3314,16 @@ body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns
   body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
     padding-block: 48px;
     padding-inline: 16px;
+  }
+}
+
+/* Round 66, pages by their mockups: on a tablet the contact intro keeps the mockup's 40px, and the note beside the form drops its extra padding. */
+@media (min-width: 48rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede {
+    padding-block: 2.5rem;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-simple__inner {
+    padding-block: 0;
   }
 }
