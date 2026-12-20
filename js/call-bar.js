@@ -8,6 +8,11 @@
  * The number and its words are copied from the content link, so the content
  * stays the one source. Without a phone link in main, without JavaScript or
  * without IntersectionObserver, nothing is added and the page is as before.
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function, which marks elements so a behavior runs once each.
  */
 
 (function (Drupal, once) {

@@ -15,6 +15,11 @@
  *
  * @requires core/drupal
  * @requires core/once
+ *
+ * @param {Object} Drupal
+ *   The Drupal global object.
+ * @param {Function} once
+ *   Core's once() function, which marks elements so a behavior runs once each.
  */
 
 (function (Drupal, once) {
