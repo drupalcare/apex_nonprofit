@@ -2307,8 +2307,10 @@ body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-about-person .paragraphs-
 }
 
 /* Contact: the form on a card, the addresses plain. */
-body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
-  padding-block: 88px;
+@media (min-width: 48rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: 88px;
+  }
 }
 
 body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner {
@@ -3303,5 +3305,14 @@ body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns
 
   body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background .pb-simple__inner .pb-content__full :is(.field--name-pb-content-link, .field--name-pb-content-link-secondary) {
     margin-block-start: 24px;
+  }
+}
+
+/* Round 63, pages by their mockups */
+@media (max-width: 47.9375rem) {
+  /* News article: the intro band pads like the mockup. */
+  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block: 48px;
+    padding-inline: 16px;
   }
 }
