@@ -1,0 +1,517 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b74281eb-e3eb-5394-b2ef-87eb6129cc15
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    c622dfbd-940a-5c59-8846-06075ccee351: file
+    643a5c8c-adbe-5bf3-971c-0312fd4f4096: node
+    30cc9a3a-a763-524f-a489-3ac5b042c610: node
+    f9106af9-184f-5841-ba06-d90b69500137: node
+    10a58ee0-70d8-521c-93ac-c5c825b424f9: node
+    08422461-0e93-5427-8cdb-15aee446db28: node
+    2f5371ee-bdeb-549e-b153-a6caacddbfad: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'People are using our name to ask for money'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-scam-warning
+  path:
+    -
+      alias: /news/scam-warning
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Food from us is free. If anyone asks you to pay for it in our name, it is not us. This notice is a sample for this demo.</p><h2>How to check</h2><p>Some neighbors have told us that people are phoning and messaging them in our name. The caller says they are from the food bank, and asks for money. Sometimes the story is a fee for a box, or a payment to keep a place in line.</p><p>Our food is free. Nobody asks for proof, and nobody asks you to pay for a bag, a box or a place at a pantry. If someone asks, it is not us.</p><p>A caller who is real will not mind a question. Hang up, and call the Food Helpline at 216-555-0111. Monday to Friday, 8 am to 7 pm, and Saturday, 9 am to 1 pm, a person can help you check.</p><p>Be careful when a caller hurries you, asks for a payment that is hard to take back, or wants your bank details. If it has happened to you, tell us, so that we can warn others.</p><p>You can also come to the Foundry Road office, Monday to Friday, 8:30 am to 5 pm, and ask the person at the desk. We would rather answer ten questions than have one neighbor pay for food that is free.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A phone on a table showing an unknown number'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: c622dfbd-940a-5c59-8846-06075ccee351
+  apex_published_date:
+    -
+      value: '2027-03-11T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d5823970-47ea-5744-8924-efebf92d1293
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Safety, March 11, 2027</strong></p><p>Food from us is free. If anyone asks you to pay for it in our name, it is not us. This notice is a sample for this demo.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'People are using our name to ask for money'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a268de9-4865-5af6-8d5c-b5da977bb4a4
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>If a caller wants money for food help, put the phone down and call the number on this site.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_nonprofit:nonprofit-news-phone-63aad5'
+          pb_content_title:
+            -
+              value: 'The call you did not expect'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 78615fd7-8f51-5942-a11a-0d429ce2e198
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b280f4f5-8a32-5049-b1da-4f4b6715269d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Some neighbors have told us that people are phoning and messaging them in our name. The caller says they are from the food bank, and asks for money. Sometimes the story is a fee for a box, or a payment to keep a place in line.</p><p>Our food is free. Nobody asks for proof, and nobody asks you to pay for a bag, a box or a place at a pantry. If someone asks, it is not us.</p><p>A caller who is real will not mind a question. Hang up, and call the Food Helpline at 216-555-0111. Monday to Friday, 8 am to 7 pm, and Saturday, 9 am to 1 pm, a person can help you check.</p><p>Be careful when a caller hurries you, asks for a payment that is hard to take back, or wants your bank details. If it has happened to you, tell us, so that we can warn others.</p><p>You can also come to the Foundry Road office, Monday to Friday, 8:30 am to 5 pm, and ask the person at the desk. We would rather answer ten questions than have one neighbor pay for food that is free.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How to check'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-scam-warning-body-beside-related-links-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ae2d896b-b163-5d53-be9d-449b312ebe35
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>What</dt><dd>Calls and messages in our name</dd><dt>The sign</dt><dd>Someone asks you to pay for food or for help</dd><dt>The truth</dt><dd>Our food is free, and nobody asks for proof</dd><dt>To check</dt><dd>Call 216-555-0111</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Find food near you'
+                      options: {  }
+                      target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                      uri: 'internal:/find-help-services-near-you'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-scam-warning-body-beside-related-links-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 01b9c01a-2833-5341-bb91-be8cb063e563
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-scam-warning-body-beside-related-links-i3
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c7463bcc-1b93-564b-885a-f662e1891aa0
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'The Food Helpline'
+                              options: {  }
+                              target_uuid: 30cc9a3a-a763-524f-a489-3ac5b042c610
+                              uri: 'internal:/programs/food-helpline'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-scam-warning-body-beside-related-links-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cd143552-67fe-5b54-94f8-475bdb9fce1e
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'Benefits Navigation'
+                              options: {  }
+                              target_uuid: f9106af9-184f-5841-ba06-d90b69500137
+                              uri: 'internal:/programs/benefits-navigation'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-scam-warning-body-beside-related-links-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cfa7fe9c-9945-5d4a-a342-f3a6066aa431
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: News
+                          pb_content_link_section_url:
+                            -
+                              title: 'Our navigators will fill in the form with you'
+                              options: {  }
+                              target_uuid: 10a58ee0-70d8-521c-93ac-c5c825b424f9
+                              uri: 'internal:/news/benefits-forms'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-scam-warning-body-beside-related-links-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8c21d781-dd86-5a78-9dfb-e538184de301
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Event
+                          pb_content_link_section_url:
+                            -
+                              title: 'Benefits front desk hours'
+                              options: {  }
+                              target_uuid: 08422461-0e93-5427-8cdb-15aee446db28
+                              uri: 'internal:/events/benefits-front-desk'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-scam-warning-body-beside-related-links-i3-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a4ad0a00-2231-540a-ab21-e4d44c7ae120
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fe22fd20-44d1-5023-bea2-2c57fa76966c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One email a month: where the food went and what we need next.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Get the letter'
+                      options: {  }
+                      target_uuid: 2f5371ee-bdeb-549e-b153-a6caacddbfad
+                      uri: 'internal:/newsletter'
+                  pb_content_title:
+                    -
+                      value: 'Stay in the loop'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-scam-warning-closing-band-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-letter'
+  apex_summary:
+    -
+      value: 'Food from us is free. If anyone asks you to pay for it in our name, it is not us. This notice is a sample for this demo.'
+  field_meta_tags:
+    -
+      value: '{"description":"Some people are phoning and messaging neighbors in our name and asking them to pay for food. Here is what it sounds like and how to check."}'

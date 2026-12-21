@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f48a312c-5dd6-5222-af26-64568be1265f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-news-form-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-news-form-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14889
+  status:
+    -
+      value: true

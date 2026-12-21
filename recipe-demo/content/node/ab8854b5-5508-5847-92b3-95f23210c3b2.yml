@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ab8854b5-5508-5847-92b3-95f23210c3b2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a776f227-9a89-5b65-95a3-9722d639056b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'languages on the helpline'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-languages-on-the-helpline
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '5'
+  fw_row_list:
+    -
+      entity: a776f227-9a89-5b65-95a3-9722d639056b
+  fw_row_text:
+    -
+      value: '<p>One number, 216-555-0111. Say which language you need.</p>'
+      format: fw_basic

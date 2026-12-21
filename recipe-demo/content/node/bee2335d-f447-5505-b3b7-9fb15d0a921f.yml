@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bee2335d-f447-5505-b3b7-9fb15d0a921f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dde60266-8009-5ae4-9d05-e91202c444eb: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'found work'
+  created:
+    -
+      value: 1795834800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-found-work
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: dde60266-8009-5ae4-9d05-e91202c444eb
+  fw_row_text:
+    -
+      value: "<p>41</p><p>Of last year's 48 graduates, within three months.</p>"
+      format: fw_basic

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 0d14f36f-4260-561c-b928-490aa072e261
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Our Impact'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M120-120v-76l60-60v136h-60Zm165 0v-236l60-60v296h-60Zm165 0v-296l60 61v235h-60Zm165 0v-235l60-60v295h-60Zm165 0v-396l60-60v456h-60ZM120-356v-85l280-278 160 160 280-281v85L560-474 400-634 120-356Z"/></svg>'
+          position: before
+      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+      uri: 'internal:/our-impact'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

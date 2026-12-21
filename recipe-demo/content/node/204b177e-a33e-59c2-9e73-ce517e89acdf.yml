@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 204b177e-a33e-59c2-9e73-ce517e89acdf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'students take food home'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-students-take-food-home
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '4,200'
+  fw_row_list:
+    -
+      entity: e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf
+  fw_row_text:
+    -
+      value: '<p>They carry it every Friday from 42 schools.</p>'
+      format: fw_basic

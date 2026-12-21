@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a7c7975a-bf7e-53ae-bc47-c66dd4da2622
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: counties
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-counties-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '7'
+  fw_row_list:
+    -
+      entity: 3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e
+  fw_row_text:
+    -
+      value: '<p>Ashford, Calhoun, Delane, Garrick, Meridian, Sutter and Wexford.</p>'
+      format: fw_basic

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 95c780e7-eeb5-543c-93a3-a569b69f1eea
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ca41905f-02d8-5805-b8fd-0755d425b412: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'years of experience'
+  created:
+    -
+      value: 1795957200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-years-of-experience
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '0'
+  fw_row_list:
+    -
+      entity: ca41905f-02d8-5805-b8fd-0755d425b412
+  fw_row_text:
+    -
+      value: '<p>Someone on your table shows you how.</p>'
+      format: fw_basic

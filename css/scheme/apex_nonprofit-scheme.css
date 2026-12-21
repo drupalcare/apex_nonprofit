@@ -301,7 +301,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 .apex-page .hx-pg-landing-work .hx-sc-band-slideshow-pillar,
 .apex-page .hx-pg-landing-leadership .hx-sc-band-grid,
 .apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout:nth-child(3),
-.apex-page .hx-pg-article-news .hx-sc-intro-simple-essay,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .hx-sc-intro-simple-essay,
 .apex-page .hx-pg-page-impact .hx-sc-features-grid-figures,
 .apex-page .hx-pg-page-impact .hx-sc-tabs-image-top,
 .apex-page .hx-pg-about-person .hx-sc-prose-simple-pull-quote,
@@ -356,7 +356,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-article-news .hx-sc-band-image-background,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .hx-sc-band-image-background,
 .apex-page .hx-pg-service-program .hx-sc-band-image-background,
 .apex-page .hx-pg-article-story .hx-sc-band-image-background {
   --r-background: var(--apex-scheme-secondary);

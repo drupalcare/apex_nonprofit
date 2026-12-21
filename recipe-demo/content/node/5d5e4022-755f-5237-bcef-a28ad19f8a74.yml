@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5d5e4022-755f-5237-bcef-a28ad19f8a74
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    051702d1-a26e-531a-b646-4779cf70deac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'pounds a year'
+  created:
+    -
+      value: 1795878000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pounds-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 051702d1-a26e-531a-b646-4779cf70deac
+  fw_row_text:
+    -
+      value: '<p>4.6 million</p><p>Good produce and groceries that would otherwise go to a landfill.</p>'
+      format: fw_basic

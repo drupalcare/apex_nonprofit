@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8be17974-7d43-5a17-88f5-ec7ec9abd3b7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4581d4ac-41cc-54ef-b8ab-c576bf952255: file
+    000fa5e8-26e3-58dd-bb65-744e30838647: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Hunger study briefing'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hunger-study-briefing
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Sep 22'
+  fw_row_image:
+    -
+      alt: 'Hunger study briefing'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4581d4ac-41cc-54ef-b8ab-c576bf952255
+  fw_row_kicker:
+    -
+      value: '2027'
+  fw_row_list:
+    -
+      entity: 000fa5e8-26e3-58dd-bb65-744e30838647
+  fw_row_text:
+    -
+      value: '<p><strong>Wednesday, September 22, 2027, 5:30 pm, Foundry Road warehouse.</strong> Why need has risen every year since we began counting, county by county, with time for hard questions. <a href="/events/hunger-study-briefing">About the briefing</a></p>'
+      format: fw_basic

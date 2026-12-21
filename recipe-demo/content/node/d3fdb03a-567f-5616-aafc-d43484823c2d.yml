@@ -1,0 +1,1154 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d3fdb03a-567f-5616-aafc-d43484823c2d
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    43ca7055-6475-586f-b441-d44001666e95: file
+    643a5c8c-adbe-5bf3-971c-0312fd4f4096: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+    5c53e341-6be2-5382-9ee5-9e99e50ca82e: node
+    82a492bc-3f64-5798-90e8-d17b5719edd5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Weekend Backpack Program'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-weekend-backpack
+  path:
+    -
+      alias: /programs/weekend-backpack
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A school backpack on a chair with a bag of food inside'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 43ca7055-6475-586f-b441-d44001666e95
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2d981479-e924-525e-b662-5854ee0049fd
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A bag of food a child can open alone goes home in a backpack every Friday. 4,200 students in 42 schools.</p><p><a href="/our-impact">See our impact</a></p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Find food near you'
+              options: {  }
+              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+              uri: 'internal:/find-help-services-near-you'
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-program-backpack-ca216e'
+          pb_content_title:
+            -
+              value: 'Weekend Backpack Program'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1af2cd9f-b2e6-5946-ae9d-ac48624a3815
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0f4500d1-9e5c-543c-9360-48206be8c9b1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-denise-bag-0d019f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-how-it-works-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: af27546b-2e02-570a-8a25-0c5b9ef011e7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>On Friday a bag of food is packed into the school backpack, so a child can open it alone and nobody is singled out. It looks like any other backpack on the bus.</p><p>The bag holds food that needs no cooking skill and no adult at the stove. It comes home on Friday and covers the weekend, until the school week starts again.</p><p>4,200 students in 42 schools</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How it works'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-how-it-works-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b87e21f9-d5b6-5eec-acd4-890cc56a50f2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over for the details.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The backpack, in five numbers'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b8e887f0-22b4-5c80-bb35-b6fd0dc44770
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_the_program_in_five_figures_2
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 71225db6-258a-5f19-b7c9-1074f4c32543
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07032057-0818-5738-b621-fd0ad4bfa9e0
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b688d4b2-10ab-5d06-9a9b-934c6d2c56cc
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-neighbors-869cf1'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8d77d79f-5ad7-52bc-abfe-a554d3e95c0b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A school picks the students without fuss, and the bag goes into the backpack with nothing to set it apart.</p><p>Parents do not have to ask in front of anyone.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Find food near you'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'Children who eat well only at school'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Who it is for'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12db98e9-740c-5e1f-b2b2-aff1d0d9ec74
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2a2d6124-edd6-5753-acbe-689033370bdd
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-helpline-b061c1'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: add4f4f7-ec26-58eb-83fe-cff2c2ee5f4b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Tell a teacher or the school office that your family would like the Friday bag.</p><p>Or call the Food Helpline at 216-555-0111, and a person will tell you how it works at your school.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Call 216-555-0111'
+                              options: {  }
+                              target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                              uri: 'internal:/contact'
+                          pb_content_title:
+                            -
+                              value: 'Ask at the school'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'How to start'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 378991af-de7f-5d36-a05d-5b38c254b122
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e50bd632-aa96-505e-a5aa-e051edaa44ad
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-bags-3c3c2b'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4d725d70-0dd6-5115-89d8-52d1dddfb91a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Children bring the backpack they already carry. There is nothing to fill in and nothing to hand back.</p><p>Wash it when you wash everything else.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask us a question'
+                              options: {  }
+                              target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                              uri: 'internal:/contact'
+                          pb_content_title:
+                            -
+                              value: 'Only the backpack'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'What to bring'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e8063d80-961f-5c22-88c7-994563f3a649
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 63960e86-5710-546f-bdea-5e608b80aa9e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-calhoun-e19a7d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e5806e74-f280-5a29-b3ca-09d95048006e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Calhoun County is where it began. Nine of the schools are in Meridian County.</p><p>Ask your school office whether it takes part.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Find food in your county'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: '42 schools'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-weekend-backpack-who-it-is-for-how-to-join-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Where it runs'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Come to the backpack'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a724b290-4fb8-55be-a274-c25fd0945f1d
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d01f20ba-1c0a-593e-be9c-3dc6010628de
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What a bag of food in a school backpack changed at one kitchen table.</p><p><a href="/stories/denise-carver">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-denise-bag-2ee3c2'
+                  pb_content_title:
+                    -
+                      value: 'Denise and the Friday bag'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 328041fd-c7f9-5ddb-b2e7-eba0d673e8b1
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Walter Pruitt drove for us for years. He left us his house, and it bought a truck.</p><p><a href="/stories/walter-pruitt">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-story-walter-a397eb'
+                  pb_content_title:
+                    -
+                      value: 'The house that became a truck'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b16a8120-c446-59e2-8643-392d13a00bc5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One phone call from a farm, and eight hours to move the whole load.</p><p><a href="/stories/tomatoes-at-6am">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-story-tomatoes-2649bd'
+                  pb_content_title:
+                    -
+                      value: '2,000 pounds of tomatoes, 6 am'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d25cc9f5-6dbf-5d0b-a342-5c531238b3ab
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Two hundred neighbors signed a page, and the Mobile Market kept coming.</p><p><a href="/stories/wexford-stop">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-story-wexford-d7fc0f'
+                  pb_content_title:
+                    -
+                      value: 'The stop that nearly closed'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bd5cfa15-a93e-57ea-a0af-5209734c8057
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>She was owed $340 a month. One hour with a navigator found it.</p><p><a href="/stories/marta">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-benefits-e5429f'
+                  pb_content_title:
+                    -
+                      value: 'Marta and the $340 form'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a6b2f86a-f4e8-5a39-9667-0ff495817162
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Fresh Start did not move its number in fourteen months, so it ended.</p><p><a href="/stories/a-program-we-closed">Read the story</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-check-closed-9bea68'
+                  pb_content_title:
+                    -
+                      value: 'A program we closed'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-service-weekend-backpack-stories-from-our-programs-i6
+          pb_content_title:
+            -
+              value: 'Stories from our programs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7d4b62c-a10c-574b-8b20-dc676107bdbd
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5c88339d-0662-5a66-b22c-dac2ae0b47da
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Help a child eat well on Friday</h2>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: Volunteer
+                      options: {  }
+                      target_uuid: 5c53e341-6be2-5382-9ee5-9e99e50ca82e
+                      uri: 'internal:/volunteer'
+                  pb_content_link_secondary:
+                    -
+                      title: 'Ways to give'
+                      options: {  }
+                      target_uuid: 82a492bc-3f64-5798-90e8-d17b5719edd5
+                      uri: 'internal:/ways-to-give'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-service-weekend-backpack-closing-band-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-truck'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'A bag of food a child can open alone goes home in a backpack every Friday. 4,200 students in 42 schools.'
+  field_meta_tags:
+    -
+      value: '{"description":"A bag of food a child can open alone, slipped into a backpack on Friday so nobody is singled out. 4,200 students in 42 schools carry one home."}'

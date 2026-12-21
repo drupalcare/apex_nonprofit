@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 17d75daa-62fe-5f1f-9f37-b9ce8652c3c9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-place-beckwith-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-place-beckwith-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22590
+  status:
+    -
+      value: true

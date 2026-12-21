@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: abafb93d-2c52-5ac0-b208-e68a671010dd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    051702d1-a26e-531a-b646-4779cf70deac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'hours to move it'
+  created:
+    -
+      value: 1795870800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hours-to-move-it
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 051702d1-a26e-531a-b646-4779cf70deac
+  fw_row_text:
+    -
+      value: '<p>8</p><p>From the call at 6 am to the last crate in cold storage.</p>'
+      format: fw_basic

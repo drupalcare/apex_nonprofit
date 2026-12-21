@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7ae5496d-bef6-54da-9c3a-2212d3fa6909
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-person-marcus-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-person-marcus-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13116
+  status:
+    -
+      value: true

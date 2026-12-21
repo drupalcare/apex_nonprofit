@@ -1,0 +1,498 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d5520f1c-73bc-50c2-bf22-83e32f3ddafc
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    7ae5496d-bef6-54da-9c3a-2212d3fa6909: file
+    366f2872-ae0e-548b-bb83-e77dd58b3972: node
+    46a0fed1-54c2-55c3-80e4-ac4e3c8f531d: node
+    0a6a02b1-3db3-5fce-bdaf-c7f11eb65085: node
+    0e3410ee-d715-5e2c-a77e-e78c89066312: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Marcus Webb'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-marcus-webb
+  path:
+    -
+      alias: /leadership-and-board/marcus-webb
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait drawing of Marcus Webb'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 7ae5496d-bef6-54da-9c3a-2212d3fa6909
+  apex_person_role:
+    -
+      value: 'Board treasurer'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6a1c740e-2058-5590-89af-fd4aa403e0fa
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4ae39944-1b41-5eca-8f1d-d43fdb3ec9bc
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-person-marcus-074d40'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-name-and-role-beside-a-portrait-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3eef4c84-07a0-5f02-9eac-c6dfab9e5f67
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Board treasurer</p><p>Marcus reads every account out loud to the board, and he always reads the misses first. He is invented for this demo, like everyone on this site.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open our accounts'
+                      options: {  }
+                      target_uuid: 366f2872-ae0e-548b-bb83-e77dd58b3972
+                      uri: 'internal:/financials-and-accountability'
+                  pb_content_title:
+                    -
+                      value: 'Marcus Webb'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-name-and-role-beside-a-portrait-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2c128168-3266-5f89-bce1-5de82d0b56bc
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 58440cf8-48bb-5243-bf58-9d206c127562
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-impact-dollar-ce8705'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-biography-beside-a-drawing-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 91c13bb2-da78-5d72-af96-71034e432f66
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Marcus kept the books for a church hall pantry in Garrick County for years, on a laptop that could not keep a charge. He learned that a number nobody can read is not a number.</p><p>As treasurer he reads every account to the board out loud, one line at a time, and always begins with what went wrong. Four times a year each program brings its one number to the table, and he reads that too.</p><p>He holds that a low office cost is a poor way to choose a charity. He would like you to look at what the food did as well.</p><p>The figures he reads are samples in this demo. Nothing here is a real account.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the figures'
+                      options: {  }
+                      target_uuid: 366f2872-ae0e-548b-bb83-e77dd58b3972
+                      uri: 'internal:/financials-and-accountability'
+                  pb_content_title:
+                    -
+                      value: 'From the ledger to the table'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-biography-beside-a-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f9833465-7440-5825-a4da-74abf8331683
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>A number you would not read out loud is a number you should not trust.</p></blockquote><p>Marcus Webb, board treasurer</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bae3bcaf-bf38-57ac-9990-1a56c3ad99e4
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'The others at the table'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 25d3bb22-7644-5edc-aa13-c88b8329603c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Executive director'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Rosa Ibarra'
+                      options: {  }
+                      target_uuid: 46a0fed1-54c2-55c3-80e4-ac4e3c8f531d
+                      uri: 'internal:/leadership-and-board/rosa-ibarra'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-the-others-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5222797e-e730-5aa9-8441-d431edbaed21
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Board member'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Denise Carver'
+                      options: {  }
+                      target_uuid: 0a6a02b1-3db3-5fce-bdaf-c7f11eb65085
+                      uri: 'internal:/leadership-and-board/denise-carver'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-the-others-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa2ee27c-249c-5e98-a9c4-5a32bacf9eaf
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Leadership and board'
+                  pb_content_link_section_url:
+                    -
+                      title: 'How the board works'
+                      options: {  }
+                      target_uuid: 0e3410ee-d715-5e2c-a77e-e78c89066312
+                      uri: 'internal:/leadership-and-board'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-marcus-webb-the-others-i3
+  apex_summary:
+    -
+      value: 'Marcus reads every account out loud to the board, and he always reads the misses first. He is invented for this demo, like everyone on this site.'
+  field_meta_tags:
+    -
+      value: '{"description":"Marcus Webb is the board treasurer of APEX Nonprofit. He reads every account out loud to the board, misses before hits. An invented person."}'

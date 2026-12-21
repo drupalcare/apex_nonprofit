@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e5c31502-e012-5293-b86b-89a2d526676f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    502d5a5e-6ab2-5692-90ec-54ff0b565f5b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'pantry where it began'
+  created:
+    -
+      value: 1795899600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pantry-where-it-began
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 502d5a5e-6ab2-5692-90ec-54ff0b565f5b
+  fw_row_text:
+    -
+      value: '<p>1</p><p>The pantry on Beckwith Avenue, which stays open late for people who work nights.</p>'
+      format: fw_basic

@@ -1,0 +1,794 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b0ce5b8d-044a-5a28-8590-2cf90a5d5099
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    cb666924-28c8-5892-8b59-23eb80f322ee: node
+    9bb510df-d1f7-5255-8f7b-e0c2bd11f143: node
+    5c53e341-6be2-5382-9ee5-9e99e50ca82e: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Events
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-events
+  path:
+    -
+      alias: /events
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Sort nights, volunteer orientation, benefits help and the Long Table Supper. See what is coming up in the Ashford Valley and join us."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c6fa1cb9-5327-5dd5-9b72-feb12ef5932d
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Pull up a chair, pack a crate or bring a form. There is something on every week.</p><p><a href="/volunteer">Volunteer</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-events-hero-8d3ccd'
+          pb_content_title:
+            -
+              value: Events
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e254aaf6-10c2-51f3-a14f-6249520b10f5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every week, every month, and two dates for the calendar.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Coming up'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a045e57-1ec4-50c3-9fc2-b156f9f7dba3
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_events
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-agenda
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b952fed9-7127-5a56-a5b3-929230eff18c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ccd962e-8747-5eb3-abfe-123e3d794ee6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One night a year, the whole valley sits down at the same table.</p><p>It is set end to end through the old Foundry Works on October 16, 2027. Students and graduates of our Culinary Corps cook it, and volunteers carry it out.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'About the supper'
+                      options: {  }
+                      target_uuid: cb666924-28c8-5892-8b59-23eb80f322ee
+                      uri: 'internal:/events/long-table-supper'
+                  pb_content_title:
+                    -
+                      value: 'The Long Table Supper'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-events-gallery-supper-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4b964e0d-62ef-5122-8f24-f1aa0cce3115
+                  bundle: carousel_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_carousel_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2e3988f2-1ffb-5f2f-83d3-8eba0028150a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Volunteers come early to lay the cloths, the plates and a place for everyone.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:drawing-5328dddd-66f5bc'
+                          pb_content_title:
+                            -
+                              value: 'First, set'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-gallery-supper-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 46b1486f-bc90-51fe-8615-9809959ac198
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Dishes go down the middle and everyone passes to the left.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-events-supper-a1065c'
+                          pb_content_title:
+                            -
+                              value: 'Then, eat'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-gallery-supper-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 53965042-a63b-50fe-8e38-e6a6d9868ee2
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Sleeves up. Whatever is left is packed and goes to a pantry.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-volunteer-table-098d2d'
+                          pb_content_title:
+                            -
+                              value: 'Last, clear'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-gallery-supper-i2-i3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_big_screen:
+                    -
+                      value: 1
+                  pb_display_carousel_arrows_over:
+                    -
+                      value: false
+                  pb_display_carousel_breakpoints:
+                    -
+                      value: pb__992
+                  pb_display_carousel_play_stop:
+                    -
+                      value: 0
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-events-gallery-supper-i2
+                  pb_display_custom_slide_width:
+                    -
+                      value: 0
+                  pb_display_navigation:
+                    -
+                      value: arrows
+                  pb_display_slide_gap:
+                    -
+                      value: 12
+                  pb_display_small_screen:
+                    -
+                      value: 1
+                  pb_display_vertical_carousel:
+                    -
+                      value: vertical
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--story-carousel hx-sc-features-two-columns-story-carousel'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 23358fac-6b0e-597e-ba66-640dca58a676
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0c302560-9a24-5331-b914-24fa98a38e98
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b15b0b68-eceb-57aa-b94b-7697be751892
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-shift-arrive-2cdd52'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f40f8451-9378-5757-892a-ce3e8d0f09d4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>For anything on the warehouse floor, wear closed shoes and clothes that can get dusty. We lend you the apron.</p><p>For the front desk, bring the letters and forms you have.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See a Sort Night'
+                              options: {  }
+                              target_uuid: 9bb510df-d1f7-5255-8f7b-e0c2bd11f143
+                              uri: 'internal:/events/thursday-sort-night'
+                          pb_content_title:
+                            -
+                              value: 'Closed shoes and a friend'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'What to bring'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ff93001d-c825-5741-9693-029d44295d0e
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 979f3879-43e4-5518-8297-9484273d6f99
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-volunteer-calendar-095198'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ac00664d-c877-550e-ba16-5d57272dda65
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Sort Night starts at 6 pm and ends at 8. Orientation takes one hour on a Saturday morning.</p><p>Come once, or come every week. Both keep the trucks full.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Find a shift'
+                              options: {  }
+                              target_uuid: 5c53e341-6be2-5382-9ee5-9e99e50ca82e
+                              uri: 'internal:/volunteer'
+                          pb_content_title:
+                            -
+                              value: 'Most take two hours'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'How long'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 986c2ecb-70b8-5195-a270-42f852d79711
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2efb9e8d-001a-57fd-8dbd-d5cd39954fca
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-place-foundry-7556b1'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9e0d86fb-3be8-5225-b409-7bb5d515bcd6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>It is open Monday to Friday, 8:30 am to 5 pm, at 1450 Foundry Road, Ashford.</p><p>Tell us if you need a seat or a hand with the door.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Contact us'
+                              options: {  }
+                              target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                              uri: 'internal:/contact'
+                          pb_content_title:
+                            -
+                              value: 'The office on Foundry Road'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-events-tabs-come-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Who to ask'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'How to come'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

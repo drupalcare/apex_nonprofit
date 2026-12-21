@@ -1,0 +1,775 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bffc80e5-107e-566c-8200-66c76a4977ac
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    88f73744-5555-5c65-8b2b-1b6c5798b508: node
+    295d536e-5b59-5b8c-abcc-250547e97156: node
+    1fa0c786-99ea-52a8-b791-e40c725b6255: node
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Take action'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-advocacy
+  path:
+    -
+      alias: /take-action-advocacy
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Take two minutes to tell your state representative that no child in the Ashford Valley should be hungry at school. Start your letter here."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0020248e-38f7-5ce6-8ab5-49402146c8ad
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Take two minutes to tell your state representative that no child should be hungry at school.</p><p><a href="#letter">Write a letter</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-action-hero-8d249c'
+          pb_content_title:
+            -
+              value: 'Take action'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e185b349-87ed-5e86-be57-721d89a54d79
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4fa03e1e-58f9-5ad2-a7bb-c606e5c31581
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bf1d8e81-fe3d-5362-83f0-be1b0dce6a9c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-backpack-4ffd30'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8554f928-f629-57ab-b500-9dd39058bce0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>4,200 students in our counties carry food home on Fridays. A school day should not need a food bank to finish it.</p><p><strong>Ask for:</strong> a meal at school for every child who wants one.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read about the Friday bag'
+                              options: {  }
+                              target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                              uri: 'internal:/stories/denise-carver'
+                          pb_content_title:
+                            -
+                              value: 'No child hungry at school'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: '1. Food at school'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8923bfdf-8d75-50fb-bfbe-44ab9b82f0b5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a308424f-5f35-5a73-867c-6f58ed456247
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-news-form-41db08'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a5f25712-77f4-557a-a7a5-2bdd5cf41840
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>We helped file 5,900 applications last year. Most people who came to us were owed the help already and were stopped by the paperwork.</p><p><strong>Ask for:</strong> one short form in plain words.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read about Marta and the form'
+                              options: {  }
+                              target_uuid: 295d536e-5b59-5b8c-abcc-250547e97156
+                              uri: 'internal:/stories/marta'
+                          pb_content_title:
+                            -
+                              value: 'A form people can finish'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: '2. A shorter form'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 686be082-7a32-5ae7-996e-f6c1ec7cf7c4
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0e41903f-a653-504f-b172-e1a38c798d89
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-mobile-market-58c3b4'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1fe1eed4-d553-5696-b1a1-10466dc3c6f5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Our truck makes 34 stops a month where the nearest grocery store is over five miles away. A truck is a stopgap.</p><p><strong>Ask for:</strong> support for stores and markets in small towns.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'About the Mobile Market'
+                              options: {  }
+                              target_uuid: 1fa0c786-99ea-52a8-b791-e40c725b6255
+                              uri: 'internal:/programs/mobile-market'
+                          pb_content_title:
+                            -
+                              value: 'Groceries closer to home'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-advocacy-tabs-asks-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: '3. Food within reach'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Three things to ask for'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3abc09ef-7802-5126-b2a2-e2fb4887940c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over for the details.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Why it cannot wait'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 170d6d14-8882-56c4-8c0b-6382457a2b3e
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_action
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3fa91a76-fcfe-50bc-a737-fd56328df482
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 962a724f-6a18-5ed7-b5f1-86c24f33000c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-action-envelope-ffba35'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advocacy-form-letter-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 958114f7-fbca-5f92-b704-1cd48eea95fb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="letter">Say it in your own words</h2><ul><li><strong>Start with who you are.</strong> Your town, your street, your school.</li><li><strong>Tell one true story.</strong> It stays with people longer than a number.</li><li><strong>Ask for one thing.</strong> One clear ask is easy to answer.</li><li><strong>Say thank you.</strong> Somebody has to read it.</li></ul>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advocacy-form-letter-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d29437b0-0e30-5fdf-9da7-f786657b3389
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'Write to your representative'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_content_webform:
+                    -
+                      target_id: fw_letter
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advocacy-form-letter-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c1382b5f-d4c0-5930-8cc9-0506a2ff8bc3
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>This is a demo form. It sends and keeps nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advocacy-form-letter-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1f08290a-0627-583b-afc7-b70b15d938b7
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 45ddaf02-56ad-591d-a403-8ce42308b093
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every number in it is weighed, counted and published.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Our impact'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_content_title:
+                    -
+                      value: 'See what your letter stands on'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-advocacy-closing-action-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-neighbors'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1034,7 +1034,7 @@
 .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
 .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
 .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
-.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
 .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
 .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
 .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
@@ -1064,7 +1064,7 @@
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
-.apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
 .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
 .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
@@ -1209,9 +1209,9 @@
     padding-block-end: 9rem;
   }
 
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
   .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro,
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
     padding-block-end: 10rem;
   }
 
@@ -1228,7 +1228,7 @@
   .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
@@ -1289,7 +1289,7 @@
   .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
     padding-block-start: 5rem;
   }
 
@@ -1303,8 +1303,8 @@
   .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(7),
   .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
-  .apex-page .hx-pg-article-news .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay,
+  .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line.hx-sc-band-image-caption-line,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-features-grid-figures.hx-sc-features-grid-figures.hx-sc-features-grid-figures,
   .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
@@ -1399,7 +1399,7 @@
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup .pb-content__full > .field--name-pb-content-body > h2,
 .apex-page .hx-pg-page-event-detail.hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside h2.pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.9rem, 1.5843rem + 1.3vw, 2.75rem);
 }
 
@@ -1434,7 +1434,7 @@
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .hx-pg-page-event-detail.hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child,
-.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child {
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p:first-child {
   font-family: var(--apex-font-heading);
   font-size: clamp(1.3194rem, 1.1594rem + 0.656vw, 1.75rem);
   font-weight: 500;
@@ -1500,8 +1500,8 @@
   font-size: clamp(2.1rem, 1.6729rem + 1.75vw, 3.25rem);
 }
 
-.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
-.apex-page .hx-pg-article-news.hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a {
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a {
   font-size: clamp(1.1875rem, 1.1411rem + 0.19vw, 1.3125rem);
 }
 
@@ -2187,12 +2187,12 @@ body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-band-slide
 
 /* Article beside its facts: the text takes the wide column. */
 @media (min-width: 62rem) {
-  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns {
+  body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns {
     grid-template-columns: minmax(0, 1fr) 442px;
     column-gap: 72px;
   }
 
-  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns > * {
+  body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns > * {
     grid-column: auto;
     inline-size: auto;
     max-inline-size: none;
@@ -2225,7 +2225,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bun
 }
 
 /* Short lead: plain words, no large first letter. */
-body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-letter {
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-letter {
   /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
   float: none;
   margin: 0;
@@ -2234,7 +2234,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bund
   font: inherit;
 }
 
-body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-line {
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-line {
   letter-spacing: normal;
   font-variant: normal;
 }
@@ -2730,11 +2730,11 @@ body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bu
 
 @media (min-width: 62rem) {
   /* News article: tighter band under the title and above the body. */
-  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
     padding-block-end: 96px;
   }
 
-  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
     padding-block: 40px 96px;
   }
 }
@@ -3311,7 +3311,7 @@ body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns
 /* Round 63, pages by their mockups */
 @media (max-width: 47.9375rem) {
   /* News article: the intro band pads like the mockup. */
-  body .apex-page .apex-main .hx-pg-article-news .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
     padding-block: 48px;
     padding-inline: 16px;
   }

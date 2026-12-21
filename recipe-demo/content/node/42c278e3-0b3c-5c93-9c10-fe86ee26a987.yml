@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 42c278e3-0b3c-5c93-9c10-fe86ee26a987
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a6f96664-d9e3-5389-9eee-ad0d0f2e3cad: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'news items'
+  created:
+    -
+      value: 1795780800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-news-items
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a6f96664-d9e3-5389-9eee-ad0d0f2e3cad
+  fw_row_text:
+    -
+      value: '<p>4</p><p>All dated in 2027.</p>'
+      format: fw_basic

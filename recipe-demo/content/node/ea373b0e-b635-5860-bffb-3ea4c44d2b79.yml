@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ea373b0e-b635-5860-bffb-3ea4c44d2b79
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ca41905f-02d8-5805-b8fd-0755d425b412: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'hours in most shifts'
+  created:
+    -
+      value: 1795964400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hours-in-most-shifts
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '2'
+  fw_row_list:
+    -
+      entity: ca41905f-02d8-5805-b8fd-0755d425b412
+  fw_row_text:
+    -
+      value: '<p>Sort Night starts at 6 pm, and you are out of the door at 8.</p>'
+      format: fw_basic

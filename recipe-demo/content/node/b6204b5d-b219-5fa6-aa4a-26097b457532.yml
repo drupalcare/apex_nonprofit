@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b6204b5d-b219-5fa6-aa4a-26097b457532
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a776f227-9a89-5b65-95a3-9722d639056b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'days a week'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-days-a-week
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6'
+  fw_row_list:
+    -
+      entity: a776f227-9a89-5b65-95a3-9722d639056b
+  fw_row_text:
+    -
+      value: '<p>Monday to Friday, 8 am to 7 pm, and Saturday, 9 am to 1 pm.</p>'
+      format: fw_basic

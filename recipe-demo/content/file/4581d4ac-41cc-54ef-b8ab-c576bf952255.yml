@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4581d4ac-41cc-54ef-b8ab-c576bf952255
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-need-stacks-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-need-stacks-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14756
+  status:
+    -
+      value: true

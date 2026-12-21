@@ -1,0 +1,2696 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a7327372-70a2-597d-8d12-4e1a9eb99b3f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+    643a5c8c-adbe-5bf3-971c-0312fd4f4096: node
+    1d647990-f32f-5dd9-856b-34cc0c1dc96e: node
+    88f73744-5555-5c65-8b2b-1b6c5798b508: node
+    fc32b467-8ab6-58fe-8580-c96bbada696c: node
+    8e5dc9a5-9a46-51bd-8f21-24ee604c2a76: node
+    6a28f40a-3958-573a-a508-35009d7eea63: node
+    295d536e-5b59-5b8c-abcc-250547e97156: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Our Work'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-work
+  path:
+    -
+      alias: /our-work-programs
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The nine food programs of APEX Nonprofit, the seven counties they serve, how a program starts and how it ends, and six stories behind them."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be008c46-8142-5de9-b4c9-9ca029405707
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We do not run a soup kitchen. We run the supply chain behind 212 pantries, kitchens and shelters.</p><p><a href="/find-help-services-near-you">Find food near you</a> <a href="/our-impact">See our impact</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-work-dock-be3c8c'
+          pb_content_title:
+            -
+              value: 'Our Programs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f11ec263-1b67-5ad8-847c-128c2306e2b2
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed0e6907-5ef4-542b-9086-15749551ce68
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-work-chain-cb497f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-intro-work-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4e1c7a37-7994-5bb4-a600-492f9bed3010
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>We find the food, keep it cold and drive it to the places people already trust.</p><p>A truck to a township with no grocery store. A bag in a backpack on a Friday. A form filled in, so that a family finally gets the help it was already owed.</p><p>Where no partner can reach, we go ourselves, with nine programs of our own.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See what it adds up to'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_content_title:
+                    -
+                      value: 'How the food gets there'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-intro-work-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cc4e9de2-0ad1-5709-a0bf-7072293aa651
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b19fd4bd-ccb6-5afb-8780-b58c0211dd00
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Food, cold storage and training for 212 partner pantries, kitchens and shelters.</p><p><a href="/programs/community-pantry-network">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-pantries-1b9000'
+                  pb_content_title:
+                    -
+                      value: 'Community Pantry Network'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07280748-a029-561b-926f-22d1a50e5507
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>4,200 students in 42 schools carry food home every Friday.</p><p><a href="/programs/weekend-backpack">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-backpack-4ffd30'
+                  pb_content_title:
+                    -
+                      value: 'Weekend Backpack Program'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e53288d-0f0e-55cc-8726-ff9182e852ab
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A refrigerated truck at 34 stops a month, far from the nearest grocery store.</p><p><a href="/programs/mobile-market">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-mobile-market-dda237'
+                  pb_content_title:
+                    -
+                      value: 'Mobile Market'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b68ed15e-1dae-54fc-9015-e79fb06cd52a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A 30-pound box of groceries for 3,100 older neighbors every month.</p><p><a href="/programs/senior-box">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-senior-box-5211db'
+                  pb_content_title:
+                    -
+                      value: 'Senior Box'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6327717a-cc4a-5558-b550-4ea2822d0cb2
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>4.6 million pounds of good food a year, saved from the landfill.</p><p><a href="/programs/fresh-rescue">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-fresh-rescue-b8c225'
+                  pb_content_title:
+                    -
+                      value: 'Fresh Rescue'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 745299fc-4b6b-5f80-8d30-7fc20aaeca0c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Free one-to-one help with the forms. 5,900 applications filed last year.</p><p><a href="/programs/benefits-navigation">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-benefits-e5429f'
+                  pb_content_title:
+                    -
+                      value: 'Benefits Navigation'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a9041563-c0f7-55cf-ad1c-541b2acd578e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A paid 16-week kitchen course with 48 graduates last year.</p><p><a href="/programs/culinary-corps">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-culinary-b1ecf6'
+                  pb_content_title:
+                    -
+                      value: 'Culinary Corps'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4d8d7d29-fb24-5460-bac2-ed5813cf5e8b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One number, 216-555-0111, six days a week, in five languages.</p><p><a href="/programs/food-helpline">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-helpline-765edf'
+                  pb_content_title:
+                    -
+                      value: 'The Food Helpline'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e75193fe-afd6-587f-bdb2-a8f51a06cb75
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>We buy the refrigerator for any pantry in the seven counties.</p><p><a href="/programs/refrigeration-grants">About this program</a></p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-program-cold-storage-738636'
+                  pb_content_title:
+                    -
+                      value: 'Refrigeration Grants'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-services-nine-i9
+          pb_content_title:
+            -
+              value: 'The nine programs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--carousel-switchboard hx-sc-band-carousel-switchboard'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 0
+          pb_display_small_screen:
+            -
+              value: 3
+          pb_display_vertical_carousel:
+            -
+              value: hybrid
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b36eecf5-a44e-5893-bd74-5f165bf14a37
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what is behind each number.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Where we work'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aad90dca-f1e8-5b2f-b5ae-c4f2febfa79f
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_where
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a74b973b-510f-5bd0-8620-b88dbdac2df0
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0c3e4443-fb66-5234-ab0c-5d0cb11d7c99
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3fdc6e27-7312-5c1f-b163-8514cc99f8c9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-ashford-2ba70f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 434d1fa3-4786-5fc0-b6ae-14cee011d8e6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Every truck starts here. Ashford has the most people, the most pantries and the sorting floor.</p><table><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Ashford County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'The warehouse on Foundry Road'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Ashford
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 665359b6-428e-51f8-9c21-180003b1a446
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 38e040f1-46e0-595d-9931-f27ecae9a36d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-calhoun-75cf3a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e48e1e7d-5cbe-5858-94a5-13d9da3fc688
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Open late, for people who work nights. It is where the Friday backpacks began.</p><table><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Calhoun County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'The pantry on Beckwith Avenue'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Calhoun
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 329f3808-8281-5318-b2f9-b50584d3e481
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9919df18-9da6-54a8-940f-0ea6cadad5e8
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-delane-0f8aae'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 609c11b1-7e3e-56a4-bc03-c3b2c9f0ee86
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fresh Rescue collects here in the morning, and the Mobile Market brings part of it back.</p><table><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Delane County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'Farm country, few stores'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Delane
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7aa25267-1d51-533c-8f09-eaf2f7e6f038
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 39015495-9fb6-562d-9230-7bce4f6096d9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-garrick-68ce5a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 06adfe34-d1ee-53f1-8341-7091b30fa610
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Most pantries here are in church halls. Refrigeration grants let them take fresh food.</p><table><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Garrick County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'Long roads, small towns'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Garrick
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72facb55-48d3-517a-b0bf-64d637094692
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e35108cd-e32f-5163-b65b-d412bed81114
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-meridian-928b67'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i5-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a40be6f6-89aa-57c1-bf52-38a4bc2d5492
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Home to a third of our Senior Box members and nine of the backpack schools.</p><table><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Meridian County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'Seniors and schools'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i5-i2
+                  pb_content_tab_name:
+                    -
+                      value: Meridian
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3b5929a9-4274-5f00-9620-1d197b1405fb
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b8c2981b-9d51-5a0e-8457-9ce86876f92b
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-sutter-69e19a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i6-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ca913493-7441-52e6-901e-4bcf9f2fcd83
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>It has the fewest partners, so it gets the most market stops, one or two every week.</p><table><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Sutter County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'The hardest county to reach'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i6-i2
+                  pb_content_tab_name:
+                    -
+                      value: Sutter
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e48b9978-ee38-52c8-b353-9642ba72ea52
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a61596ea-cf21-50ad-95dc-76e22ce96847
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-wexford-879506'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i7-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d82dbd78-76e3-5d65-b987-5100aceb9a35
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Our second warehouse keeps the eastern routes short. Neighbors here saved their own stop.</p><table><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              title: 'Find food in Wexford County'
+                              options: {  }
+                              target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                              uri: 'internal:/find-help-services-near-you'
+                          pb_content_title:
+                            -
+                              value: 'The depot on Route 9'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-tabs-counties-i7-i2
+                  pb_content_tab_name:
+                    -
+                      value: Wexford
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Seven counties'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f9ccf59e-03ba-5d89-bc96-a7c9324ae114
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f014bf9f-c11c-56a1-afe0-71e2db6248e9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A program starts when three things are true. The need shows in the county health survey. No partner is already meeting it. And we can name, in advance, the one number that will tell us if it worked.</p><p>Each program reports that number to the board four times a year. We publish the misses beside the hits, and we have closed two programs in ten years.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read about one we closed'
+                      options: {  }
+                      target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                      uri: 'internal:/stories/a-program-we-closed'
+                  pb_content_title:
+                    -
+                      value: 'How a program starts, and how it ends'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-work-callout-starts-i1
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-background-side-sheet hx-sc-band-image-background-side-sheet'
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_min_height:
+            -
+              value: 480
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-work-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 51ce4e9b-521e-5a7c-836d-8245ad8d9212
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Six sample stories with invented neighbors. Pick a name.</p>'
+              format: fw_basic
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a49426f-2be2-55fa-b609-5a4f43694257
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 18bf7361-7880-5e21-ade8-cb4d72bbeee7
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 4d3cd216-0792-52ba-a1af-7f392002bfaa
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-denise-bag-2ee3c2'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d29e94d1-3100-5e60-9167-a7257153039a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>Calhoun County</strong></p><p>What a bag of food in a school backpack changed at one kitchen table.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                                      uri: 'internal:/stories/denise-carver'
+                                  pb_content_title:
+                                    -
+                                      value: 'Denise and the Friday bag'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Denise
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d8b5243a-95b0-5c81-879d-8fa27ec33666
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 16dd26b8-af43-583e-b4ef-044358b5e78e
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: dadfceee-4063-540a-ab04-87962ea71555
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-story-walter-a397eb'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c4efb35c-8a0c-5a30-bc57-034131b1849e
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>Ashford County</strong></p><p>Walter Pruitt drove for us for years. He left us his house, and it bought a truck.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: fc32b467-8ab6-58fe-8580-c96bbada696c
+                                      uri: 'internal:/stories/walter-pruitt'
+                                  pb_content_title:
+                                    -
+                                      value: 'The house that became a truck'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Walter
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5daaaeed-3a7a-513c-8eac-41b4814cf6c0
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ab9ac242-8e10-5a56-8bea-136b5b38a4b4
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c2054e20-a85c-53b4-ae36-707f0fd2bc48
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-story-tomatoes-2649bd'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 845484f1-ec67-5b36-a199-863eaf2af1a6
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>Fresh Rescue</strong></p><p>One phone call from a farm, and eight hours to move the whole load.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: 8e5dc9a5-9a46-51bd-8f21-24ee604c2a76
+                                      uri: 'internal:/stories/tomatoes-at-6am'
+                                  pb_content_title:
+                                    -
+                                      value: '2,000 pounds of tomatoes, 6 am'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Tomatoes
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3b20a8a7-c6ed-5008-9f8c-5202730a7486
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 698a05cc-3b0d-573a-9960-0892b3e4bb38
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 71ac2fab-7ce4-5e1d-ab0a-9c8998640d7e
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-story-wexford-d7fc0f'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i4-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 25e5a212-1da7-58f4-9396-c68f924a57cc
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>Wexford County</strong></p><p>Two hundred neighbors signed a page, and the Mobile Market kept coming.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: 6a28f40a-3958-573a-a508-35009d7eea63
+                                      uri: 'internal:/stories/wexford-stop'
+                                  pb_content_title:
+                                    -
+                                      value: 'The stop that nearly closed'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i4-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i4-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Wexford
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d9d5a730-0985-5ecc-a032-eab6ed23d156
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c677c1d1-e7e2-5882-8c5f-3d98cf52ecf9
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e23f071f-5fe3-5265-a673-3598e4af7c45
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-program-benefits-e5429f'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i5-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: db36c78b-8255-5ceb-b187-cd4a6b26b9d3
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>Benefits Navigation</strong></p><p>She was owed $340 a month. One hour with a navigator found it.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: 295d536e-5b59-5b8c-abcc-250547e97156
+                                      uri: 'internal:/stories/marta'
+                                  pb_content_title:
+                                    -
+                                      value: 'Marta and the $340 form'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i5-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i5-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Marta
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 43e9d38d-9b48-59ec-b336-5040bdca5ad8
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5e2cc920-cbed-5912-a56c-7e50b834cc14
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 6b5be46f-965c-5fc1-a67b-1befda443b3b
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_nonprofit:nonprofit-check-closed-9bea68'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i6-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 8c70547e-3a1a-565a-84d5-06c0d902f2d1
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p><strong>What we learned</strong></p><p>Fresh Start did not move its number in fourteen months, so it ended.</p>'
+                                      format: fw_basic
+                                  pb_content_link:
+                                    -
+                                      title: 'Read the story'
+                                      options: {  }
+                                      target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                                      uri: 'internal:/stories/a-program-we-closed'
+                                  pb_content_title:
+                                    -
+                                      value: 'A program we closed'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-landing-work-cards-stories-i6-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-work-cards-stories-i6-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_slideshow_title:
+                    -
+                      value: Closed
+          pb_content_title:
+            -
+              value: 'Stories from these programs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: nav
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-pillar hx-sc-band-slideshow-pillar'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: false
+          pb_display_slide_play_stop:
+            -
+              value: 8000
+          pb_display_slide_prev_next:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 68bbf675-2c43-591e-bba2-f0ac225ac2f0
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6fe4dc33-65fd-5673-9739-275079d45a18
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Each one has a number. See how it is doing, then choose where to help.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See our impact'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_content_title:
+                    -
+                      value: 'Pick the program that moves you'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-work-closing-work-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-truck'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

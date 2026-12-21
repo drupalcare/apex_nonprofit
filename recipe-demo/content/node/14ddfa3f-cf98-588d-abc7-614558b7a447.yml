@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 14ddfa3f-cf98-588d-abc7-614558b7a447
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can you help with more than food?'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-you-help-with-more-than-food
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. A navigator can sit with you, free, and fill in the forms for food, health and utility aid.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can you help with more than food?'

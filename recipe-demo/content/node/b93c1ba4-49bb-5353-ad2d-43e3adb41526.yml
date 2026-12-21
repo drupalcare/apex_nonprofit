@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b93c1ba4-49bb-5353-ad2d-43e3adb41526
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    956ab100-1052-5ade-93fc-f0675cf69c65: file
+    000fa5e8-26e3-58dd-bb65-744e30838647: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sort Night at the Foundry Road warehouse'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sort-night-at-the-foundry-road-warehouse
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Thu
+  fw_row_image:
+    -
+      alt: 'Sort Night at the Foundry Road warehouse'
+      title: ''
+      width: 1600
+      height: 720
+      entity: 956ab100-1052-5ade-93fc-f0675cf69c65
+  fw_row_kicker:
+    -
+      value: 'Every week'
+  fw_row_list:
+    -
+      entity: 000fa5e8-26e3-58dd-bb65-744e30838647
+  fw_row_text:
+    -
+      value: '<p><strong>Thursdays, 6 to 8 pm, Foundry Road warehouse.</strong> Check, pack and stack the food that goes out on Friday morning. No experience needed. <a href="/events/thursday-sort-night">About Sort Night</a></p>'
+      format: fw_basic

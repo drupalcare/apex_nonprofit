@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7e835095-35a8-513a-afa7-0523dc07f4ca
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    aaa0c7e2-a16e-5216-a2b3-737c1c1a0a9a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'number to remember'
+  created:
+    -
+      value: 1795824000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-number-to-remember
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: aaa0c7e2-a16e-5216-a2b3-737c1c1a0a9a
+  fw_row_text:
+    -
+      value: '<p>1</p><p>216-555-0111.</p>'
+      format: fw_basic

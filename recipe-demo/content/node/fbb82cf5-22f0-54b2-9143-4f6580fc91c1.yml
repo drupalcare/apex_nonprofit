@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fbb82cf5-22f0-54b2-9143-4f6580fc91c1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f48a312c-5dd6-5222-af26-64568be1265f: file
+    000fa5e8-26e3-58dd-bb65-744e30838647: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Benefits front desk hours'
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-benefits-front-desk-hours
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: Tue
+  fw_row_image:
+    -
+      alt: 'Benefits front desk hours'
+      title: ''
+      width: 1600
+      height: 600
+      entity: f48a312c-5dd6-5222-af26-64568be1265f
+  fw_row_kicker:
+    -
+      value: 'Every week'
+  fw_row_list:
+    -
+      entity: 000fa5e8-26e3-58dd-bb65-744e30838647
+  fw_row_text:
+    -
+      value: '<p><strong>Tuesdays, 10 am to 1 pm, Foundry Road warehouse.</strong> Sit down with a navigator and fill in the form together. Bring any letters you have had, even the ones you have not opened. <a href="/events/benefits-front-desk">About front desk hours</a></p>'
+      format: fw_basic

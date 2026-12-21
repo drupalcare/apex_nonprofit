@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 86096376-532a-5de3-a886-f1416968a528
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72277041-2dc4-57fb-9f4e-8b02c7974f90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'meals shared'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-meals-shared
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '19.4 million'
+  fw_row_list:
+    -
+      entity: 72277041-2dc4-57fb-9f4e-8b02c7974f90
+  fw_row_text:
+    -
+      value: '<p>A meal is 1.2 pounds of food, weighed at the dock and never estimated.</p>'
+      format: fw_basic

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0cecd751-4ce9-5894-a6e7-83c109db4689
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do I have to prove my income?'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-i-have-to-prove-my-income
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. The food is free, and nobody asks for proof.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do I have to prove my income?'

@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4974ad98-cf5a-56f4-8eb0-a1016d1018a1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a6f96664-d9e3-5389-9eee-ad0d0f2e3cad: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: events
+  created:
+    -
+      value: 1795777200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-events
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a6f96664-d9e3-5389-9eee-ad0d0f2e3cad
+  fw_row_text:
+    -
+      value: '<p>5</p><p>Three every week or month, and two dates for the calendar.</p>'
+      format: fw_basic

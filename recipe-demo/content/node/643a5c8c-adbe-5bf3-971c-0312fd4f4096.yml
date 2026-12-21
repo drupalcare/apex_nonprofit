@@ -1,0 +1,1182 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    ddf86093-8b14-515e-8f8a-0a569d02a944: node
+    377abc94-4480-575b-a9c4-6b5303070fbe: node
+    d747b24c-5bf8-5dc2-9308-8d3a7ba0a857: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Find food near you'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-find-help
+  path:
+    -
+      alias: /find-help-services-near-you
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Find free food near you in seven counties. Call the Food Helpline at 216-555-0111 or pick a place. Nobody asks for proof."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fdce6f90-cf36-5562-befe-a31508ae163c
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>It is free, and nobody asks for proof. Call, and a person tells you which pantry is open right now.</p><p><a href="tel:+12165550111">Call 216-555-0111</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-find-door-ae04b0'
+          pb_content_title:
+            -
+              value: 'Find food near you'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3b419c35-5182-5052-9648-2ca6c1004378
+          bundle: wg_steps_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--steps hx-sc-facts-widget-steps'
+          wg_content_steps_items:
+            -
+              label: 'Call, or look below'
+              uri: ''
+              note: 'One call to 216-555-0111, or pick a place or your county on this page.'
+              tone: ''
+            -
+              label: 'We name an open pantry'
+              uri: ''
+              note: 'A person tells you which pantry is open right now, and how to get there.'
+              tone: ''
+            -
+              label: 'Bring a bag'
+              uri: ''
+              note: 'Choose a day, bring a bag if you have one, and take food home. It is free.'
+              tone: ''
+          wg_content_steps_layout:
+            -
+              value: connected
+          wg_content_steps_title:
+            -
+              value: 'Three steps to a full bag'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c81126a4-d2e9-550e-8334-0c629768139f
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d347bebf-2a4c-5b00-98b7-3beeac295554
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Ashford County</strong></p><p>Call first for food. Office open Monday to Friday, 8:30 am to 5 pm.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ddf86093-8b14-515e-8f8a-0a569d02a944
+                      uri: 'internal:/locations/foundry-road-warehouse'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-place-foundry-7556b1'
+                  pb_content_title:
+                    -
+                      value: 'The warehouse on Foundry Road'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-find-help-cards-places-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8e9fe3f2-b4d7-52e2-ad96-c5310d5d73d5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Calhoun County</strong></p><p>Open late, for people who work nights.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 377abc94-4480-575b-a9c4-6b5303070fbe
+                      uri: 'internal:/locations/beckwith-avenue-pantry'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-place-beckwith-7c1208'
+                  pb_content_title:
+                    -
+                      value: 'The pantry on Beckwith Avenue'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-find-help-cards-places-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12b66e3f-9502-569d-adbe-631d3a69c7a6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Wexford County</strong></p><p>Call 216-555-0111 for market days near here.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: d747b24c-5bf8-5dc2-9308-8d3a7ba0a857
+                      uri: 'internal:/locations/route-9-depot'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-place-route-9-c99f28'
+                  pb_content_title:
+                    -
+                      value: 'The depot on Route 9'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-find-help-cards-places-i3
+          pb_content_title:
+            -
+              value: 'Places to go'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d31c22e9-6b75-5b22-aebd-89db83bafd12
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dfc7015b-a303-5af3-b99f-5d4b3f5ed390
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d2e38671-ea06-5f9d-9a21-672a9aadb911
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-ashford-2ba70f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 34330a71-942d-5654-9e82-20a17daf8273
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The most pantries of any county, and our office on Foundry Road. Call first, and go to the one nearest you.</p><table><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Ashford County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: '58 places to go'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: Ashford
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eba73b3c-8f60-5d2d-94db-d4a0a1117b4b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 01582414-499d-5561-9577-dbf70164dd10
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-calhoun-75cf3a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8a1105df-2187-5add-a7e9-dbe305e140ba
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The Beckwith Avenue pantry stays open late for people who work nights. Children can bring home a Friday bag from school.</p><table><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Calhoun County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'Open late on Beckwith'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: Calhoun
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f031cfd2-1884-52d1-977d-9e1a913c5696
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 285b1e99-7e2c-5e92-8979-423cdefe1651
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-delane-0f8aae'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 85753531-a460-5013-b81a-e54cc5a15c64
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Stores are few out here, so the Mobile Market stops six times a month with fresh food from nearby farms.</p><table><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Delane County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'Look for the truck'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: Delane
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5a2ddfbd-df0d-521c-90dd-831413d9530b
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2daee696-07b8-5675-a5f6-a666d37fdc19
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-garrick-68ce5a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 74c1256f-60c2-52a7-be10-6dcc9efcf571
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Most pantries here are in church halls. Many now have a refrigerator, so ask for fresh food too.</p><table><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Garrick County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'Try the church hall'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: Garrick
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ddbea13-fdde-508c-b638-4bf6669a24e5
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3d3fbbb1-53c9-50e4-8660-fb617246a3a4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-meridian-928b67'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i5-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f5cb30af-68ff-55a8-8f05-157ecda23b0c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A third of our Senior Box members live here. If getting out is hard, ask about a box brought to your door.</p><table><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Meridian County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'Boxes for older neighbors'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i5-i2
+                  pb_content_tab_name:
+                    -
+                      value: Meridian
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 348613ae-b0c8-5908-911c-cf451762cb07
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ea9ee2c7-c880-5263-9b44-d5b39d47119e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-sutter-69e19a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i6-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2bbc0696-f3f5-5be1-8d50-bb39bca0dbd7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Pantries are far apart here, so the Mobile Market comes one or two times every week.</p><table><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Sutter County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'A truck every week'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i6-i2
+                  pb_content_tab_name:
+                    -
+                      value: Sutter
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ab453b64-955f-5209-9684-71db70d23352
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3f8e41ba-2e1d-5568-8eec-a80d5e74c0d7
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-county-wexford-879506'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i7-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a2cc2eb6-3251-5ee6-ad5a-0971657914f0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Our second warehouse is here, and the Mobile Market makes six stops a month close to home.</p><table><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              format: fw_full
+                          pb_content_link:
+                            -
+                              uri: 'tel:+12165550111'
+                              title: 'Call 216-555-0111 about Wexford County'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'Start on Route 9'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-find-help-tabs-find-i7-i2
+                  pb_content_tab_name:
+                    -
+                      value: Wexford
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Food in your county'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f5dff175-990c-5825-b073-52c6b46c51c3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over for the details.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Help, in five numbers'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c3aefdf1-19fd-53fa-a4e0-754097f3c178
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_stats_help
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvjf-figures
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 10b5716e-c0f7-518c-badb-1c5d8116bb3d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Something else? <a href="/contact">Ask us</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What to bring, and what to expect'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cd700263-d873-534d-a1fb-946865d3c49a
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_bring
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,979 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0e3410ee-d715-5e2c-a77e-e78c89066312
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    46a0fed1-54c2-55c3-80e4-ac4e3c8f531d: node
+    0a6a02b1-3db3-5fce-bdaf-c7f11eb65085: node
+    d5520f1c-73bc-50c2-bf22-83e32f3ddafc: node
+    88f73744-5555-5c65-8b2b-1b6c5798b508: node
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+    1d647990-f32f-5dd9-856b-34cc0c1dc96e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Leadership and board'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-leadership
+  path:
+    -
+      alias: /leadership-and-board
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Meet the people who run APEX Nonprofit and the neighbors who hold two seats on its board, because they have stood in the line themselves."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 391652f2-3eae-56e9-b439-fff89a2a8a0b
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The people who answer for the food, the money and the promises. Everyone on this page is invented for the demo.</p><p><a href="/financials-and-accountability">Open our accounts</a> <a href="/contact">Contact us</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-leader-hero-de9208'
+          pb_content_title:
+            -
+              value: 'Leadership and board'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6b791482-c52a-537c-ae80-5cf2db2c5e1b
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 146024ca-deef-5333-b1a3-1ff490c4e44d
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 50a87f3f-558c-5499-a7e6-10070e33a3f9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Runs the two warehouses and spends her Thursdays on the sorting floor.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Meet Rosa'
+                              options: {  }
+                              target_uuid: 46a0fed1-54c2-55c3-80e4-ac4e3c8f531d
+                              uri: 'internal:/leadership-and-board/rosa-ibarra'
+                          pb_content_title:
+                            -
+                              value: 'Rosa Ibarra'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i1-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ee918c35-bc2f-5b66-a0a4-793c697a4d69
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Executive director</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-person-rosa-a0ea70'
+                          pb_content_title:
+                            -
+                              value: 'Rosa Ibarra'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i1-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-leadership-cards-people-i1 pb-pattern pb-pattern--3d-flip-box-cube'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4109f85-12a1-5137-aeaa-2742a6e4613f
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2f97a3e6-796d-58fa-adce-7a75f358836a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Once sat outside a pantry for twenty minutes. Now helps decide how we run it.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Meet Denise'
+                              options: {  }
+                              target_uuid: 0a6a02b1-3db3-5fce-bdaf-c7f11eb65085
+                              uri: 'internal:/leadership-and-board/denise-carver'
+                          pb_content_title:
+                            -
+                              value: 'Denise Carver'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i2-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f737201d-b161-5c5a-95ee-62dbed2047f4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Board member</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-person-denise-67b040'
+                          pb_content_title:
+                            -
+                              value: 'Denise Carver'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i2-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-leadership-cards-people-i2 pb-pattern pb-pattern--3d-flip-box-cube'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 95fdfaba-3633-5188-9230-649a6d6f391c
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e9180dc7-ee4b-504a-9b23-10e9341cb5aa
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Reads every account out loud to the board, misses before hits.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Meet Marcus'
+                              options: {  }
+                              target_uuid: d5520f1c-73bc-50c2-bf22-83e32f3ddafc
+                              uri: 'internal:/leadership-and-board/marcus-webb'
+                          pb_content_title:
+                            -
+                              value: 'Marcus Webb'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i3-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6ec20b1b-2c23-543c-b23d-dd586aee78b9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Board treasurer</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-person-marcus-44e916'
+                          pb_content_title:
+                            -
+                              value: 'Marcus Webb'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-cards-people-i3-i1
+                  pb_display_3d_height:
+                    -
+                      value: 400
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-leadership-cards-people-i3 pb-pattern pb-pattern--3d-flip-box-cube'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_content_title:
+            -
+              value: 'Who is at the table'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2eddf895-7233-5f4a-a63e-72bcf5721785
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e972c71-6138-5076-b222-11a264bfe737
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-board-table-06ccfb'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-leadership-intro-seats-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b54f74c-be54-5802-8a17-f59f62ad6531
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>You cannot run a pantry well if nobody in the room has ever stood in its line.</p><p>So two seats are always held by neighbors who have. They vote on the budget, the programs and what we close, the same as everyone else.</p><p>Denise Carver holds one of them. Four times a year, every program brings its number to this table.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: "Read Denise's story"
+                      options: {  }
+                      target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                      uri: 'internal:/stories/denise-carver'
+                  pb_content_title:
+                    -
+                      value: 'Two board seats kept for people who have used our services'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-leadership-intro-seats-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4a300b16-350c-557c-a89d-873815ba8e3b
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f4c7277-11df-5a70-9dce-ba61fc7b2a0c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4c1b5635-9126-591e-b832-bfab4dea16cc
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-check-scale-940cc3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 015b9334-f856-5e76-a580-14b188e0093d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Four times a year, each program puts its number on the table: meals, people or pounds. Marcus reads the misses first.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See how we count'
+                              options: {  }
+                              target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                              uri: 'internal:/our-impact'
+                          pb_content_title:
+                            -
+                              value: 'Every program brings its number'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: '1. Read the number'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ee39ecf2-8b08-5dc3-bf60-6d7a7a7d5914
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 20c68d6f-8f32-5650-87a2-ed94c2dad4a3
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-program-neighbors-47ed43'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0cb4a406-0fe3-5b25-a00a-657891b4a7d3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The two neighbor seats talk before the vote. They know what the line feels like, and which rule keeps people away.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: "Read Denise's story"
+                              options: {  }
+                              target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                              uri: 'internal:/stories/denise-carver'
+                          pb_content_title:
+                            -
+                              value: 'Then the people who use it speak'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: '2. Hear the neighbors'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ff9c591-d088-5615-9b37-2f5784af5be9
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 879f44b2-4e6f-5406-97fd-9512d13dbb20
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-check-closed-727745'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8c6b42ea-d6b3-5202-a56d-cc555260a725
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A program that works gets its budget. One that does not is fixed or closed, and we publish the number that closed it.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read about one we closed'
+                              options: {  }
+                              target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                              uri: 'internal:/stories/a-program-we-closed'
+                          pb_content_title:
+                            -
+                              value: 'Then the board votes'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-leadership-tabs-board-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: '3. Keep it or close it'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'How a decision gets made'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

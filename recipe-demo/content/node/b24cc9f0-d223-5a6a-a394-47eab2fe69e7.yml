@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b24cc9f0-d223-5a6a-a394-47eab2fe69e7
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do you know a program is worth the money?'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-how-do-you-know-a-program-is-worth-the-money
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Each one names a single number before it starts and reports it to the board four times a year. We publish the misses beside the hits.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'How do you know a program is worth the money?'

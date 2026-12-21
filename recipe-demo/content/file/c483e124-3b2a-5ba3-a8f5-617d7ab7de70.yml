@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c483e124-3b2a-5ba3-a8f5-617d7ab7de70
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-hero-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-hero-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18400
+  status:
+    -
+      value: true

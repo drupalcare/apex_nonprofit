@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b5be6fc3-f34a-51dc-9f8b-fd8944e10e97
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6d44a259-f7fb-591c-8116-121fa41e555d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'hours at the front desk'
+  created:
+    -
+      value: 1795852800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hours-at-the-front-desk
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 6d44a259-f7fb-591c-8116-121fa41e555d
+  fw_row_text:
+    -
+      value: '<p>3</p><p>Every Tuesday, from 10 am to 1 pm at the Foundry Road warehouse.</p>'
+      format: fw_basic

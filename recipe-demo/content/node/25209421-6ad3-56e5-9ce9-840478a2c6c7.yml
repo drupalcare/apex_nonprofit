@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 25209421-6ad3-56e5-9ce9-840478a2c6c7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1ce41c7a-9d48-5158-bddb-a0b855469b5c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: counties
+  created:
+    -
+      value: 1795806000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-counties-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 1ce41c7a-9d48-5158-bddb-a0b855469b5c
+  fw_row_text:
+    -
+      value: '<p>7</p><p>A pantry in any of them can ask.</p>'
+      format: fw_basic

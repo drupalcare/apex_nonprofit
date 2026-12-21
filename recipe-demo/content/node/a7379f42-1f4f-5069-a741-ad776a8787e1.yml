@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a7379f42-1f4f-5069-a741-ad776a8787e1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    02d446b6-7f58-5dc6-885d-62bbfdfe0132: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'partner sites'
+  created:
+    -
+      value: 1795917600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-partner-sites-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 02d446b6-7f58-5dc6-885d-62bbfdfe0132
+  fw_row_text:
+    -
+      value: '<p>212</p><p>Pantries, kitchens and shelters that people in seven counties already know and trust.</p>'
+      format: fw_basic

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9dd21034-686d-5458-93e4-6afad0c3540b
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if I cannot get to a pantry?'
+  created:
+    -
+      value: 1796050800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-if-i-cannot-get-to-a-pantry
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>The Mobile Market makes 34 stops a month where stores are far away. Older neighbors can ask for a Senior Box brought to the door.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What if I cannot get to a pantry?'

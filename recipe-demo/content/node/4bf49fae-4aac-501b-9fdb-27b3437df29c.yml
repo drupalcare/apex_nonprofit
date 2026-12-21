@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4bf49fae-4aac-501b-9fdb-27b3437df29c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    051702d1-a26e-531a-b646-4779cf70deac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'pounds make one meal'
+  created:
+    -
+      value: 1795863600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pounds-make-one-meal
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 051702d1-a26e-531a-b646-4779cf70deac
+  fw_row_text:
+    -
+      value: '<p>1.2</p><p>Every pound is weighed, never estimated.</p>'
+      format: fw_basic

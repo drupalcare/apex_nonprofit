@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f4c6a2cc-21ac-5350-80bc-71ed200a1e1e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-helpline-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-helpline-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14391
+  status:
+    -
+      value: true

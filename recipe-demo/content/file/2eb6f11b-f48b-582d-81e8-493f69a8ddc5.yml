@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2eb6f11b-f48b-582d-81e8-493f69a8ddc5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-story-wexford-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-story-wexford-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16158
+  status:
+    -
+      value: true

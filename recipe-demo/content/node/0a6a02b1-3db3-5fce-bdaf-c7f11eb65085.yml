@@ -1,0 +1,498 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a6a02b1-3db3-5fce-bdaf-c7f11eb65085
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    38deca59-2842-5a19-a7b2-c076bc46adb4: file
+    88f73744-5555-5c65-8b2b-1b6c5798b508: node
+    46a0fed1-54c2-55c3-80e4-ac4e3c8f531d: node
+    d5520f1c-73bc-50c2-bf22-83e32f3ddafc: node
+    0e3410ee-d715-5e2c-a77e-e78c89066312: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Denise Carver'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-denise-carver
+  path:
+    -
+      alias: /leadership-and-board/denise-carver
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait drawing of Denise Carver'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 38deca59-2842-5a19-a7b2-c076bc46adb4
+  apex_person_role:
+    -
+      value: 'Board member'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a86d51ea-e53a-5390-9817-bb37771ef9a5
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4acd4a9-f1dd-52e1-a4ef-909f28e9c6af
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-person-denise-e26c5a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-name-and-role-beside-a-portrait-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a06b3661-bf1a-51a3-8405-36821ce960e7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Board member</p><p>Denise works nights as a home health aide and holds one of the two board seats kept for people who have used our services. She is invented for this demo, like everyone on this site.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: "Read Denise's story"
+                      options: {  }
+                      target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                      uri: 'internal:/stories/denise-carver'
+                  pb_content_title:
+                    -
+                      value: 'Denise Carver'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-name-and-role-beside-a-portrait-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5db22731-89b3-5bad-8b3d-ed8b61ca7119
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e98549f9-3a52-5934-92e1-3a462e1916a9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-denise-board-88a184'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-biography-beside-a-drawing-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 49250807-d997-5052-9344-cf99ed9224a3
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Denise first came to the pantry on Beckwith Avenue in February, when her hours were cut. She sat outside for twenty minutes before she went in, and nobody asked her for proof of anything.</p><p>A year later she was asked to join the board. She said no twice, and yes the third time, because somebody pointed out that nobody in the room had stood in the line.</p><p>On the board she asks one question about every program: what does it feel like to walk up to the door? She asks it first, before the numbers, and it has changed how a few rules are written.</p><p>She still works nights. On the Thursday of a board week she comes in early and packs crates for an hour.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Her story'
+                      options: {  }
+                      target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                      uri: 'internal:/stories/denise-carver'
+                  pb_content_title:
+                    -
+                      value: 'From the parking lot to the board table'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-biography-beside-a-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7e94287d-e23f-5cf7-badd-329cd6833efd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>A hard door gets easier when somebody has walked through it first.</p></blockquote><p>Denise Carver, board member</p>'
+              format: fw_basic
+          pb_content_title_tag:
+            -
+              value: div
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0654e2fb-c8e2-54f0-bafd-511b655b62cc
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'The others at the table'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d636bf6e-f776-5843-93b7-41b183902eac
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Executive director'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Rosa Ibarra'
+                      options: {  }
+                      target_uuid: 46a0fed1-54c2-55c3-80e4-ac4e3c8f531d
+                      uri: 'internal:/leadership-and-board/rosa-ibarra'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-the-others-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 27cf9d3c-904d-5b43-8fd4-9f602d03ede1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Board treasurer'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Marcus Webb'
+                      options: {  }
+                      target_uuid: d5520f1c-73bc-50c2-bf22-83e32f3ddafc
+                      uri: 'internal:/leadership-and-board/marcus-webb'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-the-others-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0d7be902-334a-53c7-b4a9-737e27d491c1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Leadership and board'
+                  pb_content_link_section_url:
+                    -
+                      title: 'How the board works'
+                      options: {  }
+                      target_uuid: 0e3410ee-d715-5e2c-a77e-e78c89066312
+                      uri: 'internal:/leadership-and-board'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-denise-carver-the-others-i3
+  apex_summary:
+    -
+      value: 'Denise works nights as a home health aide and holds one of the two board seats kept for people who have used our services. She is invented for this demo, like everyone on this site.'
+  field_meta_tags:
+    -
+      value: '{"description":"Denise Carver holds one of the two board seats kept for neighbors who have used our services. She once sat outside a pantry for twenty minutes. Invented."}'

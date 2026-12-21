@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 202cec20-3ce3-56bf-a615-054cce0c6eac
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-place-route-9-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-place-route-9-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13319
+  status:
+    -
+      value: true

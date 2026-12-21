@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 44468a79-cb4a-5983-bdb5-08b79596dcad
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6d44a259-f7fb-591c-8116-121fa41e555d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'a month, in one sample story'
+  created:
+    -
+      value: 1795849200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-month-in-one-sample-story
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 6d44a259-f7fb-591c-8116-121fa41e555d
+  fw_row_text:
+    -
+      value: '<p>$340</p><p>Marta was owed it, and one hour with a navigator found it.</p>'
+      format: fw_basic

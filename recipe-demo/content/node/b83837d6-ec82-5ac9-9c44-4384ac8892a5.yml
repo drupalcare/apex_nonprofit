@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b83837d6-ec82-5ac9-9c44-4384ac8892a5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a776f227-9a89-5b65-95a3-9722d639056b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'market stops a month'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-market-stops-a-month-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '34'
+  fw_row_list:
+    -
+      entity: a776f227-9a89-5b65-95a3-9722d639056b
+  fw_row_text:
+    -
+      value: '<p>A refrigerated truck for towns over five miles from a grocery store.</p>'
+      format: fw_basic

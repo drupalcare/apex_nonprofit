@@ -1,0 +1,228 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1f6835c5-e15f-59d3-b811-adfc4c942211
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    643a5c8c-adbe-5bf3-971c-0312fd4f4096: node
+    a7327372-70a2-597d-8d12-4e1a9eb99b3f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX Nonprofit cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a0e58d87-b2c2-5953-9380-4aff644005a9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5fae04ee-9a47-591f-b425-6f8db61a7cf9
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 600a2d95-9188-52f1-af8b-0da0c6cd1901
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'APEX Nonprofit moves food to 212 pantries in the Ashford Valley: find food near you, see nine programs, check our numbers and lend a hand.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 57b26c62-f642-5e34-bff7-822ca3a3c441
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Find free food near you in seven counties. Call the Food Helpline at 216-555-0111 or pick a place. Nobody asks for proof.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Find food near you'
+                      options: {  }
+                      target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                      uri: 'internal:/find-help-services-near-you'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 19bcb6f1-d308-5dd0-94b8-3aaf38dea79b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'The nine food programs of APEX Nonprofit, the seven counties they serve, how a program starts and how it ends, and six stories behind them.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Our Work'
+                      options: {  }
+                      target_uuid: a7327372-70a2-597d-8d12-4e1a9eb99b3f
+                      uri: 'internal:/our-work-programs'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca14b2d4-8a64-57c9-8fc4-b636df23cd50
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Type a word or two and see every page of the site that matches.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/search'
+                      title: Search
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

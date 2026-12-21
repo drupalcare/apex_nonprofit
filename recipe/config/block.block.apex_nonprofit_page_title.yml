@@ -1,0 +1,77 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_nonprofit
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_nonprofit_page_title
+theme: apex_nonprofit
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-this-design
+      /about-us-our-mission
+      /contact
+      /events
+      /events/benefits-front-desk
+      /events/hunger-study-briefing
+      /events/long-table-supper
+      /events/thursday-sort-night
+      /events/volunteer-orientation
+      /financials-and-accountability
+      /find-help-services-near-you
+      /get-involved
+      /leadership-and-board
+      /leadership-and-board/denise-carver
+      /leadership-and-board/marcus-webb
+      /leadership-and-board/rosa-ibarra
+      /locations/beckwith-avenue-pantry
+      /locations/foundry-road-warehouse
+      /locations/route-9-depot
+      /news-and-stories
+      /news/benefits-forms
+      /news/fiscal-year-2026-numbers
+      /news/fresh-start-closed
+      /news/scam-warning
+      /newsletter
+      /not-found
+      /our-impact
+      /our-work-programs
+      /programs/benefits-navigation
+      /programs/community-pantry-network
+      /programs/culinary-corps
+      /programs/food-helpline
+      /programs/fresh-rescue
+      /programs/mobile-market
+      /programs/refrigeration-grants
+      /programs/senior-box
+      /programs/weekend-backpack
+      /search
+      /sitemap
+      /stories/a-program-we-closed
+      /stories/denise-carver
+      /stories/marta
+      /stories/tomatoes-at-6am
+      /stories/walter-pruitt
+      /stories/wexford-stop
+      /take-action-advocacy
+      /user/login
+      /volunteer
+      /ways-to-give

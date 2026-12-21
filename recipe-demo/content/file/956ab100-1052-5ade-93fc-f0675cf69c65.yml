@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 956ab100-1052-5ade-93fc-f0675cf69c65
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-event-sort-night-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-event-sort-night-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20215
+  status:
+    -
+      value: true

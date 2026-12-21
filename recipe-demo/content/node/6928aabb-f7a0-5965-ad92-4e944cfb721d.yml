@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6928aabb-f7a0-5965-ad92-4e944cfb721d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a65614d7-5637-561e-9252-819165531200: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'square miles'
+  created:
+    -
+      value: 1796018400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-square-miles
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '4,100'
+  fw_row_list:
+    -
+      entity: a65614d7-5637-561e-9252-819165531200
+  fw_row_text:
+    -
+      value: '<p>Three trucks are on the road every weekday from two warehouses.</p>'
+      format: fw_basic

@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 27007796-a8fc-5138-a12e-7c3ac50b7fe2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    aaa0c7e2-a16e-5216-a2b3-737c1c1a0a9a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'places with food'
+  created:
+    -
+      value: 1795813200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-places-with-food-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: aaa0c7e2-a16e-5216-a2b3-737c1c1a0a9a
+  fw_row_text:
+    -
+      value: '<p>212</p><p>Pantries, kitchens and shelters in all seven counties.</p>'
+      format: fw_basic

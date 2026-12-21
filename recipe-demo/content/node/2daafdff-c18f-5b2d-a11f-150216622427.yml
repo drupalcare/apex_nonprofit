@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2daafdff-c18f-5b2d-a11f-150216622427
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Someone called and asked me for a gift. Was it you?'
+  created:
+    -
+      value: 1795921200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-someone-called-and-asked-me-for-a-gift-was-it-you
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Check with us first. People have used our name to ask for money. Ask us through the contact page before you give.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Someone called and asked me for a gift. Was it you?'
+  field_meta_tags:
+    -
+      value: '{"title":"Someone called and asked me for a gift. Was it you?"}'

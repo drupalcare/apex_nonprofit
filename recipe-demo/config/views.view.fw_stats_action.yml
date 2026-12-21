@@ -1,0 +1,270 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_figure
+    - field.storage.node.fw_row_image
+    - field.storage.node.fw_row_kicker
+    - field.storage.node.fw_row_text
+    - image.style.vvj_landscape_1200
+    - node.type.fw_list_row
+    - taxonomy.vocabulary.fw_lists
+  module:
+    - image
+    - node
+    - taxonomy
+    - text
+    - user
+    - vvjf
+id: fw_stats_action
+label: Figures
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Figures
+      fields:
+        image:
+          id: image
+          table: node__fw_row_image
+          field: fw_row_image
+          entity_type: node
+          entity_field: fw_row_image
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-media
+          element_default_classes: false
+          type: image
+          settings:
+            image_link: ''
+            image_style: vvj_landscape_1200
+            image_loading:
+              attribute: lazy
+        kicker:
+          id: kicker
+          table: node__fw_row_kicker
+          field: fw_row_kicker
+          entity_type: node
+          entity_field: fw_row_kicker
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-kicker
+          element_default_classes: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: h3
+          element_class: vvj-title
+          element_default_classes: false
+          type: string
+          settings:
+            link_to_entity: false
+        summary:
+          id: summary
+          table: node__fw_row_text
+          field: fw_row_text
+          entity_type: node
+          entity_field: fw_row_text
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-summary
+          element_default_classes: false
+        figure:
+          id: figure
+          table: node__fw_row_figure
+          field: fw_row_figure
+          entity_type: node
+          entity_field: fw_row_figure
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+        nothing:
+          id: nothing
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<div class="vvj-group"><p class="vvj-figure"><span class="vvj-count">{{ figure }}</span></p><p class="vvj-title">{{ title }}</p></div>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+        nothing_1:
+          id: nothing_1
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<div class="vvj-media">{{ image }}</div><p class="vvj-back-text">{{ summary }}</p>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            fw_list_row: fw_list_row
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+        tid:
+          id: tid
+          table: taxonomy_term_data
+          field: uuid
+          relationship: hx_term_tid
+          group_type: group
+          admin_label: ''
+          plugin_id: string
+          operator: '='
+          value: e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf
+          group: 1
+          exposed: false
+          is_grouped: false
+      style:
+        type: views_vvjf
+        options:
+          flip_trigger: hover
+          flip_direction: vertical
+          flip_speed: 0.7
+          front_bg_color: '#000000'
+          back_bg_color: '#000000'
+          perspective: 1200
+          available_breakpoints: all
+          animation_easing: ease-out
+          grid_gap: 16
+          enable_css: false
+          box_height: 210
+          box_width: 260
+          vvj_pattern: vvjf_figures
+      row:
+        type: fields
+        options:
+          default_field_elements: false
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        hx_term_tid:
+          id: hx_term_tid
+          table: node_field_data
+          field: term_node_tid
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: node_term_data
+          required: true
+          vids:
+            fw_lists: fw_lists
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_text'
+  block_main:
+    id: block_main
+    display_title: Figures
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: Figures
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_text'

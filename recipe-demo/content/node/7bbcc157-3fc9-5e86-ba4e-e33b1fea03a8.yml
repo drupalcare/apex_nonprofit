@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7bbcc157-3fc9-5e86-ba4e-e33b1fea03a8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'stops every month'
+  created:
+    -
+      value: 1795989600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-stops-every-month
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '34'
+  fw_row_list:
+    -
+      entity: 3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e
+  fw_row_text:
+    -
+      value: '<p>Every stop is at a place with no store nearby.</p><p>We add a stop where the store is far and no partner pantry can reach. Sutter County gets the most, with seven.</p>'
+      format: fw_basic

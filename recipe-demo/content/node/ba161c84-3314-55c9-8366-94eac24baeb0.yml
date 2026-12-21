@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ba161c84-3314-55c9-8366-94eac24baeb0
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I help without giving money?'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-help-without-giving-money
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Yes. Volunteer for two hours, or take two minutes to tell your state representative that no child should be hungry at school.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I help without giving money?'

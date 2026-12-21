@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d9f7486f-1520-5e99-8fe5-836c4f0855b7
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1ce41c7a-9d48-5158-bddb-a0b855469b5c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'partner sites'
+  created:
+    -
+      value: 1795802400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-partner-sites-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 1ce41c7a-9d48-5158-bddb-a0b855469b5c
+  fw_row_text:
+    -
+      value: '<p>212</p><p>Every one could take fresh food with the right refrigerator.</p>'
+      format: fw_basic

@@ -1,0 +1,809 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 295d536e-5b59-5b8c-abcc-250547e97156
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    f48a312c-5dd6-5222-af26-64568be1265f: file
+    f9106af9-184f-5841-ba06-d90b69500137: node
+    88f73744-5555-5c65-8b2b-1b6c5798b508: node
+    fc32b467-8ab6-58fe-8580-c96bbada696c: node
+    8e5dc9a5-9a46-51bd-8f21-24ee604c2a76: node
+    6a28f40a-3958-573a-a508-35009d7eea63: node
+    1d647990-f32f-5dd9-856b-34cc0c1dc96e: node
+    82a492bc-3f64-5798-90e8-d17b5719edd5: node
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Marta and the $340 form'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-marta
+  path:
+    -
+      alias: /stories/marta
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A navigator and a neighbor at a desk with a long form'
+      title: ''
+      width: 1600
+      height: 600
+      entity: f48a312c-5dd6-5222-af26-64568be1265f
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 280557e9-4c0c-5e29-b10d-d1c5107b3366
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>She was owed $340 a month. One hour with a navigator found it.</p><p>Sample story, invented neighbor</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'Benefits Navigation'
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-news-form-84d86d'
+          pb_content_title:
+            -
+              value: 'Marta and the $340 form'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--coverline hx-sc-hero-coverline'
+          pb_display_hero:
+            -
+              value: pb__ds_top_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '600'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c02a61d2-67e9-563a-be91-972d4e80dc27
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 84244b25-f844-5948-8a41-6c9cc96ddcf5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Marta had a letter on the kitchen shelf for four months. It was from an agency, it was long, and she had stopped at page four.</p><p>A neighbor told her about the front desk on Tuesdays. She came with the letter, a pay stub from the spring and a bag for the groceries she did not expect to take home.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-project-marta-opening-paragraph-i1 pb-pattern pb-pattern--simple-lead'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d574a8c-ba27-5d85-8e87-2990a3a9ed1c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<blockquote><p>I thought the form was telling me no. It was only asking me a question I did not know how to answer.</p></blockquote><p>Marta, a neighbor, Benefits Navigation</p>'
+                      format: fw_basic
+                  pb_content_title_tag:
+                    -
+                      value: div
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-project-marta-opening-paragraph-i2 pb-pattern pb-pattern--simple-pull-quote'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 12fe09af-2ae5-5191-8395-97b2db4d0c2b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 31290c46-9596-5edb-97dd-8ea95f957a8b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The navigator read each question aloud and wrote the answers where they belonged. In an hour the form was done, and the one paper still missing was named.</p><p>The agency decided, as agencies do. Marta was owed $340 a month she had never claimed, and the navigator helped her finish.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'About Benefits Navigation'
+                      options: {  }
+                      target_uuid: f9106af9-184f-5841-ba06-d90b69500137
+                      uri: 'internal:/programs/benefits-navigation'
+                  pb_content_title:
+                    -
+                      value: 'How it went'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-three-moments-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 58261f5d-a729-574f-a9c1-4efdc80b0df2
+                  bundle: carousel_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_carousel_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 72c7ab4b-1152-5dc6-9d0f-df18e9998384
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A long letter sat unopened on the shelf for four months.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-news-phone-8cb8db'
+                          pb_content_title:
+                            -
+                              value: 'The letter'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-marta-three-moments-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 69b722ef-daab-5222-867e-c7e2a151c50e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>At the front desk, a navigator went through the form with her, a question at a time.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-story-marta-desk-2d1328'
+                          pb_content_title:
+                            -
+                              value: 'One hour'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-marta-three-moments-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bf2fccee-a354-513f-a069-2752a61154b1
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The agency found she was owed $340 a month, and the navigator helped her file for it.</p>'
+                              format: fw_basic
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-involved-hands-cbadf7'
+                          pb_content_title:
+                            -
+                              value: 'The answer'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-project-marta-three-moments-i2-i3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_big_screen:
+                    -
+                      value: 1
+                  pb_display_carousel_arrows_over:
+                    -
+                      value: false
+                  pb_display_carousel_breakpoints:
+                    -
+                      value: pb__992
+                  pb_display_carousel_play_stop:
+                    -
+                      value: 0
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-three-moments-i2
+                  pb_display_custom_slide_width:
+                    -
+                      value: 0
+                  pb_display_navigation:
+                    -
+                      value: arrows
+                  pb_display_slide_gap:
+                    -
+                      value: 12
+                  pb_display_small_screen:
+                    -
+                      value: 1
+                  pb_display_vertical_carousel:
+                    -
+                      value: vertical
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--story-carousel hx-sc-features-two-columns-story-carousel'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c404608f-6039-5258-a379-7fdd32044483
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'More stories'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1bbebb51-fb78-50cd-81e2-474a0c22d997
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Calhoun County'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Denise and the Friday bag'
+                      options: {  }
+                      target_uuid: 88f73744-5555-5c65-8b2b-1b6c5798b508
+                      uri: 'internal:/stories/denise-carver'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-more-stories-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 770d5805-0158-5d2e-bb0f-17fcb7536a25
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Ashford County'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The house that became a truck'
+                      options: {  }
+                      target_uuid: fc32b467-8ab6-58fe-8580-c96bbada696c
+                      uri: 'internal:/stories/walter-pruitt'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-more-stories-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf304f58-79d6-5fce-8849-f6565ae5f3a0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Fresh Rescue'
+                  pb_content_link_section_url:
+                    -
+                      title: '2,000 pounds of tomatoes, 6 am'
+                      options: {  }
+                      target_uuid: 8e5dc9a5-9a46-51bd-8f21-24ee604c2a76
+                      uri: 'internal:/stories/tomatoes-at-6am'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-more-stories-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03e8131d-055b-50aa-89ec-80369352e920
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Wexford County'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The stop that nearly closed'
+                      options: {  }
+                      target_uuid: 6a28f40a-3958-573a-a508-35009d7eea63
+                      uri: 'internal:/stories/wexford-stop'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-more-stories-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6565fce0-676d-5bf6-b8c5-e79bae9bd83a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'What we learned'
+                  pb_content_link_section_url:
+                    -
+                      title: 'A program we closed'
+                      options: {  }
+                      target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                      uri: 'internal:/stories/a-program-we-closed'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-marta-more-stories-i5
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea1857ce-a32f-5b45-8771-4a0ad0d1166e
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e3539256-1b65-5f57-9400-119a7a919320
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One hour at a table found what was owed. See how many forms we filed last year.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Ways to give'
+                      options: {  }
+                      target_uuid: 82a492bc-3f64-5798-90e8-d17b5719edd5
+                      uri: 'internal:/ways-to-give'
+                  pb_content_link_secondary:
+                    -
+                      title: 'Our impact'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_content_title:
+                    -
+                      value: 'Help the next neighbor finish a form'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-project-marta-closing-band-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-backpack'
+  apex_summary:
+    -
+      value: 'She was owed $340 a month. One hour with a navigator found it.'
+  field_meta_tags:
+    -
+      value: '{"description":"A sample story with an invented neighbor: Marta was owed $340 a month, and one hour with a navigator found it."}'

@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 05478cd8-35f3-526f-9204-e94ff1ffa22e
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I see the accounts?'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-can-i-see-the-accounts
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>APEX Nonprofit is a demo, so there are no real accounts to open. Every figure on this page is a sample, and it matches the other pages of this site.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Can I see the accounts?'

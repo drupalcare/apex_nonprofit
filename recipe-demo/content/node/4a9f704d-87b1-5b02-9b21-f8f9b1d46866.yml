@@ -1,0 +1,650 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4a9f704d-87b1-5b02-9b21-f8f9b1d46866
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    259d22c7-684d-57ee-8002-9e88e47cdccb: file
+    b0ce5b8d-044a-5a28-8590-2cf90a5d5099: node
+    5c53e341-6be2-5382-9ee5-9e99e50ca82e: node
+    ddf86093-8b14-515e-8f8a-0a569d02a944: node
+    9bb510df-d1f7-5255-8f7b-e0c2bd11f143: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Volunteer orientation: start here'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-volunteer-orientation
+  path:
+    -
+      alias: /events/volunteer-orientation
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-11-06T15:00:00'
+  apex_event_price:
+    -
+      value: 'None, just an hour'
+  apex_event_start:
+    -
+      value: '2027-11-06T14:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: seminar
+  apex_featured_image:
+    -
+      alt: 'Volunteers around a sorting table at the warehouse'
+      title: ''
+      width: 1600
+      height: 1800
+      entity: 259d22c7-684d-57ee-8002-9e88e47cdccb
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bc6a2c1e-6ac1-56fd-a3e0-12928d3d5ed2
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>First Saturday of every month, 9 to 10 am, at the warehouse on Foundry Road.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Back to all events'
+              options: {  }
+              target_uuid: b0ce5b8d-044a-5a28-8590-2cf90a5d5099
+              uri: 'internal:/events'
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-event-sorting-655f6f'
+          pb_content_title:
+            -
+              value: 'Volunteer orientation: start here'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aab09eba-a92d-57e2-8d84-47b71cd38fdb
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9a7fc0ee-97a0-5e6c-810d-a390d87d190e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>When</dt><dd>First Saturday of every month, next on November 6, 2027</dd><dt>Time</dt><dd>9 to 10 am</dd><dt>Where</dt><dd>Foundry Road warehouse</dd><dt>Cost</dt><dd>None, just an hour</dd><dt>Wear</dt><dd>Closed shoes</dd><dt>Bring</dt><dd>A friend, if you like</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Sign up for a shift'
+                      options: {  }
+                      target_uuid: 5c53e341-6be2-5382-9ee5-9e99e50ca82e
+                      uri: 'internal:/volunteer'
+                  pb_content_title:
+                    -
+                      value: 'Key facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-volunteer-orientation-description-beside-the-facts-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 85fc61cc-9e63-5590-80f3-ed0ff46b31a9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Orientation is the easiest way to start. You see the sorting floor, meet the crew leads and ask anything you like, before you decide to give a shift.</p><p>It takes one hour on a Saturday morning. You do not sort anything, and you do not have to sign up for anything at the end.</p><p>Come alone, with a friend or with your whole office. If you are bringing a group, tell us how many, so there is room on the floor.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'One hour, then you choose'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-volunteer-orientation-description-beside-the-facts-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 92d8badd-e2d9-5626-a844-984a5fa9222d
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e3e38ba7-7d4a-549c-bc4e-edb9836e0f04
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2250c90d-24f3-50dd-b2ef-6e836f410352
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Give your name at the desk by the dock door, and say if it is your first time.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-volunteer-orientation-what-happens-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '9:00 am: Arrive and sign in'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72f67e9e-f6f7-527f-bf1a-a3b65b34760e
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5aa5a00e-bd47-5c4a-83f3-9705ba8fc8d2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A crew lead shows you where the food comes in, where it is sorted and where the trucks leave.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-volunteer-orientation-what-happens-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '9:10 am: Walk the floor'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d58de4a6-635b-5fed-af47-ac0016e7001b
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 21d696df-a5bd-59e7-a2a3-b53f83362411
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Crew leads explain the jobs, from checking dates to stacking crates. There is always a quiet job.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-volunteer-orientation-what-happens-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '9:30 am: Meet the crew'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 55e6a92d-6f36-5e94-abba-b486d7698fb8
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ffc49e56-1ff3-52e3-a27f-4727ad372645
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Ask anything, and choose the shift that suits you. Sort Night on Thursday is the best place to begin.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-volunteer-orientation-what-happens-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '9:45 am: Pick a shift'
+          pb_content_title:
+            -
+              value: 'How the hour goes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 53d635cf-f87c-55e1-9239-29ba8fdd2459
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Where it is'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a999ce8b-9224-5e57-86df-7a7175929179
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: '1450 Foundry Road, Ashford, OH 44121'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The warehouse on Foundry Road'
+                      options: {  }
+                      target_uuid: ddf86093-8b14-515e-8f8a-0a569d02a944
+                      uri: 'internal:/locations/foundry-road-warehouse'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-volunteer-orientation-where-it-is-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ad1f9ed8-ba27-54bd-95ed-714f97368314
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Thursdays, 6 to 8 pm'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Your first Sort Night?'
+                      options: {  }
+                      target_uuid: 9bb510df-d1f7-5255-8f7b-e0c2bd11f143
+                      uri: 'internal:/events/thursday-sort-night'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-volunteer-orientation-where-it-is-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 522a7cd5-5ea7-5b2b-8f9c-132e416fab6b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Contact us'
+                  pb_content_link_section_url:
+                    -
+                      title: 'A question before you come'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-volunteer-orientation-where-it-is-i3
+  apex_summary:
+    -
+      value: 'First Saturday of every month, 9 to 10 am, at the warehouse on Foundry Road.'
+  field_meta_tags:
+    -
+      value: '{"description":"First Saturdays, 9 to 10 am, at the Foundry Road warehouse. See the floor, meet the crew leads and choose the shift that suits you."}'

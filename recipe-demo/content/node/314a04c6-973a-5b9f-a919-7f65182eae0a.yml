@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 314a04c6-973a-5b9f-a919-7f65182eae0a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4a6a4db6-0e4d-507a-ae19-299e0c843525: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: programs
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-programs
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '9'
+  fw_row_list:
+    -
+      entity: 4a6a4db6-0e4d-507a-ae19-299e0c843525
+  fw_row_text:
+    -
+      value: '<p>From a truck that is a market to a Friday bag for school.</p>'
+      format: fw_basic

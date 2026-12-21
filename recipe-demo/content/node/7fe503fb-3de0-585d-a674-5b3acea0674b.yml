@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7fe503fb-3de0-585d-a674-5b3acea0674b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dde60266-8009-5ae4-9d05-e91202c444eb: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'graduates last year'
+  created:
+    -
+      value: 1795838400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-graduates-last-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: dde60266-8009-5ae4-9d05-e91202c444eb
+  fw_row_text:
+    -
+      value: '<p>48</p><p>Each one finished the full course.</p>'
+      format: fw_basic

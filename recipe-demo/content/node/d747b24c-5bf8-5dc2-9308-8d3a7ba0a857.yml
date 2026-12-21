@@ -1,0 +1,364 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d747b24c-5bf8-5dc2-9308-8d3a7ba0a857
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    202cec20-3ce3-56bf-a615-054cce0c6eac: file
+    643a5c8c-adbe-5bf3-971c-0312fd4f4096: node
+    1fa0c786-99ea-52a8-b791-e40c725b6255: node
+    b7825db9-b125-50c0-916a-eebfa971141e: node
+    30cc9a3a-a763-524f-a489-3ac5b042c610: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The depot on Route 9'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-route-9-depot
+  path:
+    -
+      alias: /locations/route-9-depot
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'The depot on Route 9 with a truck at the loading door'
+      title: ''
+      width: 1600
+      height: 1000
+      entity: 202cec20-3ce3-56bf-a615-054cce0c6eac
+  apex_location_address_street:
+    -
+      value: 'Given when you call the Food Helpline, 216-555-0111'
+  apex_location_hours:
+    -
+      value: '<p>Call 216-555-0111 for market days near here</p>'
+      format: fw_basic
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 43ef5f03-fc81-568c-b120-a20cd1f7088f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 039cb156-8a87-5232-ac6c-7e68f7c0ac81
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-place-route-9-cc3293'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-route-9-depot-name-beside-a-drawing-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a3d43023-9736-5c17-8cb5-7c7a4d5991d4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wexford County</p><p>Our second warehouse keeps the eastern routes short, so the same trucks reach further. Neighbors here saved their own stop.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Find food near you'
+                      options: {  }
+                      target_uuid: 643a5c8c-adbe-5bf3-971c-0312fd4f4096
+                      uri: 'internal:/find-help-services-near-you'
+                  pb_content_title:
+                    -
+                      value: 'The depot on Route 9'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-route-9-depot-name-beside-a-drawing-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 06af7ca1-a7a3-57ce-bb55-708b96b7551f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Address</dt><dd>Given when you call the Food Helpline, 216-555-0111</dd><dt>Hours</dt><dd>Call 216-555-0111 for market days near here</dd><dt>County</dt><dd>Wexford County</dd><dt>Partner sites</dt><dd>23 in Wexford County</dd><dt>Market stops</dt><dd>6 a month in the county</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Plan your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 77e7f8bd-3165-56c5-97d3-4d23284c563e
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'What runs here'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21d8e700-3d0a-5930-a2c3-d274994d9915
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: '6 market stops a month in Wexford'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Mobile Market'
+                      options: {  }
+                      target_uuid: 1fa0c786-99ea-52a8-b791-e40c725b6255
+                      uri: 'internal:/programs/mobile-market'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-route-9-depot-what-runs-here-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f81d0f4-b860-57d7-a11f-35594ac6eb6b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: '23 partner sites in the county'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Community Pantry Network'
+                      options: {  }
+                      target_uuid: b7825db9-b125-50c0-916a-eebfa971141e
+                      uri: 'internal:/programs/community-pantry-network'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-route-9-depot-what-runs-here-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e05eb6a-b687-588c-bc52-64b92e144370
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'One number for all seven counties'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Food Helpline'
+                      options: {  }
+                      target_uuid: 30cc9a3a-a763-524f-a489-3ac5b042c610
+                      uri: 'internal:/programs/food-helpline'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-route-9-depot-what-runs-here-i3
+  apex_summary:
+    -
+      value: 'Our second warehouse keeps the eastern routes short, so the same trucks reach further. Neighbors here saved their own stop.'
+  field_meta_tags:
+    -
+      value: '{"description":"Our second warehouse keeps the eastern routes short. The depot on Route 9 in Wexford County also serves six Mobile Market stops each month."}'

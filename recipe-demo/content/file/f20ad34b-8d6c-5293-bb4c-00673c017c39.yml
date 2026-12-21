@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f20ad34b-8d6c-5293-bb4c-00673c017c39
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-check-closed-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-check-closed-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12905
+  status:
+    -
+      value: true

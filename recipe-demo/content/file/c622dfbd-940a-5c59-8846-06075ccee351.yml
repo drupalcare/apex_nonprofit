@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c622dfbd-940a-5c59-8846-06075ccee351
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-news-phone-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-news-phone-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18744
+  status:
+    -
+      value: true

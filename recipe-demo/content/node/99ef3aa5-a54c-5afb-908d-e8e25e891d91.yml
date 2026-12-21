@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 99ef3aa5-a54c-5afb-908d-e8e25e891d91
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'households at a stop'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-households-at-a-stop
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '60'
+  fw_row_list:
+    -
+      entity: 3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e
+  fw_row_text:
+    -
+      value: '<p>That is one market morning, from loading the truck to the last customer.</p>'
+      format: fw_basic

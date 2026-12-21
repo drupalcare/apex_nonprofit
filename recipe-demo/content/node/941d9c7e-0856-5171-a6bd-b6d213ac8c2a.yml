@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 941d9c7e-0856-5171-a6bd-b6d213ac8c2a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ca41905f-02d8-5805-b8fd-0755d425b412: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: warehouses
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-warehouses
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '2'
+  fw_row_list:
+    -
+      entity: ca41905f-02d8-5805-b8fd-0755d425b412
+  fw_row_text:
+    -
+      value: '<p>One on Foundry Road in Ashford, one on Route 9 in Wexford County.</p>'
+      format: fw_basic

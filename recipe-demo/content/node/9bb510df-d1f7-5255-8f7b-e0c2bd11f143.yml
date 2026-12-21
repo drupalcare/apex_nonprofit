@@ -1,0 +1,836 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9bb510df-d1f7-5255-8f7b-e0c2bd11f143
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    956ab100-1052-5ade-93fc-f0675cf69c65: file
+    5c53e341-6be2-5382-9ee5-9e99e50ca82e: node
+    ddf86093-8b14-515e-8f8a-0a569d02a944: node
+    4a9f704d-87b1-5b02-9b21-f8f9b1d46866: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sort Night at the Foundry Road warehouse'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-event-detail
+  path:
+    -
+      alias: /events/thursday-sort-night
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-10-22T01:00:00'
+  apex_event_price:
+    -
+      value: 'None, just your time'
+  apex_event_start:
+    -
+      value: '2027-10-21T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'Four volunteers sort food under hanging lamps at night'
+      title: ''
+      width: 1600
+      height: 720
+      entity: 956ab100-1052-5ade-93fc-f0675cf69c65
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 73350203-4cba-5416-8eb5-b603f0b95963
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every Thursday, 6 to 8 pm, at the warehouse on Foundry Road.</p><p><a href="/events">Back to all events</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-event-sort-night-6a98fd'
+          pb_content_title:
+            -
+              value: 'Sort Night at the Foundry Road warehouse'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 42132b0c-0584-5d67-8281-469c13319c80
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf95bf0f-3790-5287-a5d3-0eee8d19fe1a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<table><tbody><tr><th scope="row">When</th><td>Every Thursday</td></tr><tr><th scope="row">Time</th><td>6 to 8 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Cost</th><td>None, just your time</td></tr><tr><th scope="row">Wear</th><td>Closed shoes</td></tr><tr><th scope="row">Bring</th><td>A friend, if you like</td></tr></tbody></table>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Sign up for a shift'
+                      options: {  }
+                      target_uuid: 5c53e341-6be2-5382-9ee5-9e99e50ca82e
+                      uri: 'internal:/volunteer'
+                  pb_content_title:
+                    -
+                      value: 'Key facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-detail-facts-event-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 51e77a03-817b-5ec7-95f5-294136e07e2b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>By Thursday the dock is full. By Friday morning it has to be empty again.</p><p>All week, food comes in from farms, grocery stores and food drives. Most of it arrives mixed: soup beside cereal, apples beside shampoo. A pantry cannot use a mixed pallet, so on Thursday night we take it apart and put it back together.</p><p>You work at a long table with seven or eight other people. Some check dates, some pack crates, some stack. There is music, there is coffee, and at some point somebody always finds a can with no label and the whole table has to guess.</p><p>You can sit or stand, talk or not. If lifting is hard for you, say so at the desk and ask for a table job. When the clock reaches eight we sweep the floor together, and you go home knowing what is on the trucks.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Two hours that fill the trucks'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-detail-facts-event-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d40ffec5-9af4-5f9b-9a6a-0d08020dfb57
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ba6c0a2-7a8c-5e22-b8a9-45aa47f477b1
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e695f3e6-da85-511a-8a3b-b54a78d460c2
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: cecae57a-2a22-5008-b57d-eb38a7079b37
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Give your name at the desk by the dock door, pick up an apron and leave your coat on the rack. First time here? Say so, and somebody who has done it before will walk you to a table. If you came as a group, you can ask to stay together.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-event-detail-steps-event-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '6:00 pm: Sign in'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: afafbf6c-03fe-5c45-8d2d-d0dbe2064236
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 104fbd24-3179-559a-b5f8-c65ea6515264
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Each table gets a pallet. Check every can, jar and box for dents, open seals and dates, and put the good ones in the right bin. The crew lead shows you how on the first crate, and there is a picture chart on every table for anything you are not sure about.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-event-detail-steps-event-i1-i2-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '6:15 pm: Sort'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9286b983-e763-5b6a-bc2c-be202241f04d
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 456ec212-6e5b-5f2b-b5d1-9e7999cc3a9e
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Now the bins turn into crates. Each crate follows a short list, so a pantry gets soup, grains, fruit and something for breakfast in one lift. Close it, weigh it on the scale and write the number on the side. Those numbers are the pounds we report.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-event-detail-steps-event-i1-i3-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '7:15 pm: Pack'
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 91fb38bf-9594-5815-aa80-20cb8ffdc852
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: ba5df27b-4e89-5898-9f76-59c92a244892
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Stack the crates on the dock by route, so the drivers can leave early on Friday. Then everybody takes a broom. At eight the crew lead reads out the night’s total, people clap, and you hang your apron back up until next week.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-page-event-detail-steps-event-i1-i4-i1
+                          pb_content_accordion_title:
+                            -
+                              value: '7:45 pm: Load and sweep'
+                  pb_content_title:
+                    -
+                      value: 'How the evening goes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: false
+                  pb_display_accor_show_expand:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-event-detail-steps-event-i1 pb-pattern pb-pattern--accordion-agenda'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fffdc67b-b158-5d2a-bb02-47d0ab9c8e39
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-event-sorting-fc8bcf'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-detail-steps-event-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a55dae4e-1554-5d2a-814d-9fbf1c1f3a97
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9a2fa895-5292-5c2d-9c54-2eaa94c14f94
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-place-foundry-7556b1'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-detail-links-where-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a26b0ec4-6d8b-5c8d-af3b-4d11245ddc77
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'Where it is'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-event-detail-links-where-i2 pb-pattern pb-pattern--link-directory'
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a7a3d9f1-ef66-5b7f-8608-9ff9965aa43d
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: '1450 Foundry Road, Ashford, OH 44121'
+                          pb_content_link_section_url:
+                            -
+                              title: 'The warehouse on Foundry Road'
+                              options: {  }
+                              target_uuid: ddf86093-8b14-515e-8f8a-0a569d02a944
+                              uri: 'internal:/locations/foundry-road-warehouse'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-detail-links-where-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d70c553b-1d1a-5191-aea0-0cb498a7adda
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Your first time?'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Volunteer orientation, first Saturdays'
+                              options: {  }
+                              target_uuid: 4a9f704d-87b1-5b02-9b21-f8f9b1d46866
+                              uri: 'internal:/events/volunteer-orientation'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-detail-links-where-i2-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9774f989-e994-5683-85cd-8739447207e8
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'A question before you come'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Contact us'
+                              options: {  }
+                              target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                              uri: 'internal:/contact'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-event-detail-links-where-i2-i3
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Every Thursday, 6 to 8 pm, at the warehouse on Foundry Road.'
+  field_meta_tags:
+    -
+      value: '{"description":"Every Thursday, 6 to 8 pm, at the Foundry Road warehouse: check, pack and stack the food that goes out on Friday. No experience needed."}'

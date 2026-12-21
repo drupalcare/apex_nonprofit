@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1b4d756d-1f7f-5420-85c2-9a47c60ddf91
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    051702d1-a26e-531a-b646-4779cf70deac: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Mobile Market stops a month in Delane'
+  created:
+    -
+      value: 1795867200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-mobile-market-stops-a-month-in-delane
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 051702d1-a26e-531a-b646-4779cf70deac
+  fw_row_text:
+    -
+      value: '<p>6</p><p>Fresh Rescue collects there in the morning, and the truck brings part of it back.</p>'
+      format: fw_basic

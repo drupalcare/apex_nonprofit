@@ -1,0 +1,289 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.fw_row_figure
+    - field.storage.node.fw_row_image
+    - field.storage.node.fw_row_kicker
+    - field.storage.node.fw_row_link
+    - field.storage.node.fw_row_text
+    - image.style.vvj_thumb_240
+    - node.type.fw_list_row
+    - taxonomy.vocabulary.fw_lists
+  module:
+    - image
+    - link
+    - node
+    - taxonomy
+    - text
+    - user
+    - vvja
+id: fw_rows_events
+label: Agenda
+module: views
+description: ''
+tag: ''
+base_table: node_field_data
+base_field: nid
+display:
+  default:
+    id: default
+    display_title: Default
+    display_plugin: default
+    position: 0
+    display_options:
+      title: Agenda
+      fields:
+        image:
+          id: image
+          table: node__fw_row_image
+          field: fw_row_image
+          entity_type: node
+          entity_field: fw_row_image
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_class: ''
+          element_default_classes: false
+          type: image
+          settings:
+            image_link: ''
+            image_style: vvj_thumb_240
+            image_loading:
+              attribute: lazy
+        kicker:
+          id: kicker
+          table: node__fw_row_kicker
+          field: fw_row_kicker
+          entity_type: node
+          entity_field: fw_row_kicker
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: span
+          element_class: vvj-kicker
+          element_default_classes: false
+        title:
+          id: title
+          table: node_field_data
+          field: title
+          entity_type: node
+          entity_field: title
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: span
+          element_class: vvj-title
+          element_default_classes: false
+          type: string
+          settings:
+            link_to_entity: false
+        summary:
+          id: summary
+          table: node__fw_row_text
+          field: fw_row_text
+          entity_type: node
+          entity_field: fw_row_text
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-summary
+          element_default_classes: false
+        link:
+          id: link
+          table: node__fw_row_link
+          field: fw_row_link
+          entity_type: node
+          entity_field: fw_row_link
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_type: div
+          element_class: vvj-link
+          element_default_classes: false
+        figure:
+          id: figure
+          table: node__fw_row_figure
+          field: fw_row_figure
+          entity_type: node
+          entity_field: fw_row_figure
+          plugin_id: field
+          label: ''
+          exclude: true
+          element_default_classes: false
+        nothing:
+          id: nothing
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<span class="vvj-time">{{ figure }}</span><span class="vvj-title">{{ title }}</span><span class="vvj-kicker">{{ kicker }}</span>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+        nothing_1:
+          id: nothing_1
+          table: views
+          field: nothing
+          plugin_id: custom
+          label: ''
+          exclude: false
+          alter:
+            alter_text: true
+            text: '<div class="vvj-media">{{ image }}</div><div class="vvj-body"><div class="vvj-summary">{{ summary }}</div></div>'
+          element_class: ''
+          element_default_classes: false
+          hide_empty: false
+          empty_zero: false
+      pager:
+        type: none
+        options:
+          offset: 0
+      access:
+        type: perm
+        options:
+          perm: 'access content'
+      cache:
+        type: tag
+        options: {  }
+      sorts:
+        created:
+          id: created
+          table: node_field_data
+          field: created
+          entity_type: node
+          entity_field: created
+          plugin_id: date
+          order: DESC
+      filters:
+        status:
+          id: status
+          table: node_field_data
+          field: status
+          entity_type: node
+          entity_field: status
+          plugin_id: boolean
+          value: '1'
+          group: 1
+          expose:
+            operator: ''
+        type:
+          id: type
+          table: node_field_data
+          field: type
+          entity_type: node
+          entity_field: type
+          plugin_id: bundle
+          value:
+            fw_list_row: fw_list_row
+          group: 1
+        langcode:
+          id: langcode
+          table: node_field_data
+          field: langcode
+          relationship: none
+          group_type: group
+          admin_label: ''
+          entity_type: node
+          entity_field: langcode
+          plugin_id: language
+          operator: in
+          value:
+            '***LANGUAGE_language_content***': '***LANGUAGE_language_content***'
+          group: 1
+          exposed: false
+        tid:
+          id: tid
+          table: taxonomy_term_data
+          field: uuid
+          relationship: hx_term_tid
+          group_type: group
+          admin_label: ''
+          plugin_id: string
+          operator: '='
+          value: 000fa5e8-26e3-58dd-bb65-744e30838647
+          group: 1
+          exposed: false
+          is_grouped: false
+      style:
+        type: views_vvja
+        options:
+          single_toggle: true
+          global_toggle: false
+          expand_default: first
+          transition_speed: 0.5
+          animation: none
+          enable_css: false
+          exclusive_panel: false
+          accordion_item_width: 0
+          pane_padding: 0
+          panel_gap: 0
+          enable_deeplink: true
+          deeplink_identifier: programme
+          svg_expand_content: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8.59 12 7.41" fill="currentColor" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>'
+          svg_collapse_content: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 8.59 12 7.41" fill="currentColor" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>'
+          svg_expand_all: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.41 3 9.17 18" fill="currentColor" aria-hidden="true"><path d="M12 5.83 15.17 9l1.41-1.41L12 3 7.41 7.59 8.83 9 12 5.83zm0 12.34L8.83 15l-1.41 1.41L12 21l4.59-4.59L15.17 15 12 18.17z"/></svg>'
+          svg_collapse_all: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="7.41 4 9.17 16" fill="currentColor" aria-hidden="true"><path d="M7.41 18.59 8.83 20 12 16.83 15.17 20l1.41-1.41L12 14l-4.59 4.59zm9.18-13.18L15.17 4 12 7.17 8.83 4 7.41 5.41 12 10l4.59-4.59z"/></svg>'
+          vvj_pattern: vvja_agenda
+      row:
+        type: fields
+        options:
+          default_field_elements: false
+          inline: {  }
+          separator: ''
+          hide_empty: false
+      query:
+        type: views_query
+        options: {  }
+      relationships:
+        hx_term_tid:
+          id: hx_term_tid
+          table: node_field_data
+          field: term_node_tid
+          relationship: none
+          group_type: group
+          admin_label: ''
+          plugin_id: node_term_data
+          required: true
+          vids:
+            fw_lists: fw_lists
+      display_extenders: {  }
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_link'
+        - 'config:field.storage.node.fw_row_text'
+  block_main:
+    id: block_main
+    display_title: Agenda
+    display_plugin: block
+    position: 1
+    display_options:
+      display_extenders: {  }
+      block_description: Agenda
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.fw_row_figure'
+        - 'config:field.storage.node.fw_row_image'
+        - 'config:field.storage.node.fw_row_kicker'
+        - 'config:field.storage.node.fw_row_link'
+        - 'config:field.storage.node.fw_row_text'

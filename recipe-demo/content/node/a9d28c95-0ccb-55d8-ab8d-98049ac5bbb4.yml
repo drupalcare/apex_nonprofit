@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a9d28c95-0ccb-55d8-ab8d-98049ac5bbb4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'miles or more to a store'
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-miles-or-more-to-a-store
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '5'
+  fw_row_list:
+    -
+      entity: 3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e
+  fw_row_text:
+    -
+      value: '<p>Each stop is over five miles from the nearest grocery store.</p>'
+      format: fw_basic

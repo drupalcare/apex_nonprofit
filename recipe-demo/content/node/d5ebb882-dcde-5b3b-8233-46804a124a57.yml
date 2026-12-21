@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d5ebb882-dcde-5b3b-8233-46804a124a57
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    dde60266-8009-5ae4-9d05-e91202c444eb: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: months
+  created:
+    -
+      value: 1795831200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-months
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: dde60266-8009-5ae4-9d05-e91202c444eb
+  fw_row_text:
+    -
+      value: '<p>3</p><p>The window in which we count a graduate as working.</p>'
+      format: fw_basic

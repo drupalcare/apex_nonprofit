@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f37aced5-9f55-5f42-8fde-fb0627e3b2e5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-person-rosa-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-person-rosa-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14038
+  status:
+    -
+      value: true

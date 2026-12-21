@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6fdd417b-821b-524c-9b26-6ee6f4e5dc68
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-fresh-rescue-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-fresh-rescue-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12955
+  status:
+    -
+      value: true

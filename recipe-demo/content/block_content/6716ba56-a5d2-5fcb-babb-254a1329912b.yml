@@ -1,0 +1,153 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 6716ba56-a5d2-5fcb-babb-254a1329912b
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: Highlight
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 116c009f-2d75-5d29-924b-3de138bfaf38
+          bundle: alert_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_alert_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9493346c-1cfc-5ea3-be61-64f1963cb4db
+                  bundle: accordion_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_section:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2d9bfb0b-0d07-5bf2-a7ee-76cb7c600f9d
+                          bundle: accordion_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_accordion_body:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 9634f8df-2712-5368-8820-a3d8446e0bc7
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>This is a demo of the APEX Nonprofit theme for Drupal. The charity, its people, prices and results are invented. Nothing here is an offer, and no form sends or keeps your data. No donation is taken.</p><p>See <a href="https://www.drupal.org/project/apex_nonprofit">APEX Nonprofit, free on Drupal.org</a>. <a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal sites like this. <a href="/about-this-design">About this design</a>.</p>'
+                                      format: fw_basic
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-block-apex-nonprofit-highlight-alert-bundle-slimline-i1-i1-i1
+                          pb_content_accordion_title:
+                            -
+                              value: 'APEX Nonprofit theme demo: fictional site'
+                  pb_display_accor_animated:
+                    -
+                      value: pb__animate_opacity
+                  pb_display_accor_indicator:
+                    -
+                      value: true
+                  pb_display_accor_open_first:
+                    -
+                      value: false
+                  pb_display_accor_show_expand:
+                    -
+                      value: false
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-block-apex-nonprofit-highlight-alert-bundle-slimline-i1
+          pb_display_alert_close_persist:
+            -
+              value: none
+          pb_display_alert_countdown_sec:
+            -
+              value: 5
+          pb_display_alert_dismissal_type:
+            -
+              value: none
+          pb_display_alert_show_cdown_lbl:
+            -
+              value: true
+          pb_display_alert_show_state_lbl:
+            -
+              value: false
+          pb_display_alert_state:
+            -
+              value: info
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--alert-slimline hx-sc-band-alert-slimline'
+          pb_display_show_close_button:
+            -
+              value: false

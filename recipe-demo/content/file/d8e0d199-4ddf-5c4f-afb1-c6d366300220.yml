@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d8e0d199-4ddf-5c4f-afb1-c6d366300220
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-pantries-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-pantries-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17970
+  status:
+    -
+      value: true

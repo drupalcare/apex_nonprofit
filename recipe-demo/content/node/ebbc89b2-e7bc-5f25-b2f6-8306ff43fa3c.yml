@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ebbc89b2-e7bc-5f25-b2f6-8306ff43fa3c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'dollars to pay'
+  created:
+    -
+      value: 1795975200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-dollars-to-pay-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '0'
+  fw_row_list:
+    -
+      entity: 3f71c05f-5260-5f51-a2f4-6c95ec4ebe3e
+  fw_row_text:
+    -
+      value: '<p>The food is free, and nobody asks for proof.</p>'
+      format: fw_basic

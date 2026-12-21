@@ -1,0 +1,597 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 46a0fed1-54c2-55c3-80e4-ac4e3c8f531d
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    f37aced5-9f55-5f42-8fde-fb0627e3b2e5: file
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+    9bb510df-d1f7-5255-8f7b-e0c2bd11f143: node
+    0a6a02b1-3db3-5fce-bdaf-c7f11eb65085: node
+    d5520f1c-73bc-50c2-bf22-83e32f3ddafc: node
+    0e3410ee-d715-5e2c-a77e-e78c89066312: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Rosa Ibarra'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-person
+  path:
+    -
+      alias: /leadership-and-board/rosa-ibarra
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Rosa Ibarra, a woman with long dark hair in a green top'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: f37aced5-9f55-5f42-8fde-fb0627e3b2e5
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fa05e83f-6b76-531c-86dc-4f5b08700f75
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 000905fb-3066-51d4-84c4-aaa34ab259a0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-person-rosa-a0ea70'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-hero-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dfdbbfe1-fe9b-5426-b771-ba6f31ca02a8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Executive director</p><p>Rosa runs the two warehouses, answers to the board and spends her Thursdays on the sorting floor. She is invented for this demo, like everyone on this site.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Contact the office'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'Rosa Ibarra'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-hero-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c77ca0fc-d5c6-5c82-bcbb-982aaea5848b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72c15487-2fc6-5be4-86ba-9957068a577c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-shift-sort-72b129'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-prose-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0ea4ba74-7c10-5c51-bf19-802bd8c9b88c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Rosa started on the night shift at Foundry Road, unloading bread. Within a year she could tell you which truck was late by the sound of its brakes, and which pantry would run out first when it was.</p><p>She still thinks like a loader. A plan is only good if somebody can carry it, so before a program gets a name she walks its route: the stairs, the parking, the door that sticks, the place where a person with a stroller would give up.</p><p>As director she brought in two habits. Every program puts its number on the board table four times a year. And on Thursdays, when the office closes, the people who write the reports spend two hours packing what the reports are about.</p><p>She lives in Ashford, cooks badly and grows too many tomatoes. The spare ones go on the truck.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Join her at Sort Night'
+                      options: {  }
+                      target_uuid: 9bb510df-d1f7-5255-8f7b-e0c2bd11f143
+                      uri: 'internal:/events/thursday-sort-night'
+                  pb_content_title:
+                    -
+                      value: 'From the dock to the desk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-prose-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--media-row hx-sc-features-two-columns-media-row'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1cdc6342-dd8f-5d3c-b498-b777fd95870c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>If you have never carried the box, you do not know how heavy the plan is.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Rosa Ibarra, executive director'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-pull-quote hx-sc-prose-simple-pull-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 915ca8e2-91dd-5560-a339-5a78c70de289
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1133e0df-da96-5dd1-b010-435269cc28ab
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'The others at the table'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-about-person-links-people-i1 pb-pattern pb-pattern--link-directory'
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3e311072-e594-52df-9498-dfa87b11e952
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Board member'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Denise Carver'
+                              options: {  }
+                              target_uuid: 0a6a02b1-3db3-5fce-bdaf-c7f11eb65085
+                              uri: 'internal:/leadership-and-board/denise-carver'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-person-links-people-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 773311b7-52fb-5900-b45e-6b35c6dc3579
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'Board treasurer'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Marcus Webb'
+                              options: {  }
+                              target_uuid: d5520f1c-73bc-50c2-bf22-83e32f3ddafc
+                              uri: 'internal:/leadership-and-board/marcus-webb'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-person-links-people-i1-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1466ff94-6296-5a5b-9962-5c304f5c4560
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: 'How the board works'
+                          pb_content_link_section_url:
+                            -
+                              title: 'Leadership and board'
+                              options: {  }
+                              target_uuid: 0e3410ee-d715-5e2c-a77e-e78c89066312
+                              uri: 'internal:/leadership-and-board'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-person-links-people-i1-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 75a36bd6-a315-5b34-b29c-2df992e97334
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-board-table-06ccfb'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-person-links-people-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  apex_summary:
+    -
+      value: 'Executive director'
+  field_meta_tags:
+    -
+      value: '{"description":"Rosa Ibarra, executive director of APEX Nonprofit, runs the two warehouses and spends her Thursdays on the sorting floor. An invented person."}'

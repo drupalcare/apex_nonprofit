@@ -1,0 +1,517 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b0b75776-9a25-5fde-8633-dfbba4eabaa0
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    220eaf70-00ef-542e-8820-365f62b2232a: file
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+    b7825db9-b125-50c0-916a-eebfa971141e: node
+    f9106af9-184f-5841-ba06-d90b69500137: node
+    ddca8663-5c62-524a-970d-b7c46d6b2763: node
+    295d536e-5b59-5b8c-abcc-250547e97156: node
+    2f5371ee-bdeb-549e-b153-a6caacddbfad: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Fiscal year 2026 in six numbers'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-fiscal-numbers
+  path:
+    -
+      alias: /news/fiscal-year-2026-numbers
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 1
+  apex_body:
+    -
+      value: '<p>Six numbers from the last fiscal year, and how each is counted.</p><h2>The six numbers</h2><p>Last year we put 19.4 million meals on the tables of 148,000 neighbors. A meal is 1.2 pounds of food, so 19.4 million meals is 23.3 million pounds, and every pound was weighed at the dock.</p><p>A neighbor is one person, counted once. Partner sites sign people in, and we take out the repeats by household, so twelve visits by one family count as one family.</p><p>The food moved through 212 partner sites: pantries, kitchens and shelters in seven counties that people already know and trust.</p><p>Volunteers gave 94,000 hours. Most shifts last two hours.</p><p>Navigators helped file 5,900 benefit applications. A form that stays in a drawer helps nobody, and this number counts the forms that did not.</p><p>We do not round up. When we could not measure something, we left it out of the totals, and we said so.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A dock scale with a crate and a clipboard beside it'
+      title: ''
+      width: 1600
+      height: 720
+      entity: 220eaf70-00ef-542e-8820-365f62b2232a
+  apex_published_date:
+    -
+      value: '2027-02-16T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 497cae3e-9c3c-5e4e-b350-e8b6f5cb4dd4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Our numbers, February 16, 2027</strong></p><p>Six numbers from the last fiscal year, and how each is counted.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Fiscal year 2026 in six numbers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cfca885c-ba0b-5d4d-a8bd-4f2f303b9655
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every pound is weighed at the dock when it arrives and again when it leaves.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_nonprofit:nonprofit-impact-scale-e057c4'
+          pb_content_title:
+            -
+              value: 'Weighed, not estimated'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4e0dc7ae-26a3-54c3-bbed-f80750519444
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f9d3adb7-39a0-5b43-8664-6d9517723b6f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Last year we put 19.4 million meals on the tables of 148,000 neighbors. A meal is 1.2 pounds of food, so 19.4 million meals is 23.3 million pounds, and every pound was weighed at the dock.</p><p>A neighbor is one person, counted once. Partner sites sign people in, and we take out the repeats by household, so twelve visits by one family count as one family.</p><p>The food moved through 212 partner sites: pantries, kitchens and shelters in seven counties that people already know and trust.</p><p>Volunteers gave 94,000 hours. Most shifts last two hours.</p><p>Navigators helped file 5,900 benefit applications. A form that stays in a drawer helps nobody, and this number counts the forms that did not.</p><p>We do not round up. When we could not measure something, we left it out of the totals, and we said so.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The six numbers'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 07c86c0f-0eb9-5ae8-a289-80f828e6f951
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Year</dt><dd>Fiscal year 2026</dd><dt>Meals</dt><dd>19.4 million</dd><dt>Neighbors</dt><dd>148,000, each counted once</dd><dt>Pounds</dt><dd>23.3 million, weighed</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Our impact'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d2111e8-8738-5c7f-846d-30c1547fc44b
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i3
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a0abfd1b-f4dc-5ae5-aa4b-97586eff202c
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'Community Pantry Network'
+                              options: {  }
+                              target_uuid: b7825db9-b125-50c0-916a-eebfa971141e
+                              uri: 'internal:/programs/community-pantry-network'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1fd160f9-eba8-5c60-adc5-5fe5be8002f4
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'Benefits Navigation'
+                              options: {  }
+                              target_uuid: f9106af9-184f-5841-ba06-d90b69500137
+                              uri: 'internal:/programs/benefits-navigation'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6ea9bcd8-6ce0-52bf-a29f-f657fe660dfb
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: News
+                          pb_content_link_section_url:
+                            -
+                              title: 'Why we closed the Fresh Start delivery pilot'
+                              options: {  }
+                              target_uuid: ddca8663-5c62-524a-970d-b7c46d6b2763
+                              uri: 'internal:/news/fresh-start-closed'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 82564b7b-1b6f-598d-8e0f-c4235dcaf3d5
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Story
+                          pb_content_link_section_url:
+                            -
+                              title: 'Marta and the $340 form'
+                              options: {  }
+                              target_uuid: 295d536e-5b59-5b8c-abcc-250547e97156
+                              uri: 'internal:/stories/marta'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fiscal-numbers-body-beside-related-links-i3-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 820cbc05-df26-5763-b6d5-9b8a8790eda5
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38ac547a-e2f5-5ebc-9af2-f556e0f8124c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One email: where the food went and what we need next.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Get the letter'
+                      options: {  }
+                      target_uuid: 2f5371ee-bdeb-549e-b153-a6caacddbfad
+                      uri: 'internal:/newsletter'
+                  pb_content_title:
+                    -
+                      value: 'Numbers like these, once a month'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-fiscal-numbers-closing-band-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-letter'
+  apex_summary:
+    -
+      value: 'Six numbers from the last fiscal year, and how each is counted.'
+  field_meta_tags:
+    -
+      value: '{"description":"Meals, neighbors, sites, pounds, hours and forms: six numbers from fiscal year 2026, and how each one is counted."}'

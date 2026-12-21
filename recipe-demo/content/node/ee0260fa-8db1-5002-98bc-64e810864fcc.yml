@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ee0260fa-8db1-5002-98bc-64e810864fcc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1ce41c7a-9d48-5158-bddb-a0b855469b5c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'sites in Garrick County'
+  created:
+    -
+      value: 1795798800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sites-in-garrick-county
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 1ce41c7a-9d48-5158-bddb-a0b855469b5c
+  fw_row_text:
+    -
+      value: '<p>21</p><p>Most are in church halls, and many now have a refrigerator.</p>'
+      format: fw_basic

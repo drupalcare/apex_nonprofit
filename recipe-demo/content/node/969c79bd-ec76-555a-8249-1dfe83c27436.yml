@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 969c79bd-ec76-555a-8249-1dfe83c27436
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'neighbors short of food, an estimate'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-neighbors-short-of-food-an-estimate
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '172,000'
+  fw_row_list:
+    -
+      entity: e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf
+  fw_row_text:
+    -
+      value: '<p>About one in six people who live in the seven counties.</p><p>We estimate it from county health surveys. Last year we reached 148,000 people. The gap is why we write letters as well as load trucks.</p>'
+      format: fw_basic

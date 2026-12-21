@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9e3803b3-7d90-5faf-8828-4f5f777e51c8
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who counts as a neighbor?'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-who-counts-as-a-neighbor
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>One person, counted once. Partner sites sign people in and we remove repeats by household, so twelve visits by one family are not twelve families.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Who counts as a neighbor?'

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: bea20844-997f-5777-9460-0b96e0950ae1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-story-walter-detail-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-story-walter-detail-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28122
+  status:
+    -
+      value: true

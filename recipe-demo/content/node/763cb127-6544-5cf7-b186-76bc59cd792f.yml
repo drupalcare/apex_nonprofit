@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 763cb127-6544-5cf7-b186-76bc59cd792f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    502d5a5e-6ab2-5692-90ec-54ff0b565f5b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: students
+  created:
+    -
+      value: 1795906800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-students
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 502d5a5e-6ab2-5692-90ec-54ff0b565f5b
+  fw_row_text:
+    -
+      value: '<p>4,200</p><p>Each one carries a bag home every Friday of the school year.</p>'
+      format: fw_basic

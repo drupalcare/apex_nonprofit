@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fae01679-df9d-5d72-8e19-c4b4fd8d6a13
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    02d446b6-7f58-5dc6-885d-62bbfdfe0132: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'sites in Ashford County'
+  created:
+    -
+      value: 1795914000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sites-in-ashford-county
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 02d446b6-7f58-5dc6-885d-62bbfdfe0132
+  fw_row_text:
+    -
+      value: '<p>58</p><p>The most of any county, and the home of our sorting floor.</p>'
+      format: fw_basic

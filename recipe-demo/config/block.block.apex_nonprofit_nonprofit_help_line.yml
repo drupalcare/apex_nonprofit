@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:0b4a33ab-6cfb-5de7-b189-3559c1fd4b11'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_nonprofit
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-header-block
+id: apex_nonprofit_nonprofit_help_line
+theme: apex_nonprofit
+region: header
+weight: 0
+provider: null
+plugin: 'block_content:0b4a33ab-6cfb-5de7-b189-3559c1fd4b11'
+settings:
+  id: 'block_content:0b4a33ab-6cfb-5de7-b189-3559c1fd4b11'
+  label: 'Header text'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

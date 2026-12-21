@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 43ca7055-6475-586f-b441-d44001666e95
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-backpack-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-backpack-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22028
+  status:
+    -
+      value: true

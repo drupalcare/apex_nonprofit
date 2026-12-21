@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 277d8000-c261-5d6c-9e1a-80b4278d13e4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a65614d7-5637-561e-9252-819165531200: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Mobile Market stops a month'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-mobile-market-stops-a-month
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '34'
+  fw_row_list:
+    -
+      entity: a65614d7-5637-561e-9252-819165531200
+  fw_row_text:
+    -
+      value: '<p>Each one is over five miles from the nearest grocery store.</p>'
+      format: fw_basic

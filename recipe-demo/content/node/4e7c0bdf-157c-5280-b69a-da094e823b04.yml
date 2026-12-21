@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4e7c0bdf-157c-5280-b69a-da094e823b04
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    086d0f2d-cb21-58e1-abc9-b0e2b0b3739d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'of members live in Meridian'
+  created:
+    -
+      value: 1795881600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-of-members-live-in-meridian
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 086d0f2d-cb21-58e1-abc9-b0e2b0b3739d
+  fw_row_text:
+    -
+      value: '<p>A third</p><p>Meridian County is home to a third of our Senior Box members.</p>'
+      format: fw_basic

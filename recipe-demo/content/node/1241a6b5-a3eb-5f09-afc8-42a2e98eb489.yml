@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1241a6b5-a3eb-5f09-afc8-42a2e98eb489
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ca41905f-02d8-5805-b8fd-0755d425b412: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'neighbors volunteer'
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-neighbors-volunteer
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6,800'
+  fw_row_list:
+    -
+      entity: ca41905f-02d8-5805-b8fd-0755d425b412
+  fw_row_text:
+    -
+      value: '<p>Students, retired teachers, night-shift nurses and one whole bowling team.</p><p>They sort, pack and drive. Some come once a year, some come every Thursday, and both keep the trucks full.</p>'
+      format: fw_basic

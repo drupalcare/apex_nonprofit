@@ -1,0 +1,535 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 10a58ee0-70d8-521c-93ac-c5c825b424f9
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    f48a312c-5dd6-5222-af26-64568be1265f: file
+    ddf86093-8b14-515e-8f8a-0a569d02a944: node
+    f9106af9-184f-5841-ba06-d90b69500137: node
+    08422461-0e93-5427-8cdb-15aee446db28: node
+    295d536e-5b59-5b8c-abcc-250547e97156: node
+    b0b75776-9a25-5fde-8633-dfbba4eabaa0: node
+    2f5371ee-bdeb-549e-b153-a6caacddbfad: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Our navigators will fill in the form with you'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-news
+  path:
+    -
+      alias: /news/benefits-forms
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Food, health and utility aid all begin with paperwork. You do not have to do it alone: we will sit at the table with you until it is done.</p><h2>Bring the letter</h2><p>Last year our navigators helped file 5,900 applications. Most of them started with an envelope nobody wanted to open.</p><p>The form is long. It asks for the same date three times, in three different ways. It wants a pay stub from a job you left in spring. People start it, stop at page four and put it in a drawer, and the help they could have asked for stays where it was.</p><p>So sit down with one of us. A navigator reads each question out loud in plain words, writes the answer where it belongs and tells you what is still missing. If a paper has to come from somewhere else, we work out together who to ask for it.</p><p>Come on a Tuesday between 10 am and 1 pm, to the front desk at the Foundry Road warehouse. Bring any letters you have had, even the ones you have not opened. Bring whoever helps you at home. If you would rather talk first, call the Food Helpline at 216-555-0111.</p><p>We cannot decide who gets help; the agencies do that. What we can do is help you finish the form. And while you wait for an answer, take a bag of groceries home. Nobody asks for proof.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A navigator and a neighbor fill in a form together at a table'
+      title: ''
+      width: 1600
+      height: 600
+      entity: f48a312c-5dd6-5222-af26-64568be1265f
+  apex_published_date:
+    -
+      value: '2027-06-08T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5f1b47a2-a39e-54b8-a04d-d735fd28c994
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Food, health and utility aid all begin with paperwork. You do not have to do it alone: we will sit at the table with you until it is done.</p><p><strong>Benefits, June 8, 2027</strong></p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Our navigators will fill in the form with you'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e1b5c946-892b-5794-9590-8d657bcea642
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A navigator and a neighbor at the front desk on Foundry Road. Both are invented for this demo.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_nonprofit:nonprofit-news-form-8ff6df'
+          pb_content_title:
+            -
+              value: 'One table, two chairs'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 67da0f89-2cfe-5589-a716-d36e3594f053
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df872312-57b5-5716-8205-a8dae2528f38
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Last year our navigators helped file 5,900 applications. Most of them started with an envelope nobody wanted to open.</p><p>The form is long. It asks for the same date three times, in three different ways. It wants a pay stub from a job you left in spring. People start it, stop at page four and put it in a drawer, and the help they could have asked for stays where it was.</p><p>So sit down with one of us. A navigator reads each question out loud in plain words, writes the answer where it belongs and tells you what is still missing. If a paper has to come from somewhere else, we work out together who to ask for it.</p><p>Come on a Tuesday between 10 am and 1 pm, to the front desk at the Foundry Road warehouse. Bring any letters you have had, even the ones you have not opened. Bring whoever helps you at home. If you would rather talk first, call the Food Helpline at <a href="tel:+12165550111">216-555-0111</a>.</p><p>We cannot decide who gets help; the agencies do that. What we can do is help you finish the form. And while you wait for an answer, take a bag of groceries home. Nobody asks for proof.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Bring the letter'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-article-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e238fa7-8db3-5600-9601-8ad890a59efe
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<table><tbody><tr><th scope="row">When</th><td>Tuesdays, 10 am to 1 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Bring</th><td>Any letters you have had</td></tr><tr><th scope="row">Ask for</th><td>A navigator</td></tr></tbody></table>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Plan your visit'
+                      options: {  }
+                      target_uuid: ddf86093-8b14-515e-8f8a-0a569d02a944
+                      uri: 'internal:/locations/foundry-road-warehouse'
+                  pb_content_title:
+                    -
+                      value: 'The front desk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-article-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d74e421-c6d7-58c5-b626-61b6015af200
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-news-prose-article-i3
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9a7d0cb0-72f4-599f-a849-4833f7f9f00e
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'Benefits Navigation'
+                              options: {  }
+                              target_uuid: f9106af9-184f-5841-ba06-d90b69500137
+                              uri: 'internal:/programs/benefits-navigation'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-news-prose-article-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 67cefcd9-6cf0-586b-807a-f4e3a3d1b4d2
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Event
+                          pb_content_link_section_url:
+                            -
+                              title: 'Benefits front desk hours'
+                              options: {  }
+                              target_uuid: 08422461-0e93-5427-8cdb-15aee446db28
+                              uri: 'internal:/events/benefits-front-desk'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-news-prose-article-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ae3111b8-baa4-5041-adc9-c02899a6bdbc
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Story
+                          pb_content_link_section_url:
+                            -
+                              title: 'Marta and the $340 form'
+                              options: {  }
+                              target_uuid: 295d536e-5b59-5b8c-abcc-250547e97156
+                              uri: 'internal:/stories/marta'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-news-prose-article-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b363f7c6-a912-582a-bd69-83b889c3e2d6
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: News
+                          pb_content_link_section_url:
+                            -
+                              title: 'Fiscal year 2026 in six numbers'
+                              options: {  }
+                              target_uuid: b0b75776-9a25-5fde-8633-dfbba4eabaa0
+                              uri: 'internal:/news/fiscal-year-2026-numbers'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-news-prose-article-i3-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 233b8433-a1c0-5ef1-94f3-779e5f217b29
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fad60723-4dcb-5449-b8b1-d4b521127413
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One email: where the food went and what we need next.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Get the letter'
+                      options: {  }
+                      target_uuid: 2f5371ee-bdeb-549e-b153-a6caacddbfad
+                      uri: 'internal:/newsletter'
+                  pb_content_title:
+                    -
+                      value: 'News like this, once a month'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-news-closing-letter-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-letter'
+  apex_summary:
+    -
+      value: 'Food, health and utility aid all begin with paperwork. You do not have to do it alone: we will sit at the table with you until it is done.'
+  field_meta_tags:
+    -
+      value: '{"description":"Food, health and utility aid begin with paperwork. Our navigators sit with you on Tuesdays and fill in the form together, until it is done."}'

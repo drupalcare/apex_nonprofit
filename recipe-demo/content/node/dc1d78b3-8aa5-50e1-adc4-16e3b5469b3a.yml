@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dc1d78b3-8aa5-50e1-adc4-16e3b5469b3a
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What does $25 buy?'
+  created:
+    -
+      value: 1795932000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-does-25-buy
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>About 50 meals. A meal is 1.2 pounds of food, so that is close to 60 pounds, weighed at the dock.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What does $25 buy?'

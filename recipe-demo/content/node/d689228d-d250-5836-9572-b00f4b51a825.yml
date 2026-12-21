@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d689228d-d250-5836-9572-b00f4b51a825
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    49dadb75-c9d9-5532-bc94-1e3f5875f468: file
+    000fa5e8-26e3-58dd-bb65-744e30838647: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Volunteer orientation: start here'
+  created:
+    -
+      value: 1796104800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-volunteer-orientation-start-here
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1st Sat'
+  fw_row_image:
+    -
+      alt: 'Volunteer orientation: start here'
+      title: ''
+      width: 1600
+      height: 720
+      entity: 49dadb75-c9d9-5532-bc94-1e3f5875f468
+  fw_row_kicker:
+    -
+      value: 'Every month'
+  fw_row_list:
+    -
+      entity: 000fa5e8-26e3-58dd-bb65-744e30838647
+  fw_row_text:
+    -
+      value: '<p><strong>First Saturdays, 9 to 10 am, Foundry Road warehouse.</strong> See the floor, meet the crew leads and choose the shift that suits you. <a href="/events/volunteer-orientation">About orientation</a></p>'
+      format: fw_basic

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cde011a4-bcb7-5ad9-9aae-550d54367601
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ca41905f-02d8-5805-b8fd-0755d425b412: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'hours last year'
+  created:
+    -
+      value: 1795968000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hours-last-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '94,000'
+  fw_row_list:
+    -
+      entity: ca41905f-02d8-5805-b8fd-0755d425b412
+  fw_row_text:
+    -
+      value: '<p>That is the reason 91 cents of each dollar can go to food and programs.</p>'
+      format: fw_basic

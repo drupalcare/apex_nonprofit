@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 49dadb75-c9d9-5532-bc94-1e3f5875f468
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-volunteer-table-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-volunteer-table-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 12703
+  status:
+    -
+      value: true

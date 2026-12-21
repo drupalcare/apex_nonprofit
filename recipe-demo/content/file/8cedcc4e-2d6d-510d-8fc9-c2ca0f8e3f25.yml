@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8cedcc4e-2d6d-510d-8fc9-c2ca0f8e3f25
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-senior-box-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-senior-box-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27318
+  status:
+    -
+      value: true

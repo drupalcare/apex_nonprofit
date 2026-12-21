@@ -1,0 +1,45 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4a430808-1ab5-5f8c-b63f-8e21006901ce
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What do you do when you cannot measure something?'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-what-do-you-do-when-you-cannot-measure-something
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>We say so, and we leave it out of the totals.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'What do you do when you cannot measure something?'
+  field_meta_tags:
+    -
+      value: '{"title":"What do you do when you cannot measure something?"}'

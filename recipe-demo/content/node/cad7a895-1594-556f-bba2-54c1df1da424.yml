@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cad7a895-1594-556f-bba2-54c1df1da424
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4a6a4db6-0e4d-507a-ae19-299e0c843525: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: volunteers
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-volunteers
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6,800'
+  fw_row_list:
+    -
+      entity: 4a6a4db6-0e4d-507a-ae19-299e0c843525
+  fw_row_text:
+    -
+      value: '<p>They gave 94,000 hours last year, most of them two at a time.</p>'
+      format: fw_basic

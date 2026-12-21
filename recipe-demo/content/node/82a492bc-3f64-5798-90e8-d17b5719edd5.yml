@@ -1,0 +1,1030 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82a492bc-3f64-5798-90e8-d17b5719edd5
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+    fc32b467-8ab6-58fe-8580-c96bbada696c: node
+    5c53e341-6be2-5382-9ee5-9e99e50ca82e: node
+    366f2872-ae0e-548b-bb83-e77dd58b3972: node
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Ways to Give'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-ways-to-give
+  path:
+    -
+      alias: /ways-to-give
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Give once, give monthly, leave a gift in a will or give two hours. See what $25, $50 and $90 can do, and where every dollar goes."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: dcf88403-4989-55c1-b136-2914aec160ea
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Twenty-five dollars is about 50 meals. Start there, or give in the way that suits you.</p><p><a href="#give-amounts">Choose an amount</a> <a href="/financials-and-accountability">Open our accounts</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-give-table-e31476'
+          pb_content_title:
+            -
+              value: 'Ways to Give'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-mist hx-sc-hero-mist'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '500'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1901eba0-be80-5e8f-9a9a-91ec9b026506
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="give-amounts">What your gift can do</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d703f143-37dd-57cf-9598-53cc1837b664
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e2839a2b-b6d7-5491-a3df-9f05c48903a0
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-ways-to-give-pricing-gifts-i1
+                  wg_content_tier_facts:
+                    -
+                      value: 'Enough to fill the shelf of one small pantry for a morning.'
+                    -
+                      value: 'A meal is 1.2 pounds of food.'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: 'Give $25'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: 'Fifty meals'
+                  wg_content_tier_note:
+                    -
+                      value: 'Demo site: no donation is taken.'
+                  wg_content_tier_price:
+                    -
+                      value: $25
+                  wg_content_tier_unit:
+                    -
+                      value: 'fills a shelf'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d26ec6eb-ff9c-56dc-920a-dd64dfb4f223
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-ways-to-give-pricing-gifts-i2
+                  wg_content_tier_facts:
+                    -
+                      value: 'A week of breakfasts, lunches and dinners for a family of four.'
+                    -
+                      value: 'One dollar is about two meals.'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: 'Give $50'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: 'A hundred meals'
+                  wg_content_tier_note:
+                    -
+                      value: 'Demo site: no donation is taken.'
+                  wg_content_tier_price:
+                    -
+                      value: $50
+                  wg_content_tier_unit:
+                    -
+                      value: 'feeds a family'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0fef444d-a1ce-5036-8a52-c3e7bf0f4633
+                  bundle: wg_tier_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-ways-to-give-pricing-gifts-i3
+                  wg_content_tier_facts:
+                    -
+                      value: 'A bag of food goes home every Friday until summer.'
+                    -
+                      value: 'It rides in the school backpack, so nobody is singled out.'
+                  wg_content_tier_featured:
+                    -
+                      value: false
+                  wg_content_tier_link:
+                    -
+                      title: 'Give $90'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  wg_content_tier_name:
+                    -
+                      value: 'A school year of Fridays'
+                  wg_content_tier_note:
+                    -
+                      value: 'Demo site: no donation is taken.'
+                  wg_content_tier_price:
+                    -
+                      value: $90
+                  wg_content_tier_unit:
+                    -
+                      value: 'feeds a student'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--tiers hx-sc-features-grid-tiers'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7e4775a-d08b-5877-8b23-272106cdf1df
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ff655d2b-2a55-5eca-9151-e77dfcfea0da
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 75b8233d-b421-561e-adad-49afe101a876
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-buy-fifty-fcbdda'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dd6aeba8-8675-52fd-9625-239c76ce5bab
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>One dollar is about two meals. Twenty-five dollars is about 50, enough to fill the shelf of one small pantry for a morning.</p><p>You pick the amount. Every size helps someone sit down to dinner.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              uri: 'internal:#give-amounts'
+                              title: 'See what an amount can do'
+                              options: {  }
+                          pb_content_title:
+                            -
+                              value: 'One gift, this week'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Give once'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8cec9014-3c80-5ae9-bc55-deefebe4346c
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3bbe847f-920d-52fd-9e16-498e6b670130
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-give-monthly-44b49e'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8a43f203-3dbf-5340-8b1f-70c547660938
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Need does not stop after the holidays. A monthly gift lets us plan for winter, when the lines at the pantries are longest.</p><p>Pick a small amount you will not miss. Twelve small gifts add up to a steady one.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask about monthly giving'
+                              options: {  }
+                              target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                              uri: 'internal:/contact'
+                          pb_content_title:
+                            -
+                              value: 'A gift for every month'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Give monthly'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39067d7e-1344-5ee2-bc5d-4100da5a68b8
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: af533dda-db45-507d-b8b0-7fe86c498566
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-story-walter-7177c4'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c670a3e1-4f4b-5ac5-8e12-5b44cc3ec0bb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Walter Pruitt drove for us for years. When he died he left us his house, and it bought a truck. His is a sample story with an invented neighbor.</p><p>If you are thinking of something like it, write to us and we will talk it through.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read Walter’s story'
+                              options: {  }
+                              target_uuid: fc32b467-8ab6-58fe-8580-c96bbada696c
+                              uri: 'internal:/stories/walter-pruitt'
+                          pb_content_title:
+                            -
+                              value: 'The house that became a truck'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Give in a will'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f87ef9c-e30d-5619-bacb-c36fc258751a
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7ddf49d1-347b-5d92-90bb-2cf856ddb8f8
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-help-volunteer-3ae94a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b89bb7a1-4fae-5dd1-97ab-6ed08df4543e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>You do not need money to help. Sort, pack or drive with 6,800 neighbors who gave 94,000 hours last year.</p><p>Most shifts last two hours, and no experience is needed.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Find a shift'
+                              options: {  }
+                              target_uuid: 5c53e341-6be2-5382-9ee5-9e99e50ca82e
+                              uri: 'internal:/volunteer'
+                          pb_content_title:
+                            -
+                              value: 'Two hours, and good company'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-ways-to-give-tabs-give-i4-i2
+                  pb_content_tab_name:
+                    -
+                      value: 'Give your time'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Four ways to give'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5486fc51-9f60-5902-995b-5fc306807a6f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62a99b73-4101-598e-820a-d40ad38e6f8b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_nonprofit:nonprofit-impact-dollar-861e76'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-ways-to-give-facts-give-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 945da1f7-e3e1-5a6a-a562-8f169c8e9f1f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Count the coins. Out of every hundred cents, 91 go to food and programs.</p><table><tbody><tr><th scope="row">Tan</th><td>91 cents</td><td>Food and programs</td></tr><tr><th scope="row">Red</th><td>6 cents</td><td>Fundraising</td></tr><tr><th scope="row">White</th><td>3 cents</td><td>Running the office</td></tr></tbody></table>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Open our accounts'
+                      options: {  }
+                      target_uuid: 366f2872-ae0e-548b-bb83-e77dd58b3972
+                      uri: 'internal:/financials-and-accountability'
+                  pb_content_title:
+                    -
+                      value: 'Where every dollar goes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-ways-to-give-facts-give-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 66188e42-050d-536c-b55d-216ca448ce3e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Something else? <a href="/contact">Ask us</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Before you give'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3e255d90-33a4-525e-b18a-9764b08cd213
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_give
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7b6e19ec-5f4c-5f59-804e-c353e98a375c
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 76d54cd5-19c6-542f-9ee8-f27607ae337c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Their gifts helped share 19.4 million meals last year.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Our impact'
+                      options: {  }
+                      target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                      uri: 'internal:/our-impact'
+                  pb_content_title:
+                    -
+                      value: 'See what your neighbors did'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-ways-to-give-closing-give-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-neighbors'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

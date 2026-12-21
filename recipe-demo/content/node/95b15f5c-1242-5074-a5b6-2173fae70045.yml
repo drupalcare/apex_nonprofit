@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 95b15f5c-1242-5074-a5b6-2173fae70045
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6d44a259-f7fb-591c-8116-121fa41e555d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'kinds of aid'
+  created:
+    -
+      value: 1795856400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-kinds-of-aid
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 6d44a259-f7fb-591c-8116-121fa41e555d
+  fw_row_text:
+    -
+      value: '<p>3</p><p>Food, health and utility aid.</p>'
+      format: fw_basic

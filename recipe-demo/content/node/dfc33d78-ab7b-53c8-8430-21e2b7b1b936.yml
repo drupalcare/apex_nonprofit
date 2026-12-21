@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dfc33d78-ab7b-53c8-8430-21e2b7b1b936
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'years of rising need'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-years-of-rising-need
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '5'
+  fw_row_list:
+    -
+      entity: e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf
+  fw_row_text:
+    -
+      value: '<p>From 108,000 neighbors in 2022 to 148,000 in 2026.</p>'
+      format: fw_basic

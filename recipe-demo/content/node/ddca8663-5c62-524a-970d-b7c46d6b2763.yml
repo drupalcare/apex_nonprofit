@@ -1,0 +1,516 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ddca8663-5c62-524a-970d-b7c46d6b2763
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    f20ad34b-8d6c-5293-bb4c-00673c017c39: file
+    1d647990-f32f-5dd9-856b-34cc0c1dc96e: node
+    1fa0c786-99ea-52a8-b791-e40c725b6255: node
+    b0b75776-9a25-5fde-8633-dfbba4eabaa0: node
+    b0de3731-c80d-521a-b1f9-1e72ed8642c8: node
+    2f5371ee-bdeb-549e-b153-a6caacddbfad: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why we closed the Fresh Start delivery pilot'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-fresh-start-closed
+  path:
+    -
+      alias: /news/fresh-start-closed
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 2
+  apex_body:
+    -
+      value: '<p>Each program names one number before it starts. Fresh Start did not move its number, so we ended it.</p><h2>What the number said</h2><p>Fresh Start was a delivery pilot. Boxes of groceries went to the doors of neighbors who could not reach a pantry. We began it because the idea was good, and because we could see no other way to reach those neighbors.</p><p>Before it began, Fresh Start named one number: how many households were still being reached after the first month. A program that cannot name its number does not start. Four times a year the number went to the board table.</p><p>For fourteen months it did not move. We tried a different route, a different day and a different box. The board then voted to close it, and we published the number and the reason on the day it ended.</p><p>We have closed two programs in ten years. A program that does not work takes the truck, the volunteers and the money that something else could use. So we close it, and we say so out loud.</p><p>The truck time went to the Mobile Market, where each stop reaches neighbors who live far from a store. If you want the longer account of what we learned, we wrote it as a story.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A closed door with a handwritten notice on it'
+      title: ''
+      width: 1600
+      height: 900
+      entity: f20ad34b-8d6c-5293-bb4c-00673c017c39
+  apex_published_date:
+    -
+      value: '2027-04-20T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aa4cbca9-0562-5015-b5cd-906f6a059fa2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Programs, April 20, 2027</strong></p><p>Each program names one number before it starts. Fresh Start did not move its number, so we ended it.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Why we closed the Fresh Start delivery pilot'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 37b1a527-bdbb-585a-88b6-c9bd818e5f9e
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Fresh Start ended in April. The notice says why, and where the truck time went.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_nonprofit:nonprofit-check-closed-0afd20'
+          pb_content_title:
+            -
+              value: 'The notice on the door'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d5988042-98df-54ec-88a8-02408a447966
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c0e88e4f-22dd-5d54-b1f6-2de5adc6fd78
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Fresh Start was a delivery pilot. Boxes of groceries went to the doors of neighbors who could not reach a pantry. We began it because the idea was good, and because we could see no other way to reach those neighbors.</p><p>Before it began, Fresh Start named one number: how many households were still being reached after the first month. A program that cannot name its number does not start. Four times a year the number went to the board table.</p><p>For fourteen months it did not move. We tried a different route, a different day and a different box. The board then voted to close it, and we published the number and the reason on the day it ended.</p><p>We have closed two programs in ten years. A program that does not work takes the truck, the volunteers and the money that something else could use. So we close it, and we say so out loud.</p><p>The truck time went to the Mobile Market, where each stop reaches neighbors who live far from a store. If you want the longer account of what we learned, we wrote it as a story.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What the number said'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b4571c04-87b9-5345-a8db-6cfe89b8a6be
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>Program</dt><dd>Fresh Start, a delivery pilot</dd><dt>Ran for</dt><dd>Fourteen months</dd><dt>Result</dt><dd>Its number did not move</dd><dt>Next</dt><dd>The truck time went to Mobile Market stops</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read the story'
+                      options: {  }
+                      target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                      uri: 'internal:/stories/a-program-we-closed'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c9f0dea-7f40-5a4c-83b1-e3caa10aa8f4
+                  bundle: link_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i3
+                  pb_link_section_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0c4e17be-47d2-5886-96a8-91ca4d01afd0
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Program
+                          pb_content_link_section_url:
+                            -
+                              title: 'Mobile Market'
+                              options: {  }
+                              target_uuid: 1fa0c786-99ea-52a8-b791-e40c725b6255
+                              uri: 'internal:/programs/mobile-market'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: b9d190ab-2209-57e1-afac-fddf3e3147ed
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Story
+                          pb_content_link_section_url:
+                            -
+                              title: 'A program we closed'
+                              options: {  }
+                              target_uuid: 1d647990-f32f-5dd9-856b-34cc0c1dc96e
+                              uri: 'internal:/stories/a-program-we-closed'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i3-i2
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 104f612a-68ab-5485-b345-b5cdf2f0c458
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: News
+                          pb_content_link_section_url:
+                            -
+                              title: 'Fiscal year 2026 in six numbers'
+                              options: {  }
+                              target_uuid: b0b75776-9a25-5fde-8633-dfbba4eabaa0
+                              uri: 'internal:/news/fiscal-year-2026-numbers'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i3-i3
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: afa67476-9364-57ba-8bff-fea03ee3189a
+                          bundle: link_section_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_link_section_title:
+                            -
+                              value: Event
+                          pb_content_link_section_url:
+                            -
+                              title: 'Hunger study briefing'
+                              options: {  }
+                              target_uuid: b0de3731-c80d-521a-b1f9-1e72ed8642c8
+                              uri: 'internal:/events/hunger-study-briefing'
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-article-fresh-start-closed-body-beside-related-links-i3-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6e444014-a55a-5e4a-8df7-97c3fb5b8a10
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b66fcf35-67aa-5a6f-90c8-53b952e33d6c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One email: where the food went and what we need next.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Get the letter'
+                      options: {  }
+                      target_uuid: 2f5371ee-bdeb-549e-b153-a6caacddbfad
+                      uri: 'internal:/newsletter'
+                  pb_content_title:
+                    -
+                      value: 'News like this, once a month'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-article-fresh-start-closed-closing-band-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-letter'
+  apex_summary:
+    -
+      value: 'Each program names one number before it starts. Fresh Start did not move its number, so we ended it.'
+  field_meta_tags:
+    -
+      value: '{"description":"Fresh Start did not move its number in fourteen months, so we closed it and published why. This is the number, and what we learned."}'

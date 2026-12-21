@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2c8715e3-5642-5129-8222-ef72599e526d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1ce41c7a-9d48-5158-bddb-a0b855469b5c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'pounds a year'
+  created:
+    -
+      value: 1795791600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-pounds-a-year-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 1ce41c7a-9d48-5158-bddb-a0b855469b5c
+  fw_row_text:
+    -
+      value: '<p>4.6 million</p><p>The good food Fresh Rescue saves, much of it needs somewhere cold.</p>'
+      format: fw_basic

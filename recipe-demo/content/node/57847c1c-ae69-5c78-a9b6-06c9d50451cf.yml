@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 57847c1c-ae69-5c78-a9b6-06c9d50451cf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a65614d7-5637-561e-9252-819165531200: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: residents
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-residents
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1.1 million'
+  fw_row_list:
+    -
+      entity: a65614d7-5637-561e-9252-819165531200
+  fw_row_text:
+    -
+      value: '<p>Everyone who lives here can use our services. Nobody asks for proof.</p>'
+      format: fw_basic

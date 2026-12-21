@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d17f76ae-0c19-5af6-a55d-2594f4f442ee
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a6f96664-d9e3-5389-9eee-ad0d0f2e3cad: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: programs
+  created:
+    -
+      value: 1795788000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-programs-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: a6f96664-d9e3-5389-9eee-ad0d0f2e3cad
+  fw_row_text:
+    -
+      value: '<p>9</p><p>Each one has its own page, with the same layout.</p>'
+      format: fw_basic

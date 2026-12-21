@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 55421c46-3192-5370-ad83-f8a1c3b888ff
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-story-tomatoes-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-story-tomatoes-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24675
+  status:
+    -
+      value: true

@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 663cf25d-e384-58f9-b06f-936c573c3201
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    02d446b6-7f58-5dc6-885d-62bbfdfe0132: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'sites in Sutter County'
+  created:
+    -
+      value: 1795910400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sites-in-sutter-county
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 02d446b6-7f58-5dc6-885d-62bbfdfe0132
+  fw_row_text:
+    -
+      value: '<p>18</p><p>The fewest of any county, which is why the Mobile Market goes there most often.</p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 259d22c7-684d-57ee-8002-9e88e47cdccb
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-event-sorting-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-event-sorting-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 34777
+  status:
+    -
+      value: true

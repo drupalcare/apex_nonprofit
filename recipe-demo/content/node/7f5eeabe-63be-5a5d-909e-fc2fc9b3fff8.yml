@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7f5eeabe-63be-5a5d-909e-fc2fc9b3fff8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a776f227-9a89-5b65-95a3-9722d639056b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'places with food'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-places-with-food
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '212'
+  fw_row_list:
+    -
+      entity: a776f227-9a89-5b65-95a3-9722d639056b
+  fw_row_text:
+    -
+      value: '<p>Pantries, kitchens and shelters, in all seven counties.</p><p>Call the Food Helpline, and a person tells you which one is open right now.</p>'
+      format: fw_basic

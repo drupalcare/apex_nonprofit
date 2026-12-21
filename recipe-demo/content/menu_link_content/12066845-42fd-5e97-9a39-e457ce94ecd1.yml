@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 12066845-42fd-5e97-9a39-e457ce94ecd1
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    a7327372-70a2-597d-8d12-4e1a9eb99b3f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Our Work'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M400-240h40v-160q25 0 42.5-17.5T500-460v-120h-40v120h-20v-120h-40v120h-20v-120h-40v120q0 25 17.5 42.5T400-400v160Zm160 0h40v-340q-33 0-56.5 23.5T520-500v120h40v140ZM160-120v-480l320-240 320 240v480H160Zm60-60h520v-394L480-763 220-574v394Zm260-292Z"/></svg>'
+          position: before
+      target_uuid: a7327372-70a2-597d-8d12-4e1a9eb99b3f
+      uri: 'internal:/our-work-programs'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 1
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d6ec59e1-8713-57bf-b09d-e33d592d27a8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72277041-2dc4-57fb-9f4e-8b02c7974f90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'neighbors served last year'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-neighbors-served-last-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '148,000'
+  fw_row_list:
+    -
+      entity: 72277041-2dc4-57fb-9f4e-8b02c7974f90
+  fw_row_text:
+    -
+      value: '<p>More than one in eight people who live in our seven counties.</p><p>Each person is counted once. A family that comes twelve times is still one family, not twelve.</p>'
+      format: fw_basic

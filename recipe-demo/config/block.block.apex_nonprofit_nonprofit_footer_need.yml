@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:120d424f-4bda-5951-b74f-d7de86ed3475'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_nonprofit
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block-block-nonprofit-footer-need
+id: apex_nonprofit_nonprofit_footer_need
+theme: apex_nonprofit
+region: footer_first
+weight: 0
+provider: null
+plugin: 'block_content:120d424f-4bda-5951-b74f-d7de86ed3475'
+settings:
+  id: 'block_content:120d424f-4bda-5951-b74f-d7de86ed3475'
+  label: 'Need food today?'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

@@ -1,0 +1,625 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 366f2872-ae0e-548b-bb83-e77dd58b3972
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    a7327372-70a2-597d-8d12-4e1a9eb99b3f: node
+    b0ce5b8d-044a-5a28-8590-2cf90a5d5099: node
+    88c4e34c-e84e-5e0d-96f4-1493f87584a5: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Financials and accountability'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-financials
+  path:
+    -
+      alias: /financials-and-accountability
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Where each dollar goes, five years of meals and neighbors, and how we check our own numbers. All figures are sample data for a demo."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69eafad7-a93c-5a09-9dd8-776e5ce51c74
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Ninety-one cents of each dollar feeds people. Here is the rest of it, and how we check. Sample figures for a demo charity.</p><p><a href="/our-impact">Our impact</a></p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-money-hero-8f6b3f'
+          pb_content_title:
+            -
+              value: 'Financials and accountability'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3ba8964c-4db8-5e2a-9760-b99a320aa069
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 482ce1e8-101b-58d4-94bb-de936c99a364
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0db098a3-7520-5a10-a0cc-02fd28045667
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-cents-food-f710ac'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 560576ef-8e58-5faf-a7d4-38d0564c3237
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Each coin is one cent. Ninety-one cents buys, moves and stores food, and runs the nine programs. Sample figure.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the nine programs'
+                              options: {  }
+                              target_uuid: a7327372-70a2-597d-8d12-4e1a9eb99b3f
+                              uri: 'internal:/our-work-programs'
+                          pb_content_title:
+                            -
+                              value: 'Food and programs'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i1-i2
+                  pb_content_tab_name:
+                    -
+                      value: '91 cents: food'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e0f56c0f-c0b8-5466-b2e6-1c6db28cb6eb
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5bf46de9-a858-56c8-b30e-f2982ee17312
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-cents-fundraising-142a87'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2fb11049-16f1-5df6-b7d2-2c3c5a85b3df
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Six cents pays for the letters, the calls and the events that bring in next year. Sample figure.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the events'
+                              options: {  }
+                              target_uuid: b0ce5b8d-044a-5a28-8590-2cf90a5d5099
+                              uri: 'internal:/events'
+                          pb_content_title:
+                            -
+                              value: 'Finding the next dollar'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i2-i2
+                  pb_content_tab_name:
+                    -
+                      value: '6 cents: fundraising'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dd26b38b-416f-593a-b1a4-1e1577888ed0
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9cf96f0c-581e-5611-8420-71c91de42039
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_nonprofit:nonprofit-cents-office-5d9508'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5ef91157-66cf-50e7-a168-9cfaa5e065ad
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Three cents keeps the lights on. A low office cost alone is a poor way to choose a charity, so look at what the food did as well. Sample figure.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See what the food did'
+                              options: {  }
+                              target_uuid: 88c4e34c-e84e-5e0d-96f4-1493f87584a5
+                              uri: 'internal:/our-impact'
+                          pb_content_title:
+                            -
+                              value: 'Running the office'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-financials-stats-dollar-i3-i2
+                  pb_content_tab_name:
+                    -
+                      value: '3 cents: office'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'One dollar, one hundred cents'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3dfccfb3-11c3-585e-9b12-f7d4386904ca
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<table><caption>Meals and neighbors, fiscal years 2022 to 2026 (Sample)</caption><thead><tr><th scope="col">Fiscal year</th><th scope="col">Meals</th><th scope="col">Neighbors</th></tr></thead><tbody><tr><th scope="row">2022</th><td>14.1 million</td><td>108,000</td></tr><tr><th scope="row">2023</th><td>15.8 million</td><td>121,000</td></tr><tr><th scope="row">2024</th><td>17.2 million</td><td>133,000</td></tr><tr><th scope="row">2025</th><td>18.6 million</td><td>142,000</td></tr><tr><th scope="row">2026</th><td>19.4 million</td><td>148,000</td></tr></tbody></table><p>A neighbor is one person, counted once. <a href="/our-impact">See how we count</a></p>'
+              format: fw_full
+          pb_content_title:
+            -
+              value: 'Five years, side by side'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5e2f1c8b-6119-5311-8cdb-f1325010baa1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Something else? <a href="/contact">Ask us</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How we handle money'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e79318ec-ef63-5969-8d9e-7b43ea2aa636
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_faq_money
+              display_id: block_main
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-rows-vvja-faq
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7810f933-9975-5ef4-bc37-54235b1607e6
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c86f8933-fe0d-5f6b-beb4-74c2537869a4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>If a number here raises a question, we would like to hear it.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Contact us'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_content_title:
+                    -
+                      value: 'Ask us where a dollar went'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-financials-closing-money-i1 pb-pattern pb-pattern--simple-action-band'
+          pb_display_background_attachment:
+            -
+              value: scroll
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image-background
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_repetition:
+            -
+              value: repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_nonprofit:nonprofit-band-truck'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

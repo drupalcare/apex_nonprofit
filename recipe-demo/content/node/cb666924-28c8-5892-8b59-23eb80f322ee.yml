@@ -1,0 +1,645 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cb666924-28c8-5892-8b59-23eb80f322ee
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    2d26e90f-f20a-56dd-a582-0bf7304ae6e7: file
+    b0ce5b8d-044a-5a28-8590-2cf90a5d5099: node
+    ddedebc8-bb7c-5837-991e-b534677b6a4b: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Long Table Supper at the Foundry Works'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-long-table-supper
+  path:
+    -
+      alias: /events/long-table-supper
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_price:
+    -
+      value: 'Not set in this demo'
+  apex_event_start:
+    -
+      value: '2027-10-16T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: festival
+  apex_featured_image:
+    -
+      alt: 'A long table set for supper under string lights'
+      title: ''
+      width: 1600
+      height: 600
+      entity: 2d26e90f-f20a-56dd-a582-0bf7304ae6e7
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2d3e76fb-7ad0-5279-a0dc-d02146fc7850
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Saturday, October 16, 2027, 6 pm, at the Foundry Works.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Back to all events'
+              options: {  }
+              target_uuid: b0ce5b8d-044a-5a28-8590-2cf90a5d5099
+              uri: 'internal:/events'
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-events-supper-fc8e03'
+          pb_content_title:
+            -
+              value: 'The Long Table Supper at the Foundry Works'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aa1a1c90-ea23-5e93-ae15-1d1f4e0c227d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f6ea2fde-2b07-5416-98c3-b168f55630ef
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>When</dt><dd>Saturday, October 16, 2027</dd><dt>Time</dt><dd>6 pm</dd><dt>Where</dt><dd>The Foundry Works</dd><dt>Cooked by</dt><dd>Culinary Corps students and graduates</dd><dt>Seating</dt><dd>One long table, no name cards</dd><dt>Cost</dt><dd>Not set in this demo</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'About Culinary Corps'
+                      options: {  }
+                      target_uuid: ddedebc8-bb7c-5837-991e-b534677b6a4b
+                      uri: 'internal:/programs/culinary-corps'
+                  pb_content_title:
+                    -
+                      value: 'Key facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-long-table-supper-description-beside-the-facts-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4783901f-3e28-5ac2-be0d-a6370983b11d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>One night a year, the whole valley sits down at the same table. It is set end to end through the old Foundry Works, and nobody knows who is a donor, who is a driver and who uses the pantry.</p><p>Students and graduates of our Culinary Corps cook it, and volunteers carry it out. The menu is one menu, and the dishes go down the middle of the table.</p><p>Sit wherever there is a chair. Pass to the left. By the end of the evening you will know the people on either side of you.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'One night, one table'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-long-table-supper-description-beside-the-facts-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5d1aa989-706c-5294-8447-f467dd39422b
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1ce6ae82-bb24-51ee-93af-354ad7b384ab
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: deefc5ae-5681-56c3-82e3-7d123eb9dba4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Volunteers come early to lay the cloths, the plates and a place for everyone.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-long-table-supper-what-happens-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '4:30 pm: Set the table'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f6a1132e-6722-571d-be70-2642336177c6
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eae1346d-b0ca-5452-b985-3dfdf55d5178
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Find a chair. There are no name cards and no head of the table.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-long-table-supper-what-happens-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '6:00 pm: Sit anywhere'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d3bac96e-17a8-5cec-a8f6-85c477259f9b
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0990092b-3949-56d3-91c5-c80ce659b7d4
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Dishes go down the middle, and everyone passes to the left until the table is fed.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-long-table-supper-what-happens-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '6:15 pm: Pass to the left'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d96f0494-9020-5ef8-ba68-d14d4a786f9b
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1c620cfb-7f58-5b21-8f7f-ed0e74e8813b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Sleeves up. Whatever is left is packed and goes to a pantry.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-long-table-supper-what-happens-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '7:45 pm: Clear and pack'
+          pb_content_title:
+            -
+              value: 'How the evening goes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6196e1d2-3222-5274-984f-4e68117ab362
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Where it is'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f917cba7-39db-5c01-bf5d-677f4c6b3e01
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Ashford County'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The Foundry Works'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-long-table-supper-where-it-is-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b80c244b-0550-53ea-98fb-539fc3f63a20
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Culinary Corps'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Who cooks it'
+                      options: {  }
+                      target_uuid: ddedebc8-bb7c-5837-991e-b534677b6a4b
+                      uri: 'internal:/programs/culinary-corps'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-long-table-supper-where-it-is-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 23b6fe36-e719-539b-ae2e-5b735a27999a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Contact us'
+                  pb_content_link_section_url:
+                    -
+                      title: 'A question before you come'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-long-table-supper-where-it-is-i3
+  apex_summary:
+    -
+      value: 'Saturday, October 16, 2027, 6 pm, at the Foundry Works.'
+  field_meta_tags:
+    -
+      value: '{"description":"Saturday, October 16, 2027, 6 pm, at the Foundry Works. One long table, cooked by Culinary Corps, where nobody knows who is a donor or a neighbor."}'

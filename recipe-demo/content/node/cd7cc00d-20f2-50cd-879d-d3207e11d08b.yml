@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cd7cc00d-20f2-50cd-879d-d3207e11d08b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4a6a4db6-0e4d-507a-ae19-299e0c843525: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'neighbors served'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-neighbors-served
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '148,000'
+  fw_row_list:
+    -
+      entity: 4a6a4db6-0e4d-507a-ae19-299e0c843525
+  fw_row_text:
+    -
+      value: '<p>Each person is counted once, in fiscal year 2026.</p><p>In fiscal year 2022 it was 108,000. The need is growing, and we publish that number too.</p>'
+      format: fw_basic

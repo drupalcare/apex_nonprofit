@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f529229a-576f-5edd-b2c7-fda9ce8d543f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72277041-2dc4-57fb-9f4e-8b02c7974f90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: volunteers
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-volunteers-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '6,800'
+  fw_row_list:
+    -
+      entity: 72277041-2dc4-57fb-9f4e-8b02c7974f90
+  fw_row_text:
+    -
+      value: '<p>They sort, pack and drive. Most shifts last two hours, and no experience is needed.</p>'
+      format: fw_basic

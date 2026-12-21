@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 46a6cbbd-a65c-5c79-ae62-9b85afc0db23
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2d26e90f-f20a-56dd-a582-0bf7304ae6e7: file
+    000fa5e8-26e3-58dd-bb65-744e30838647: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Long Table Supper at the Foundry Works'
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-long-table-supper-at-the-foundry-works
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: 'Oct 16'
+  fw_row_image:
+    -
+      alt: 'The Long Table Supper at the Foundry Works'
+      title: ''
+      width: 1600
+      height: 600
+      entity: 2d26e90f-f20a-56dd-a582-0bf7304ae6e7
+  fw_row_kicker:
+    -
+      value: '2027'
+  fw_row_list:
+    -
+      entity: 000fa5e8-26e3-58dd-bb65-744e30838647
+  fw_row_text:
+    -
+      value: '<p><strong>Saturday, October 16, 2027, 6 pm, the Foundry Works.</strong> One table, one menu, and nobody knows who is a donor, a driver or a neighbor who uses the pantry. <a href="/events/long-table-supper">About the supper</a></p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2d26e90f-f20a-56dd-a582-0bf7304ae6e7
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-events-supper-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-events-supper-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15821
+  status:
+    -
+      value: true

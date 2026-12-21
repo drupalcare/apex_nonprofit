@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: bed54d3e-270e-5bfa-9b71-dcdde3cbb817
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-cold-storage-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-cold-storage-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20899
+  status:
+    -
+      value: true

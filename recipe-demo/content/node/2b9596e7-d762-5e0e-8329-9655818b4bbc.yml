@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2b9596e7-d762-5e0e-8329-9655818b4bbc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    72277041-2dc4-57fb-9f4e-8b02c7974f90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'of each dollar feeds people'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-of-each-dollar-feeds-people
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '91 cents'
+  fw_row_list:
+    -
+      entity: 72277041-2dc4-57fb-9f4e-8b02c7974f90
+  fw_row_text:
+    -
+      value: '<p>Six cents goes to fundraising and three to running the office.</p>'
+      format: fw_basic

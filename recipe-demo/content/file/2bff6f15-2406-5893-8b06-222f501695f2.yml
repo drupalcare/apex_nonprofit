@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2bff6f15-2406-5893-8b06-222f501695f2
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-program-benefits-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-program-benefits-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20684
+  status:
+    -
+      value: true

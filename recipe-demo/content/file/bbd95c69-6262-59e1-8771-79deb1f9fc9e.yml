@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: bbd95c69-6262-59e1-8771-79deb1f9fc9e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-story-denise-cover-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-story-denise-cover-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17870
+  status:
+    -
+      value: true

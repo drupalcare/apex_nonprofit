@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a4caabcb-198e-54ce-9cb4-e3f523f1d9c5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    502d5a5e-6ab2-5692-90ec-54ff0b565f5b: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: schools
+  created:
+    -
+      value: 1795903200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-schools
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 502d5a5e-6ab2-5692-90ec-54ff0b565f5b
+  fw_row_text:
+    -
+      value: '<p>42</p><p>Nine of them are in Meridian County.</p>'
+      format: fw_basic

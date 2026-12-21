@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 73a13d3d-ca45-5a7e-8ef9-a66335a979b8
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4a6a4db6-0e4d-507a-ae19-299e0c843525: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'partner sites'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-partner-sites
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '212'
+  fw_row_list:
+    -
+      entity: 4a6a4db6-0e4d-507a-ae19-299e0c843525
+  fw_row_text:
+    -
+      value: '<p>Pantries, schools and churches that people already trust.</p>'
+      format: fw_basic

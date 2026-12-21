@@ -1,0 +1,48 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: 7a800a43-b362-5f49-b9b0-ea4a9a052f3b
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Our office'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 59a212c1-14cd-543f-8c38-42cd5931b329
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Our office</h2><p>1450 Foundry Road<br>Ashford, OH 44121</p><p>Monday to Friday, 8:30 am to 5 pm</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple

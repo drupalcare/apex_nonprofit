@@ -1,0 +1,650 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 08422461-0e93-5427-8cdb-15aee446db28
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    f48a312c-5dd6-5222-af26-64568be1265f: file
+    b0ce5b8d-044a-5a28-8590-2cf90a5d5099: node
+    10a58ee0-70d8-521c-93ac-c5c825b424f9: node
+    ddf86093-8b14-515e-8f8a-0a569d02a944: node
+    09eb3de6-142b-56d4-bb40-8bc69422683b: node
+    f9106af9-184f-5841-ba06-d90b69500137: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Benefits front desk hours'
+  created:
+    -
+      value: 1797227666
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-benefits-front-desk
+  path:
+    -
+      alias: /events/benefits-front-desk
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-10-19T18:00:00'
+  apex_event_price:
+    -
+      value: 'None, it is free'
+  apex_event_start:
+    -
+      value: '2027-10-19T15:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'A navigator and a neighbor at the front desk with a form'
+      title: ''
+      width: 1600
+      height: 600
+      entity: f48a312c-5dd6-5222-af26-64568be1265f
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c5507b5d-bbb4-5659-9721-ec4e7c045cc0
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every Tuesday, 10 am to 1 pm, at the Foundry Road warehouse.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Back to all events'
+              options: {  }
+              target_uuid: b0ce5b8d-044a-5a28-8590-2cf90a5d5099
+              uri: 'internal:/events'
+          pb_content_svg_hero:
+            -
+              value: 'apex_nonprofit:nonprofit-news-form-18d5f2'
+          pb_content_title:
+            -
+              value: 'Benefits front desk hours'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--left-panel hx-sc-hero-left-panel'
+          pb_display_hero:
+            -
+              value: pb__ds_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 296f695f-2a13-5df8-a22c-351722295c87
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: da0c9dc2-10c5-56e3-a4f1-34c1111d4617
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<dl><dt>When</dt><dd>Every Tuesday, next on October 19, 2027</dd><dt>Time</dt><dd>10 am to 1 pm</dd><dt>Where</dt><dd>Foundry Road warehouse</dd><dt>Cost</dt><dd>None, it is free</dd><dt>Bring</dt><dd>Any letters you have had</dd><dt>Ask for</dt><dd>A navigator</dd></dl>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Read how it works'
+                      options: {  }
+                      target_uuid: 10a58ee0-70d8-521c-93ac-c5c825b424f9
+                      uri: 'internal:/news/benefits-forms'
+                  pb_content_title:
+                    -
+                      value: 'Key facts'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-benefits-front-desk-description-beside-the-facts-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: da1af7a3-27ca-50ad-ae10-8567774f2ffb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Food, health and utility aid all begin with paperwork. At the front desk, a navigator sits with you and reads each question in plain words, writes the answer where it belongs and tells you what is still missing.</p><p>Bring any letters you have had, even the ones you have not opened, and whoever helps you at home. If a paper has to come from somewhere else, we work out together who to ask for it.</p><p>We cannot decide who gets help, because the agencies do. We can help you finish the form. While you wait, take a bag of groceries home.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'A form, with someone beside you'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-benefits-front-desk-description-beside-the-facts-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a3b8f3e4-722f-5aad-888f-c45fab666c7b
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c3d830bc-9b42-518a-9526-81cb9c8586b4
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: aaf03529-db0c-56ca-ae87-9efaed413b58
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Say that you are here for a form, and ask for a navigator.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-benefits-front-desk-what-happens-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '10:00 am: Sit down'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 36daff5c-895f-5e00-897b-87eb79f93abe
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9fd38f1f-5104-5768-b219-9748fd7b2a50
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The navigator reads each question out loud, and you answer what you can.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-benefits-front-desk-what-happens-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '10:20 am: Read it together'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f91f1b77-1bd2-5d8d-8a48-dbf08f42e47e
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 24b5b127-7db0-5890-bd96-4ca271ccafbe
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>We list what is left, and work out who to ask for it.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-benefits-front-desk-what-happens-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '11:30 am: What is missing'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a23f4861-cb42-5ea7-9e33-b3659eb5563c
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 81593de3-9282-5ec6-a1e1-834721b213e7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Groceries are free, and nobody asks for proof.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-benefits-front-desk-what-happens-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '12:30 pm: Take a bag home'
+          pb_content_title:
+            -
+              value: 'How a visit goes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 63e4688a-60a8-5d8e-8db9-bb574b020d73
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Where it is'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--link-directory hx-sc-band-link-directory'
+          pb_display_width:
+            -
+              value: pb__pmw_900
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7b88bd75-1854-5fb3-a70b-0c5084a58d9f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: '1450 Foundry Road, Ashford, OH 44121'
+                  pb_content_link_section_url:
+                    -
+                      title: 'The warehouse on Foundry Road'
+                      options: {  }
+                      target_uuid: ddf86093-8b14-515e-8f8a-0a569d02a944
+                      uri: 'internal:/locations/foundry-road-warehouse'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-benefits-front-desk-where-it-is-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 263066b0-770c-5f59-b38b-3178059a764d
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Food Helpline, 216-555-0111'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Prefer to talk first?'
+                      options: {  }
+                      target_uuid: 09eb3de6-142b-56d4-bb40-8bc69422683b
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-benefits-front-desk-where-it-is-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4aa47b1-3800-541e-8466-a6431cd6e081
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Free one-to-one help with forms'
+                  pb_content_link_section_url:
+                    -
+                      title: 'About Benefits Navigation'
+                      options: {  }
+                      target_uuid: f9106af9-184f-5841-ba06-d90b69500137
+                      uri: 'internal:/programs/benefits-navigation'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-benefits-front-desk-where-it-is-i3
+  apex_summary:
+    -
+      value: 'Every Tuesday, 10 am to 1 pm, at the Foundry Road warehouse.'
+  field_meta_tags:
+    -
+      value: '{"description":"Tuesdays, 10 am to 1 pm, at the Foundry Road warehouse. Sit down with a navigator and fill in the form together. Bring every letter you have."}'

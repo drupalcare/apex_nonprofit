@@ -1,0 +1,47 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3cd08c7a-a3ef-5b7b-81c5-407ac163e36d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'forms filed last year'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-forms-filed-last-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '5,900'
+  fw_row_list:
+    -
+      entity: e4f71a6b-1b6e-5d96-a54e-ea4ba072afcf
+  fw_row_text:
+    -
+      value: '<p>Each one took an hour or more with a navigator.</p>'
+      format: fw_basic

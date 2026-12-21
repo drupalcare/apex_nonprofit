@@ -1,0 +1,44 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a951d350-abbe-54e7-94f2-b1178b4065dd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6d44a259-f7fb-591c-8116-121fa41e555d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'dollars to pay'
+  created:
+    -
+      value: 1795845600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-dollars-to-pay-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_list:
+    -
+      entity: 6d44a259-f7fb-591c-8116-121fa41e555d
+  fw_row_text:
+    -
+      value: '<p>0</p><p>The help is free, and the groceries are free too.</p>'
+      format: fw_basic

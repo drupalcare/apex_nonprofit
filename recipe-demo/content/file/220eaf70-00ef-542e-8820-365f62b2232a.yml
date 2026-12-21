@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 220eaf70-00ef-542e-8820-365f62b2232a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: nonprofit-impact-scale-art.png
+  uri:
+    -
+      value: 'public://hatchout/nonprofit-impact-scale-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17069
+  status:
+    -
+      value: true
