@@ -2,16 +2,10 @@
  * @file
  * APEX Nonprofit: "Listen to this page", the page read aloud by the device.
  *
- * Adds a Listen (pause) button and a Stop button at the top of the main
- * content (main#main-middle). The browser's own speech engine reads the
- * visible text of the main content in short pieces, one per heading or
- * paragraph; nothing is sent to a server. Text comes from innerText, so
- * hidden tab panels and other hidden content are skipped.
- *
- * Progressive enhancement: without JavaScript, without the Web Speech API
- * (speechSynthesis) or without main#main-middle, no button is added and the
- * page is as before. Reading never starts on its own; screen-reader users
- * keep their own reader.
+ * Adds Listen (pause) and Stop buttons at the top of main#main-middle. The
+ * browser's speech engine reads the visible text; nothing is sent to a server.
+ * Without the Web Speech API no button is added, and reading never starts
+ * on its own.
  *
  * @requires core/drupal
  * @requires core/once
@@ -26,8 +20,7 @@
   /**
    * Longest piece handed to the speech engine at once, in characters.
    *
-   * Some engines stop a long utterance part way through, so long paragraphs
-   * are split at sentence ends, then at commas, then at spaces.
+   * Some engines stop a long utterance part way through, so long text is split.
    *
    * @const {number}
    */

@@ -1,18 +1,9 @@
 /**
  * @file
- * APEX Nonprofit: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/nonprofit/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Nonprofit's own look; APEX has no setting for the footer
- * heading style or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. Contact lines drawn with icons
- * are Paragraphs Bundles icons whose size is a field, never CSS (the icon list
- * in Paragraphs Bundles replaces them).
+ * APEX Nonprofit: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at 22px (the mockup, fixed at every width) bold, 12px above the lines, as in the mockup. */
   :where(.hx-sc-footer-block-block-nonprofit-footer-need, .hx-sc-menu-block-nav-help, .hx-sc-footer-block-block-nonprofit-footer-office) h2 {
     margin: 0 0 var(--apex-px12);
     font-family: var(--apex-font-heading, inherit);
@@ -21,14 +12,12 @@
     line-height: var(--apex-leading-display);
   }
 
-  /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: 0 var(--apex-px24);
     padding-inline: 0;
   }
 
-  /* Each social link is a 44px line with 8px between icon and name, as in the mockup. */
   .hx-sc-social-links .apex-social__link {
     gap: var(--apex-px8);
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
@@ -43,7 +32,6 @@
     text-decoration-line: underline;
   }
 
-  /* The help menu: two equal columns of 44px lines with 24px between them, labels underlined, as in the mockup (.np-links, 1fr 1fr). */
   .hx-sc-menu-block-nav-help .apex-menu__menubar {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -57,7 +45,6 @@
     text-decoration-line: underline;
   }
 
-  /* The copyright line starts at the left edge at 16px, links included, with 17.6px above and below, as in the mockup (.np-copy: padding-block 1.1rem, font-size 1rem). */
   .hx-sc-copyright,
   .hx-sc-copyright :where(p, a, span) {
     text-align: start;
@@ -68,7 +55,6 @@
     padding-block: calc(var(--apex-px16) * 1.1);
   }
 
-  /* Footer text 18px (the mockup sets --apex-text-base to 1.125rem), no space around the slots, 56px above and 40px below the columns, paragraphs without their own margins, as in the mockup (.np-foot, padding-block 3.5rem 2.5rem). */
   .apex-footer {
     font-size: calc(var(--apex-px16) + var(--apex-px2));
   }
@@ -81,7 +67,6 @@
     margin-block: 0;
   }
 
-  /* The vision line: 16px above it and semi-bold, as in the mockup (.np-vision). */
   .hx-sc-footer-block-block-nonprofit-footer-need .pb-simple__inner p:last-child {
     margin-block-start: var(--apex-px16);
     font-weight: 600;
@@ -91,14 +76,13 @@
     padding-block: calc(var(--apex-px48) + var(--apex-px8)) calc(var(--apex-px32) + var(--apex-px8));
   }
 
-  /* One column on phones (mockup max-width 30rem). */
   @media (max-width: 30rem) {
     .hx-sc-menu-block-nav-help .apex-menu__menubar {
       grid-template-columns: minmax(0, 1fr);
     }
   }
 
-  /* Footer columns 5fr, 5fr and 3fr with 48px between them from APEX's 992px footer breakpoint, as in the mockup; APEX's three-column presets are equal or 1-2-1. */
+  /* Footer columns 5fr, 5fr, 3fr from APEX's 992px footer breakpoint; APEX's presets are equal or 1-2-1. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 5fr) minmax(0, 5fr) minmax(0, 3fr);
@@ -106,7 +90,6 @@
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it (mockup .np-copy wraps its two parts; the second is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block__primary {
       gap: var(--apex-px8);

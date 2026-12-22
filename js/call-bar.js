@@ -2,12 +2,9 @@
  * @file
  * APEX Nonprofit: the help call bar on phones.
  *
- * Below the main region breakpoint (data-apex-breakpoint on <html>, set by
- * apex_layout), once the first phone link in the main content has scrolled
- * up out of view, a bar fixed to the bottom of the screen repeats that link.
- * The number and its words are copied from the content link, so the content
- * stays the one source. Without a phone link in main, without JavaScript or
- * without IntersectionObserver, nothing is added and the page is as before.
+ * Below the main region breakpoint, once the first phone link in the main
+ * content has scrolled out of view, a fixed bar repeats that link. Without
+ * a phone link, JavaScript or IntersectionObserver, nothing is added.
  *
  * @param {Object} Drupal
  *   The Drupal global object.
@@ -26,8 +23,7 @@
   /**
    * Builds the "below the main breakpoint" media query.
    *
-   * Same query as apex_layout's sidebar scripts: the layout grid starts at
-   * min-width: breakpoint, so the query stops 0.02px short of it.
+   * The layout grid starts at min-width: breakpoint, so this stops 0.02px short.
    *
    * @return {string|null}
    *   The media query, or null when the attribute is missing.

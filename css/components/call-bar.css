@@ -1,13 +1,6 @@
 /**
  * @file
  * APEX Nonprofit: the help call bar on phones, layout and type only.
- *
- * js/call-bar.js adds the bar below the main breakpoint and toggles
- * .apex-nonprofit-has-call-bar on <html> while it shows. Colors are not here:
- * they belong in css/scheme/apex_nonprofit-scheme.css (CSS-87, CSS-98).
- * Bar height: a 44px link (WCAG 2.5.5 target) plus 8px above and below, plus
- * the phone's bottom safe area; the page and APEX's back-to-top button move up
- * by the same amount so the bar covers no content and no control.
  */
 
 @layer apex.subtheme {

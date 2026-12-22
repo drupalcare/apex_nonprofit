@@ -1,12 +1,6 @@
 /**
  * @file
  * APEX Nonprofit: the Food Helpline number in the footer, large and bold.
- *
- * The number is a link in a Paragraphs Bundles text paragraph whose text
- * format keeps no class on links, and Paragraphs Bundles styles its links
- * outside any cascade layer, so this override lives here, also outside a
- * layer, naming the PB class (CSS-88 exception).
- * Source: mockups/view/nonprofit/v001/home.html (.np-phone, 28px bold, underlined as every link there).
  */
 
 .hx-sc-footer-block-block-nonprofit-footer-need .paragraphs-bundles p a[href^="tel:"] {
@@ -16,7 +10,6 @@
   font-weight: var(--apex-font-bold);
 }
 
-/* The phone icon is 34px, the size of the 28px number's line, and sits centered beside it, as in the mockup. The paragraph's own icon size rule (#pb-icon-N, 1rem) sets the font size, so a fixed size is used. */
 .hx-sc-footer-block-block-nonprofit-footer-need .pb-icon .pb-content__full {
   align-items: center;
 }

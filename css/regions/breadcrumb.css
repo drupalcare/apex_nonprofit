@@ -1,11 +1,9 @@
 /**
  * @file
- * APEX Nonprofit: the breadcrumb row on inner pages, layout and type only (colors: the region roles, set in the scheme file).
- * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/n/nonprofit/_work, every inner page).
+ * APEX Nonprofit: the breadcrumb row on inner pages, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* No lines above or below; the row has its own ground and the separators take the link color, as in the mockup. */
   .apex-breadcrumb {
     border: 0;
     background: var(--r-background);
@@ -15,7 +13,6 @@
     fill: var(--r-link);
   }
 
-  /* 16px text on a 1.55 line at every width, 0.6rem above and below the row, as in the mockup (.np-crumb). */
   .apex-breadcrumb .apex-breadcrumb__nav {
     --apex-breadcrumb-font-size: 1rem;
     --apex-text-2xs: 1rem;
@@ -25,7 +22,6 @@
     line-height: 1.55;
   }
 
-  /* The page edge the header uses (css/regions/header.css), as the mockup's frame (--np-edge). */
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0.6rem;
     padding-inline: clamp(1.25rem, 3.34vw, 3rem);

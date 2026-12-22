@@ -1,16 +1,9 @@
 /**
  * @file
- * APEX Nonprofit: "Listen to this page" controls (js/listen.js), layout only.
- *
- * Colors are not here: the buttons are plain <button> elements, so APEX gives
- * them its button shape, colors and focus ring (apex-base.css "BUTTONS",
- * apex-variables-regions.css "Buttons"). This file only lines them up, keeps
- * each one at least 44px, hides the Stop button while nothing is playing and
- * leaves the controls out of print. No motion is added here.
+ * APEX Nonprofit: "Listen to this page" controls, layout only.
  */
 
 @layer apex.subtheme {
-  /* The two buttons side by side from the start edge, above the content. */
   .apex-nonprofit-listen {
     display: flex;
     flex-wrap: wrap;
@@ -19,7 +12,7 @@
     margin-block-end: var(--apex-space-s);
   }
 
-  /* Each button is a 44px target. */
+  /* Each button is a 44px touch target. */
   .apex-nonprofit-listen button {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     min-inline-size: calc(var(--apex-px32) + var(--apex-px12));
@@ -36,7 +29,6 @@
     }
   }
 
-  /* Desktop: the control sits at the end of the breadcrumb row (on the opening picture where a page has no breadcrumb), so the first section starts at the top as in the mockup. */
   @media (min-width: 62rem) {
     .apex-main__slot--content {
       position: relative;

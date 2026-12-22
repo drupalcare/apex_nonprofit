@@ -1,18 +1,9 @@
 /**
  * @file
- * APEX Nonprofit: the header region (logo and site name), layout and type only.
- *
- * Source: the approved mockup, mockups/view/nonprofit/v001/home.html.
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Nonprofit's own look; APEX has no setting for the logo
- * size or the branding gap. The fonts and the site name size are APEX settings,
- * written by mockup-to-spec.py.
- * The mockup draws the help line above the bar; APEX puts it beside the logo
- * (BLOCKERS.md, header rows above the logo).
+ * APEX Nonprofit: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* Logo 36px high on a tile with 8px around it and 12px corners, 12px before the name, as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg {
     padding: var(--apex-px8);
     border-radius: var(--apex-px12);
@@ -28,14 +19,13 @@
     gap: var(--apex-px12);
   }
 
-  /* The site name: the heading font (APEX's site-name list holds display faces only), bold, no heading margin in the bar. */
   .hx-sc-site-logo .site-name {
     margin: 0;
     font-family: var(--apex-font-heading, inherit);
     font-weight: var(--apex-font-bold);
   }
 
-  /* As in the mockup: the help line as a band across the top, then one 80px bar with the logo on the left and the main menu on the right. Placed by grid lines, because APEX's header preset orders the logo first. */
+  /* Grid lines place the help band, logo and menu, because APEX's header preset orders the logo first. */
   .apex-header__inner:has(> .hx-sc-header-block) {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
@@ -48,10 +38,8 @@
   }
 
   /* The help band runs the full window width behind the centered text. */
-  /* The mockup bar has no space above the help band or below the logo row (122px in all); APEX's header inner adds 12px each side. */
   .apex-header__inner:has(> .hx-sc-header-block) {
     padding-block: 0;
-    /* The mockup's page edge: 20px on a phone, 48px at 1440. */
     padding-inline: clamp(1.25rem, 3.34vw, 3rem);
   }
 
@@ -80,7 +68,6 @@
     margin-inline-start: 0;
   }
 
-  /* Phone widths (mockup max-width 30rem): site name 18px, logo 34px by 28px on a 6px tile, 8px before the name, as in the mockup. */
   @media (max-width: 30rem) {
     .hx-sc-site-logo .site-name {
       font-size: calc(var(--apex-px16) + var(--apex-px2));
