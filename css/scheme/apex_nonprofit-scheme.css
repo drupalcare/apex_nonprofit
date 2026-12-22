@@ -4,6 +4,12 @@
  * APEX Nonprofit: color declarations of the theme's own CSS.
  */
 
+.apex-page {
+  --hx-ground-tint: #e9efe8;
+  --hx-ground-soft: #f9f9f9;
+  --hx-heading-green: #29612d;
+}
+
 .hx-sc-site-logo .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
@@ -119,10 +125,6 @@
 .hx-sc-hero-left-panel .pb-hero__text-inner {
   color: var(--r-text);
   background-color: var(--r-background);
-}
-
-.hx-pg-home {
-  --hx-ground-tint: #e9efe8;
 }
 
 .hx-pg-home :is(.hx-sc-band-grid, .hx-sc-tabs-image-side, .hx-sc-prose-simple, .hx-sc-rows-vvjf-figures) {
@@ -285,7 +287,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 .apex-page .hx-pg-page-volunteer .hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-page-volunteer .hx-sc-features-two-columns-signup,
 .apex-page .hx-pg-landing-ways-to-give .hx-sc-tabs-image-side {
-  --r-background: #e9efe8;
+  --r-background: var(--hx-ground-tint);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
   --r-link: var(--apex-scheme-secondary);
@@ -300,7 +302,6 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-pull-quote,
@@ -333,7 +334,6 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .hx-sc-band-image-background,
@@ -354,7 +354,6 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .hx-pg-landing-advocacy .hx-sc-tabs-image-side,
@@ -367,7 +366,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 .apex-page .hx-pg-page-impact .hx-sc-band-grid,
 .apex-page .hx-pg-page-volunteer .hx-sc-tabs-image-side,
 .apex-page .hx-pg-landing-ways-to-give .hx-sc-features-two-columns-picture-text {
-  --r-background: #f9f9f9;
+  --r-background: var(--hx-ground-soft);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
   --r-link: var(--apex-scheme-secondary);
@@ -382,7 +381,6 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   color: var(--r-text);
   background-color: var(--r-background);
   box-shadow: 0 0 0 100vmax var(--r-background);
-  clip-path: inset(0 -100vmax);
 }
 
 .apex-page .apex-main .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures:is(.hx-sc-rows-vvjf-figures, .hx-sc-rows-vvjf-figures *) .flipbox-item:is(:nth-child(3), :nth-child(4)) .flipbox-front {
@@ -390,7 +388,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 }
 
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel blockquote p {
-  color: #29612d;
+  color: var(--hx-heading-green);
 }
 
 .hx-pg-home .apex-main .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel blockquote {
@@ -426,7 +424,7 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 
 .apex-page .hx-pg-service-program .hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-service-program .hx-sc-tabs-image-side {
-  --r-background: #f9f9f9;
+  --r-background: var(--hx-ground-soft);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
   --r-link: var(--apex-scheme-secondary);
@@ -452,7 +450,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-g
 }
 
 body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-simple__inner {
-  background-color: #29612d;
+  background-color: var(--hx-heading-green);
 }
 
 body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-simple__inner :is(.pb-content__full, .pb-content__title, .field, p),

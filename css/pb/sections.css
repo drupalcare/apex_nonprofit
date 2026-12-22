@@ -672,7 +672,7 @@
 }
 
 @media (max-width: 61.99rem) {
-  main {
+  body:not(.path-admin) .apex-page main.apex-main__slot--content {
     --apex-text-base: 1.125rem;
 
     font-size: var(--apex-text-base);
@@ -761,7 +761,7 @@
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda),
   .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda,
   .hx-pg-listing-events.node .paragraphs-bundles.hx-sc-tabs-image-side {
-    background-color: #f9f9f9;
+    background-color: var(--hx-ground-soft);
   }
 
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full {
@@ -776,7 +776,7 @@
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full > h2 {
     margin: 0;
     inline-size: auto;
-    color: #29612d;
+    color: var(--hx-heading-green);
   }
 
   .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full p {
@@ -790,7 +790,7 @@
 
   .hx-pg-listing-events.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-story-carousel {
     padding-block: 0;
-    background-color: #e9efe8;
+    background-color: var(--hx-ground-tint);
   }
 
   .hx-pg-listing-events.node .hx-sc-features-two-columns-story-carousel .pb-two-columns {
@@ -3171,4 +3171,77 @@ body .apex-page .apex-main .hx-pg-landing-leadership .hx-sc-features-two-columns
   body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-simple__inner {
     padding-block: 0;
   }
+}
+
+/* The band bleeds to the viewport edge; its colour comes from the scheme file. */
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-advocacy .hx-sc-prose-simple,
+.apex-page .hx-pg-landing-advocacy .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-contact .hx-sc-intro-simple-lede,
+.apex-page .hx-pg-page-event-detail .hx-sc-features-two-columns-layout:nth-child(3),
+.apex-page .hx-pg-page-financials .hx-sc-intro-simple-table,
+.apex-page .hx-pg-landing-find-help .hx-sc-facts-widget-steps,
+.apex-page .hx-pg-landing-find-help .hx-sc-prose-simple:nth-child(5),
+.apex-page .hx-pg-landing-find-help .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-get-involved .hx-sc-features-grid-icon-cards,
+.apex-page .hx-pg-landing-get-involved .hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-landing-work .hx-sc-prose-simple,
+.apex-page .hx-pg-landing-work .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-landing-work .hx-sc-band-slideshow-pillar,
+.apex-page .hx-pg-landing-leadership .hx-sc-band-grid,
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout:nth-child(3),
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .hx-sc-intro-simple-essay,
+.apex-page .hx-pg-page-impact .hx-sc-features-grid-figures,
+.apex-page .hx-pg-page-impact .hx-sc-tabs-image-top,
+.apex-page .hx-pg-about-person .hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-service-program .hx-sc-prose-simple,
+.apex-page .hx-pg-service-program .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-contact-letter .hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-article-story .hx-sc-features-two-columns-story-carousel,
+.apex-page .hx-pg-page-volunteer .hx-sc-prose-simple:nth-child(3),
+.apex-page .hx-pg-page-volunteer .hx-sc-rows-vvjf-figures,
+.apex-page .hx-pg-page-volunteer .hx-sc-features-two-columns-signup,
+.apex-page .hx-pg-landing-ways-to-give .hx-sc-tabs-image-side {
+  clip-path: inset(0 -100vmax);
+}
+
+/* The band bleeds to the viewport edge; its colour comes from the scheme file. */
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-pull-quote,
+.apex-page .hx-pg-landing-work .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text,
+.apex-page .hx-pg-listing-news .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-page-impact .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-about-person .hx-sc-features-two-columns-hero-text,
+.apex-page .hx-pg-service-community-network .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-culinary-corps .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-food-helpline .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-fresh-rescue .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-grants .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-navigation .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-senior-box .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-weekend-backpack .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-program .hx-sc-band-carousel-switchboard {
+  clip-path: inset(0 -100vmax);
+}
+
+/* The band bleeds to the viewport edge; its colour comes from the scheme file. */
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .hx-sc-band-image-background,
+.apex-page .hx-pg-service-program .hx-sc-band-image-background,
+.apex-page .hx-pg-article-story .hx-sc-band-image-background {
+  clip-path: inset(0 -100vmax);
+}
+
+/* The band bleeds to the viewport edge; its colour comes from the scheme file. */
+.apex-page .hx-pg-landing-advocacy .hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-financials .hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-find-help .hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-get-involved .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-landing-work .hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-leadership .hx-sc-tabs-image-side,
+.apex-page .hx-pg-page-impact .hx-sc-features-two-columns-picture-text,
+.apex-page .hx-pg-page-impact .hx-sc-band-grid,
+.apex-page .hx-pg-page-volunteer .hx-sc-tabs-image-side,
+.apex-page .hx-pg-landing-ways-to-give .hx-sc-features-two-columns-picture-text {
+  clip-path: inset(0 -100vmax);
 }
