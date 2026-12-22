@@ -899,7 +899,7 @@
 
 /* Section spacing and heads of the inner pages (round 19), generated from the mockups by lead_tones.py.
    Each section starts and ends at the distance its mockup section has. */
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
 .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -930,7 +930,7 @@
 .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(3),
 .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
@@ -985,7 +985,7 @@
   padding-block-end: 6rem;
 }
 
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel,
 .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -1017,6 +1017,14 @@
 .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
 .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2),
 .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-community-network .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-culinary-corps .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-food-helpline .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-fresh-rescue .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-grants .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-navigation .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-senior-box .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-weekend-backpack .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
   padding-block-start: 1.5rem;
 }
@@ -1047,11 +1055,11 @@
   padding-block-start: 2.5rem;
 }
 
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
 .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
-.apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-listing-events .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
@@ -1090,7 +1098,7 @@
   .apex-page .hx-pg-page-impact .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
   .apex-page .hx-pg-service-program .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
   .apex-page .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-hero-left-panel.hx-sc-hero-left-panel.hx-sc-hero-left-panel,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
   .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-landing-get-involved .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
   .apex-page .hx-pg-landing-leadership .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
@@ -1120,7 +1128,7 @@
   .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-landing-work .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-landing-ways-to-give .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures.hx-sc-rows-vvjf-figures {
     padding-block-end: 1rem;
   }
 
@@ -1176,9 +1184,9 @@
     padding-block-end: 5rem;
   }
 
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
@@ -1216,9 +1224,9 @@
   }
 
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
   .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote.hx-sc-prose-simple-pull-quote,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-band-image-background.hx-sc-band-image-background.hx-sc-band-image-background,
   .apex-page .hx-pg-page-event-detail .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(4),
@@ -1296,7 +1304,7 @@
   .apex-page .hx-pg-landing-advocacy .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-page-financials .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-find-help .paragraphs-bundles.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps.hx-sc-facts-widget-steps,
@@ -1315,7 +1323,7 @@
     padding-block-start: 5.5rem;
   }
 
-  .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
+  .apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row,
   .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
     padding-block-start: 6rem;
   }
@@ -1464,7 +1472,7 @@
   font-size: clamp(1.1875rem, 1.1643rem + 0.0952vw, 1.25rem);
 }
 
-.apex-page .hx-pg-about.hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design):is(.hx-pg-about, .hx-pg-page-about-this-design) .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .hx-pg-landing-work.hx-pg-landing-work .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child {
   font-family: var(--apex-font-heading);
   font-size: clamp(1.3194rem, 1.113rem + 0.847vw, 1.875rem);

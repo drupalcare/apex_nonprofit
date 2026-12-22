@@ -357,17 +357,17 @@
     white-space: nowrap;
   }
 
-  body:is(.hx-pg-about, .hx-pg-landing-ways-to-give) .apex-main .pb-grid__wrapper:is(.hx-sc-features-grid-tiers, .hx-sc-features-grid-tiers *) {
+  body:is(.hx-pg-about, .hx-pg-page-about-this-design, .hx-pg-landing-ways-to-give) .apex-main .pb-grid__wrapper:is(.hx-sc-features-grid-tiers, .hx-sc-features-grid-tiers *) {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
   }
 }
 
-body:is(.hx-pg-about, .hx-pg-about-person) .apex-main .pb-simple__inner:is(.hx-sc-prose-simple-pull-quote, .hx-sc-prose-simple-pull-quote *) {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design, .hx-pg-about-person) .apex-main .pb-simple__inner:is(.hx-sc-prose-simple-pull-quote, .hx-sc-prose-simple-pull-quote *) {
   padding: clamp(3rem, 2rem + 4vw, 5.5rem) max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 90rem) / 2));
 }
 
-body:is(.hx-pg-about, .hx-pg-about-person) .apex-main .pb-content__full:is(.hx-sc-prose-simple-pull-quote, .hx-sc-prose-simple-pull-quote *) > h2.pb-content__title {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design, .hx-pg-about-person) .apex-main .pb-content__full:is(.hx-sc-prose-simple-pull-quote, .hx-sc-prose-simple-pull-quote *) > h2.pb-content__title {
   margin: 1.5rem 0 0;
   font-size: 1.25rem;
 }

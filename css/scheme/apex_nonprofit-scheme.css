@@ -257,7 +257,7 @@
   background: none;
 }
 
-body:is(.hx-pg-about, .hx-pg-landing-ways-to-give) .apex-main .pb-hero:is(.hx-sc-hero-mist, .hx-sc-hero-mist *) .hero-bundle-inner {
+body:is(.hx-pg-about, .hx-pg-page-about-this-design, .hx-pg-landing-ways-to-give) .apex-main .pb-hero:is(.hx-sc-hero-mist, .hx-sc-hero-mist *) .hero-bundle-inner {
   background: var(--r-background);
 }
 
@@ -284,8 +284,8 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
 
 /* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
    as the region's own roles on that section; the ground runs to both screen edges. */
-.apex-page .hx-pg-about .hx-sc-prose-simple,
-.apex-page .hx-pg-about .hx-sc-rows-vvjf-figures,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-landing-advocacy .hx-sc-prose-simple,
 .apex-page .hx-pg-landing-advocacy .hx-sc-rows-vvjf-figures,
 .apex-page .hx-pg-contact .hx-sc-intro-simple-lede,
@@ -331,12 +331,20 @@ body.hx-pg-article-story .apex-main .pb-simple__inner:is(.hx-sc-features-two-col
   clip-path: inset(0 -100vmax);
 }
 
-.apex-page .hx-pg-about .hx-sc-prose-simple-pull-quote,
+.apex-page :is(.hx-pg-about, .hx-pg-page-about-this-design) .hx-sc-prose-simple-pull-quote,
 .apex-page .hx-pg-landing-work .hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text,
 .apex-page .hx-pg-listing-news .hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-page-impact .hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-about-person .hx-sc-features-two-columns-hero-text,
+.apex-page .hx-pg-service-community-network .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-culinary-corps .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-food-helpline .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-fresh-rescue .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-grants .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-navigation .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-senior-box .hx-sc-band-carousel-switchboard,
+.apex-page .hx-pg-service-weekend-backpack .hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-service-program .hx-sc-band-carousel-switchboard {
   --r-background: var(--apex-scheme-primary);
   --r-text: var(--apex-scheme-ink-light);
