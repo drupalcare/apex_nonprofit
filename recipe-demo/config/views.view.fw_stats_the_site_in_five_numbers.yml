@@ -2,6 +2,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.storage.node.fw_row_figure
     - field.storage.node.fw_row_image
     - field.storage.node.fw_row_kicker
     - field.storage.node.fw_row_text
@@ -88,14 +89,16 @@ display:
           element_type: div
           element_class: vvj-summary
           element_default_classes: false
-        counter:
-          id: counter
-          table: views
-          field: counter
-          plugin_id: counter
+        figure:
+          id: figure
+          table: node__fw_row_figure
+          field: fw_row_figure
+          entity_type: node
+          entity_field: fw_row_figure
+          plugin_id: field
           label: ''
           exclude: true
-          counter_start: 1
+          element_default_classes: false
         nothing:
           id: nothing
           table: views
@@ -105,7 +108,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: '<div class="vvj-group"><p class="vvj-figure"><span class="vvj-count">{{ counter }}</span></p><p class="vvj-title">{{ title }}</p></div>'
+            text: '<div class="vvj-group"><p class="vvj-figure"><span class="vvj-count">{{ figure }}</span></p><p class="vvj-title">{{ title }}</p></div>'
           element_class: ''
           element_default_classes: false
           hide_empty: false
@@ -241,6 +244,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
+        - 'config:field.storage.node.fw_row_figure'
         - 'config:field.storage.node.fw_row_image'
         - 'config:field.storage.node.fw_row_kicker'
         - 'config:field.storage.node.fw_row_text'
@@ -260,6 +264,7 @@ display:
         - 'user.node_grants:view'
         - user.permissions
       tags:
+        - 'config:field.storage.node.fw_row_figure'
         - 'config:field.storage.node.fw_row_image'
         - 'config:field.storage.node.fw_row_kicker'
         - 'config:field.storage.node.fw_row_text'

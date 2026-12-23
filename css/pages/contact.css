@@ -1,0 +1,164 @@
+/**
+ * @file
+ * APEX Nonprofit: Contact pages.
+ */
+
+/* Contact page. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .paragraphs-bundles.pb-sl-two-col--sticky-aside {
+  padding-block: 48px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .paragraphs-bundles.pb-sl-two-col--sticky-aside {
+    padding-block: 88px;
+  }
+
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-two-columns.pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}
+
+/* Contact page. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner {
+  padding: 20px 0 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner h2 {
+  margin: 0 0 16px;
+  font-size: 1.625rem;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-layout-col__content {
+  gap: 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-simple__inner {
+  padding: 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right h2 {
+  margin: 0 0 16px;
+  font-size: 1.9rem;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right h2 {
+    font-size: 2.75rem;
+  }
+}
+
+/* Contact page. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .form-item {
+  margin-block: 20px 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right :is(input, select):not([type="checkbox"], [type="radio"], [type="submit"]) {
+  min-block-size: 52px;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-contact.hx-pg-contact main {
+    --apex-text-xs: 1rem;
+    --apex-text-2xs: 1rem;
+    --apex-text-base: 1.125rem;
+  }
+}
+
+/* Contact page. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner p {
+  margin: 0;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner p + p {
+  margin-block-start: 16px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner a[href^="tel:"] {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right textarea {
+  min-block-size: 224px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .form-actions {
+  margin-block: 20px 0;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right :is(.button, button, [type="submit"]) {
+  min-block-size: 48px;
+}
+
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-simple__inner p {
+  margin: 16px 0 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-contact.hx-pg-contact main {
+    font-size: var(--apex-text-base);
+  }
+}
+
+/* Contact page. */
+.hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner {
+  padding-block-end: 16px;
+}
+/* An empty label field would print an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-contact-letter .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block-end: 6.5rem;
+  }
+
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-end: 7.5rem;
+  }
+
+  .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block-start: 7.5rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: clamp(3rem, 2rem + 4vw, 5.5rem);
+  }
+}
+
+/* An empty label field would print an empty pill. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-simple__inner {
+  border: 0;
+  padding-block: 8px;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right > .pb-layout-col__content {
+  gap: 0;
+  padding: 32px;
+  border: 1px solid var(--r-border);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .webform-actions {
+  padding-block-start: 0;
+  border: 0;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .webform-actions .button {
+  padding: 10px 24px;
+  border-radius: 999px;
+  box-shadow: none;
+}
+/* The panel sets the height, so the outer box adds none. */
+@media (min-width: 48rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede.hx-sc-intro-simple-lede {
+    padding-block: 2.5rem;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right .pb-simple__inner {
+    padding-block: 0;
+  }
+}

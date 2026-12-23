@@ -1,0 +1,64 @@
+/**
+ * @file
+ * APEX Nonprofit: About pages.
+ */
+
+/* An empty label field would print an empty pill. */
+.apex-page .hx-pg-about-person.hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p,
+.apex-page .hx-pg-about-person.hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-content__full > .field--name-pb-content-body > p:first-child {
+  font-size: clamp(1.1875rem, 1.1643rem + 0.0952vw, 1.25rem);
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+    padding-block: 88px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: auto;
+    min-block-size: 0;
+    aspect-ratio: 664 / 420;
+    border-radius: 4px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    block-size: auto;
+    aspect-ratio: 632 / 554;
+    border-radius: 4px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row.hx-sc-features-two-columns-media-row .pb-image__wrapper svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+    padding-block: 48px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-about-person .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-simple__inner {
+    padding: 24px 0 0;
+  }
+}

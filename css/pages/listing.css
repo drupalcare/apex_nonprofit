@@ -1,0 +1,46 @@
+/**
+ * @file
+ * APEX Nonprofit: Listing pages: a list of records.
+ */
+
+/* Contact page. */
+@media (min-width: 62rem) {
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda),
+  .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda,
+  .hx-pg-listing-events.node .paragraphs-bundles.hx-sc-tabs-image-side {
+    background-color: var(--hx-ground-soft);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 0.5rem 3rem;
+    padding-block-start: 88px;
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full > h2 {
+    margin: 0;
+    inline-size: auto;
+    color: var(--hx-heading-green);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-prose-simple:has(+ .hx-sc-rows-vvja-agenda) .pb-content__full p {
+    margin: 0;
+  }
+
+  .hx-pg-listing-events.node .hx-sc-rows-vvja-agenda vvja-accordion {
+    padding-block: 32px 88px;
+    padding-inline: 0;
+  }
+
+  .hx-pg-listing-events.node .paragraphs-bundles.pb-sl.hx-sc-features-two-columns-story-carousel {
+    padding-block: 0;
+    background-color: var(--hx-ground-tint);
+  }
+
+  .hx-pg-listing-events.node .hx-sc-features-two-columns-story-carousel .pb-two-columns {
+    align-items: center;
+  }
+}

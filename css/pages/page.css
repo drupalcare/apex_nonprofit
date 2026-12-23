@@ -1,0 +1,199 @@
+/**
+ * @file
+ * APEX Nonprofit: Basic pages (legal, policy, sitemap and other plain pages).
+ */
+
+/* Site map. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content {
+  padding-block-start: clamp(1.5rem, 1rem + 2vw, 3rem);
+  padding-block-end: clamp(2.5rem, 2rem + 2vw, 4rem);
+  padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 90rem) / 2));
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-sitemap .node__content {
+    columns: 3 19rem;
+    column-gap: 3rem;
+  }
+
+  .hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text {
+    column-span: all;
+  }
+}
+
+/* Site map. */
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro {
+  margin: 0 0 calc(clamp(1.6rem, 1.4815rem + 0.5926vw, 2rem) + clamp(1.5rem, 1rem + 1.5vw, 2.5rem));
+  padding: calc(clamp(1.6rem, 1.4815rem + 0.5926vw, 2rem) + 1px) 0 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .pb-content__title {
+  margin-block-end: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.pb-sl-text--intro.hx-sc-intro-simple-intro .pb-content__full,
+.hx-pg-page-sitemap.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.pb-sl-text--intro.hx-sc-intro-simple-intro .field--name-pb-content-body {
+  padding-inline: 0;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .pb-content__full {
+  row-gap: clamp(0.6rem, 0.5556rem + 0.2222vw, 0.75rem);
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .field--name-pb-content-body {
+  margin-block-start: 0;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-text.hx-sc-intro-simple-intro .field--name-pb-content-body p {
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents {
+  break-inside: avoid;
+  padding-block-end: 2rem;
+}
+
+.hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__full {
+  columns: auto;
+  padding-inline: 0;
+  font-size: 1.0625rem;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__title {
+  margin: 0 0 0.5rem;
+  column-span: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  break-after: avoid;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section {
+  column-gap: clamp(0.8rem, 0.7407rem + 0.2963vw, 1rem);
+  padding-block: clamp(0.6rem, 0.5556rem + 0.2222vw, 0.75rem);
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section::before {
+  font-size: clamp(0.96rem, 0.8741rem + 0.4296vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-link-section a {
+  gap: clamp(0.4rem, 0.3704rem + 0.1481vw, 0.5rem);
+  font-size: 1.125rem;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-page-sitemap.hx-pg-page-sitemap .node__content > .paragraphs-bundles.pb-sl-links.pb-sl-links--contents .pb-content__full {
+    padding-inline: clamp(1.2rem, 1.1111rem + 0.4444vw, 1.5rem);
+  }
+}
+
+/* An empty label field would print an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-page-sitemap .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents.hx-sc-links-link-contents:nth-child(8) {
+    padding-block-end: 8rem;
+  }
+
+  .apex-page .hx-pg-page-location .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-hero-text .pb-two-columns.pb-two-columns--l8-l4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text .pb-two-columns--l8-l4 > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+}
+
+/* An empty label field would print an empty pill. */
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-hero-text .pb-simple__inner {
+  border: 0;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout dl {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  margin: 16px 0 0;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout :is(dt, dd) {
+  margin: 0;
+  padding: 10px 0;
+  border-block-end: 1px solid var(--r-border);
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout .pb-image__wrapper {
+  overflow: hidden;
+  aspect-ratio: 15 / 8;
+}
+
+.apex-page .hx-pg-page-location .hx-sc-features-two-columns-layout .pb-image__wrapper {
+  position: relative;
+}
+
+.apex-page .apex-main .hx-pg-page-location .paragraphs-bundles.pb-layout.hx-sc-features-two-columns-layout .pb-image .pb-svg svg {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0;
+  inline-size: 100%;
+  max-inline-size: none;
+  block-size: auto;
+  translate: 0 -50%;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup, .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout) > .pb-ui-inner > .pb-content__full {
+  padding-inline: clamp(1.25rem, 4vw, 48px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+  padding: 0;
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 8 / 5;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-volunteer .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-image__wrapper svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+}
+
+/* An empty label field would print an empty pill. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-event-detail .vvja-dock,
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-page-event-detail [class*="dock"][role="navigation"] {
+  display: none;
+}
+
+/* Page not found. */
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  padding-block-start: 48px;
+  border: 0;
+}
+
+body .apex-page .apex-main .hx-pg-page-sitemap .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(.pb-ui-inner, .pb-content__full, .pb-content__title, p, div) {
+  margin-inline: 0;
+  padding-inline: 0;
+  border: 0;
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-page-impact .hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__scene {
+    max-block-size: 340px;
+  }
+
+  body .apex-page .apex-main .hx-pg-page-impact .hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box__front .pb-image__wrapper {
+    block-size: 243px;
+  }
+}

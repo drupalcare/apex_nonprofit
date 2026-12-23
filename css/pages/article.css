@@ -1,0 +1,75 @@
+/**
+ * @file
+ * APEX Nonprofit: Articles, news and insights.
+ */
+
+/* An empty label field would print an empty pill. */
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:nth-child(2) {
+    padding-block-end: 2rem;
+  }
+
+  .apex-page .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel.hx-sc-features-two-columns-story-carousel {
+    padding-block-start: 4rem;
+  }
+}
+
+/* An empty label field would print an empty pill. */
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p,
+.apex-page :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning):is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-content__full > .field--name-pb-content-body > p > a {
+  font-size: clamp(1.1875rem, 1.1411rem + 0.19vw, 1.3125rem);
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns {
+    grid-template-columns: minmax(0, 1fr) 442px;
+    column-gap: 72px;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns.pb-two-columns > * {
+    grid-column: auto;
+    inline-size: auto;
+    max-inline-size: none;
+  }
+
+  body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-link__inner {
+    padding: 0;
+  }
+}
+
+/* An empty label field would print an empty pill. */
+body:not(.hx-pg-home) .apex-page .apex-main .hx-pg-article-story .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-pattern--simple-pull-quote .pb-simple__inner {
+  padding: clamp(1.5rem, 4vw, 56px);
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-letter {
+  /* stylelint-disable-next-line property-disallowed-list -- undoes a float set by Paragraphs Bundles */
+  float: none;
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay .field--name-pb-content-body > p:first-of-type::first-line {
+  letter-spacing: normal;
+  font-variant: normal;
+}
+/* Page not found. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block-end: 96px;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside {
+    padding-block: 40px 96px;
+  }
+}
+
+/* The panel sets the height, so the outer box adds none. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main :is(.hx-pg-article-news, .hx-pg-article-fiscal-numbers, .hx-pg-article-fresh-start-closed, .hx-pg-article-scam-warning) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+    padding-block: 48px;
+    padding-inline: 16px;
+  }
+}
