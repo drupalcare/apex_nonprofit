@@ -41,7 +41,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Nonprofit is a free Drupal theme. This charity, its people and its numbers are invented, so you can see the theme with real words in it."}'
+      value: '{"description":"APEX Nonprofit is a free Drupal theme. This charity, its people and its numbers are invented, so you can see the theme with real words in it.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -58,9 +58,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>This food bank is made up. It is here so you can see the APEX Nonprofit theme with real words in it, and judge it as a site.</p><p><a href="/get-involved">Get involved</a></p>'
@@ -113,9 +110,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -132,9 +126,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-about-shelf-ea3351'
@@ -163,9 +154,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The theme is real. APEX Nonprofit is free on Drupal.org, and Flash Web Center builds Drupal sites like this one.</p><p>The charity is not. The people, the prices, the stories and the results are invented, nothing here is an offer, no form sends or keeps data, and no donation is taken.</p>'
@@ -254,9 +242,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Turn a card over for the details.</p>'
@@ -288,9 +273,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_stats_the_site_in_five_numbers
@@ -317,9 +299,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<blockquote><p>Every name, number and story on this site is a sample, so take the design, and leave the charity.</p></blockquote><p>About this design</p>'
@@ -348,9 +327,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'Read more'
@@ -382,9 +358,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Our impact'
@@ -409,9 +382,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Leadership and board'
@@ -436,9 +406,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Financials and accountability'
@@ -463,9 +430,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Contact us'
