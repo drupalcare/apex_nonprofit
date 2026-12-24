@@ -73,9 +73,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><strong>Programs, April 20, 2027</strong></p><p>Each program names one number before it starts. Fresh Start did not move its number, so we ended it.</p>'
@@ -110,9 +107,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Fresh Start ended in April. The notice says why, and where the truck time went.</p>'
@@ -153,9 +147,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -172,9 +163,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Fresh Start was a delivery pilot. Boxes of groceries went to the doors of neighbors who could not reach a pantry. We began it because the idea was good, and because we could see no other way to reach those neighbors.</p><p>Before it began, Fresh Start named one number: how many households were still being reached after the first month. A program that cannot name its number does not start. Four times a year the number went to the board table.</p><p>For fourteen months it did not move. We tried a different route, a different day and a different box. The board then voted to close it, and we published the number and the reason on the day it ended.</p><p>We have closed two programs in ten years. A program that does not work takes the truck, the volunteers and the money that something else could use. So we close it, and we say so out loud.</p><p>The truck time went to the Mobile Market, where each stop reaches neighbors who live far from a store. If you want the longer account of what we learned, we wrote it as a story.</p>'
@@ -210,9 +198,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<dl><dt>Program</dt><dd>Fresh Start, a delivery pilot</dd><dt>Ran for</dt><dd>Fourteen months</dd><dt>Result</dt><dd>Its number did not move</dd><dt>Next</dt><dd>The truck time went to Mobile Market stops</dd></dl>'
@@ -244,9 +229,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_display_bg_opacity:
                     -
                       value: 100
@@ -269,9 +251,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Program
@@ -299,9 +278,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Story
@@ -329,9 +305,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: News
@@ -359,9 +332,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Event
@@ -437,9 +407,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -456,9 +423,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One email: where the food went and what we need next.</p>'
@@ -513,4 +477,4 @@ default:
       value: 'Each program names one number before it starts. Fresh Start did not move its number, so we ended it.'
   field_meta_tags:
     -
-      value: '{"description":"Fresh Start did not move its number in fourteen months, so we closed it and published why. This is the number, and what we learned."}'
+      value: '{"description":"Fresh Start did not move its number in fourteen months, so we closed it and published why. This is the number, and what we learned.","title":"Why we closed the Fresh Start delivery pilot"}'

@@ -41,7 +41,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Nonprofit is a free Drupal theme. This charity, its people and its numbers are invented, so you can see the theme with real words in it.","robots":"index, follow"}'
+      value: '{"description":"APEX Nonprofit is a free Drupal theme. This charity, its people and its numbers are invented, so you can see the theme with real words in it."}'
   pb_content_type_body:
     -
       entity:

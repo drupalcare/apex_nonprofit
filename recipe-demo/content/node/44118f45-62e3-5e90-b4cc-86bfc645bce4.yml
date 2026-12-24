@@ -62,7 +62,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Nonprofit moves food to 212 pantries in the Ashford Valley: find food near you, see nine programs, check our numbers and lend a hand.","robots":"index, follow"}'
+      value: '{"description":"APEX Nonprofit moves food to 212 pantries in the Ashford Valley: find food near you, see nine programs, check our numbers and lend a hand."}'
   pb_content_type_body:
     -
       entity:
