@@ -24,7 +24,7 @@ default:
       value: 'Our navigators will fill in the form with you'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -74,6 +74,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Food, health and utility aid all begin with paperwork. You do not have to do it alone: we will sit at the table with you until it is done.</p><p><strong>Benefits, June 8, 2027</strong></p>'
@@ -108,6 +111,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>A navigator and a neighbor at the front desk on Foundry Road. Both are invented for this demo.</p>'
@@ -148,6 +154,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -164,6 +173,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Last year our navigators helped file 5,900 applications. Most of them started with an envelope nobody wanted to open.</p><p>The form is long. It asks for the same date three times, in three different ways. It wants a pay stub from a job you left in spring. People start it, stop at page four and put it in a drawer, and the help they could have asked for stays where it was.</p><p>So sit down with one of us. A navigator reads each question out loud in plain words, writes the answer where it belongs and tells you what is still missing. If a paper has to come from somewhere else, we work out together who to ask for it.</p><p>Come on a Tuesday between 10 am and 1 pm, to the front desk at the Foundry Road warehouse. Bring any letters you have had, even the ones you have not opened. Bring whoever helps you at home. If you would rather talk first, call the Food Helpline at <a href="tel:+12165550111">216-555-0111</a>.</p><p>We cannot decide who gets help; the agencies do that. What we can do is help you finish the form. And while you wait for an answer, take a bag of groceries home. Nobody asks for proof.</p>'
@@ -199,9 +211,12 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
-                      value: '<table><tbody><tr><th scope="row">When</th><td>Tuesdays, 10 am to 1 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Bring</th><td>Any letters you have had</td></tr><tr><th scope="row">Ask for</th><td>A navigator</td></tr></tbody></table>'
+                      value: '<table><caption>Front desk visit details</caption><tbody><tr><th scope="row">When</th><td>Tuesdays, 10 am to 1 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Bring</th><td>Any letters you have had</td></tr><tr><th scope="row">Ask for</th><td>A navigator</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_link:
                     -
@@ -239,6 +254,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: Related
@@ -270,6 +288,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Program
@@ -297,6 +318,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Event
@@ -324,6 +348,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Story
@@ -351,6 +378,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: News
@@ -426,6 +456,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_main:
             -
               entity:
@@ -442,6 +475,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>One email: where the food went and what we need next.</p>'

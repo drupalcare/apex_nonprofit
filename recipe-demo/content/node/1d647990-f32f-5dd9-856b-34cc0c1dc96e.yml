@@ -23,10 +23,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'A program we closed'
+      value: 'A program we closed (Sample)'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Fresh Start did not move its number in fourteen months, so it ended.</p><p>Sample story, invented details</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -137,9 +131,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Fresh Start was a delivery pilot. Boxes of groceries went to the doors of neighbors who could not reach a pantry, and we hoped it would reach people the Mobile Market could not.</p><p>Like every program, it named one number before it started: how many households were still being reached after the first month. The board saw that number four times a year.</p>'
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<blockquote><p>A program that does not work is not a failure of the people who ran it. It is information, and we owe it to the people who gave us the money.</p></blockquote><p>The board's note on closing Fresh Start</p>"
@@ -245,9 +233,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -264,9 +249,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Fourteen months later the number had not moved, and the board voted to close it. We published the number and the reason on the same day.</p><p>The truck time went to Mobile Market stops, where each stop reaches neighbors who live far from a store. It is the second program we have closed in ten years.</p>'
@@ -308,9 +290,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_carousel_body:
                     -
                       entity:
@@ -327,9 +306,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Boxes were delivered to doors, to reach people no truck stop could.</p>'
@@ -370,9 +346,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Fourteen months in, the one number it was judged on had not moved.</p>'
@@ -413,9 +386,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The board closed it, published why, and moved the truck time to the Mobile Market.</p>'
@@ -537,9 +507,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'More stories'
@@ -574,9 +541,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Calhoun County'
@@ -604,9 +568,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Ashford County'
@@ -634,9 +595,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Fresh Rescue'
@@ -664,9 +622,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Wexford County'
@@ -694,9 +649,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Benefits Navigation'
@@ -724,9 +676,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -743,9 +692,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Every program names its number first. See all six numbers from last year.</p>'

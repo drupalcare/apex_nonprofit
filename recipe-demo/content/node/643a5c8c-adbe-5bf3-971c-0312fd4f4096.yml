@@ -20,7 +20,7 @@ default:
       value: 'Find food near you'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -411,7 +411,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>The most pantries of any county, and our office on Foundry Road. Call first, and go to the one nearest you.</p><table><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
+                              value: '<p>The most pantries of any county, and our office on Foundry Road. Call first, and go to the one nearest you.</p><table><caption>Partner sites and market stops, Ashford County</caption><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -508,7 +508,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>The Beckwith Avenue pantry stays open late for people who work nights. Children can bring home a Friday bag from school.</p><table><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
+                              value: '<p>The Beckwith Avenue pantry stays open late for people who work nights. Children can bring home a Friday bag from school.</p><table><caption>Partner sites and market stops, Calhoun County</caption><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -605,7 +605,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Stores are few out here, so the Mobile Market stops six times a month with fresh food from nearby farms.</p><table><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Stores are few out here, so the Mobile Market stops six times a month with fresh food from nearby farms.</p><table><caption>Partner sites and market stops, Delane County</caption><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -702,7 +702,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Most pantries here are in church halls. Many now have a refrigerator, so ask for fresh food too.</p><table><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Most pantries here are in church halls. Many now have a refrigerator, so ask for fresh food too.</p><table><caption>Partner sites and market stops, Garrick County</caption><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -799,7 +799,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>A third of our Senior Box members live here. If getting out is hard, ask about a box brought to your door.</p><table><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
+                              value: '<p>A third of our Senior Box members live here. If getting out is hard, ask about a box brought to your door.</p><table><caption>Partner sites and market stops, Meridian County</caption><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -896,7 +896,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Pantries are far apart here, so the Mobile Market comes one or two times every week.</p><table><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
+                              value: '<p>Pantries are far apart here, so the Mobile Market comes one or two times every week.</p><table><caption>Partner sites and market stops, Sutter County</caption><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -993,7 +993,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Our second warehouse is here, and the Mobile Market makes six stops a month close to home.</p><table><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Our second warehouse is here, and the Mobile Market makes six stops a month close to home.</p><table><caption>Partner sites and market stops, Wexford County</caption><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -

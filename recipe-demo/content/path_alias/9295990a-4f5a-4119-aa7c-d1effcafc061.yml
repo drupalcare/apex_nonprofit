@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 9295990a-4f5a-4119-aa7c-d1effcafc061
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_letter
+  alias:
+    -
+      value: /form/fw-letter
+  status:
+    -
+      value: true

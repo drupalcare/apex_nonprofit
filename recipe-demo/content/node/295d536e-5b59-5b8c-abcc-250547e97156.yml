@@ -23,10 +23,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Marta and the $340 form'
+      value: 'Marta and the $340 form (Sample)'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>She was owed $340 a month. One hour with a navigator found it.</p><p>Sample story, invented neighbor</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -137,9 +131,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Marta had a letter on the kitchen shelf for four months. It was from an agency, it was long, and she had stopped at page four.</p><p>A neighbor told her about the front desk on Tuesdays. She came with the letter, a pay stub from the spring and a bag for the groceries she did not expect to take home.</p>'
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>I thought the form was telling me no. It was only asking me a question I did not know how to answer.</p></blockquote><p>Marta, a neighbor, Benefits Navigation</p>'
@@ -245,9 +233,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -264,9 +249,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The navigator read each question aloud and wrote the answers where they belonged. In an hour the form was done, and the one paper still missing was named.</p><p>The agency decided, as agencies do. Marta was owed $340 a month she had never claimed, and the navigator helped her finish.</p>'
@@ -308,9 +290,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_carousel_body:
                     -
                       entity:
@@ -327,9 +306,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A long letter sat unopened on the shelf for four months.</p>'
@@ -370,9 +346,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>At the front desk, a navigator went through the form with her, a question at a time.</p>'
@@ -413,9 +386,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The agency found she was owed $340 a month, and the navigator helped her file for it.</p>'
@@ -537,9 +507,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'More stories'
@@ -574,9 +541,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Calhoun County'
@@ -604,9 +568,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Ashford County'
@@ -634,9 +595,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Fresh Rescue'
@@ -664,9 +622,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Wexford County'
@@ -694,9 +649,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'What we learned'
@@ -724,9 +676,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -743,9 +692,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>One hour at a table found what was owed. See how many forms we filed last year.</p>'

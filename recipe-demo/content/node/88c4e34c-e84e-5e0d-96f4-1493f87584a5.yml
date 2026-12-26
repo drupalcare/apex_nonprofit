@@ -19,7 +19,7 @@ default:
       value: 'Our Impact'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -424,7 +424,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Count the coins. Out of every hundred cents, 91 go to food and programs.</p><table><tbody><tr><th scope="row">Tan</th><td>91 cents</td><td>Food and programs</td></tr><tr><th scope="row">Red</th><td>6 cents</td><td>Fundraising</td></tr><tr><th scope="row">White</th><td>3 cents</td><td>Running the office</td></tr></tbody></table>'
+                      value: '<p>Count the coins. Out of every hundred cents, 91 go to food and programs.</p><table><caption>Where each hundred cents goes</caption><tbody><tr><th scope="row">Tan</th><td>91 cents</td><td>Food and programs</td></tr><tr><th scope="row">Red</th><td>6 cents</td><td>Fundraising</td></tr><tr><th scope="row">White</th><td>3 cents</td><td>Running the office</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_link:
                     -
@@ -583,7 +583,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>This is the year we began to count people once, by household, and not visits. Every later year is measured against it.</p><table><tbody><tr><th scope="row">Meals</th><td>14.1 million</td></tr><tr><th scope="row">Neighbors</th><td>108,000</td></tr></tbody></table>'
+                              value: '<p>This is the year we began to count people once, by household, and not visits. Every later year is measured against it.</p><table><caption>Meals and neighbors, fiscal year 2022</caption><tbody><tr><th scope="row">Meals</th><td>14.1 million</td></tr><tr><th scope="row">Neighbors</th><td>108,000</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_title:
                             -
@@ -675,7 +675,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Groceries cost more and the lines grew. The Mobile Market added stops to keep up.</p><table><tbody><tr><th scope="row">Meals</th><td>15.8 million</td></tr><tr><th scope="row">Neighbors</th><td>121,000</td></tr></tbody></table>'
+                              value: '<p>Groceries cost more and the lines grew. The Mobile Market added stops to keep up.</p><table><caption>Meals and neighbors, fiscal year 2023</caption><tbody><tr><th scope="row">Meals</th><td>15.8 million</td></tr><tr><th scope="row">Neighbors</th><td>121,000</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_title:
                             -
@@ -767,7 +767,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>The Wexford depot shortened the eastern routes, so the same three trucks reached further.</p><table><tbody><tr><th scope="row">Meals</th><td>17.2 million</td></tr><tr><th scope="row">Neighbors</th><td>133,000</td></tr></tbody></table>'
+                              value: '<p>The Wexford depot shortened the eastern routes, so the same three trucks reached further.</p><table><caption>Meals and neighbors, fiscal year 2024</caption><tbody><tr><th scope="row">Meals</th><td>17.2 million</td></tr><tr><th scope="row">Neighbors</th><td>133,000</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_title:
                             -
@@ -859,7 +859,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Need still grew, but more slowly. Fresh Rescue found more of the food close to home.</p><table><tbody><tr><th scope="row">Meals</th><td>18.6 million</td></tr><tr><th scope="row">Neighbors</th><td>142,000</td></tr></tbody></table>'
+                              value: '<p>Need still grew, but more slowly. Fresh Rescue found more of the food close to home.</p><table><caption>Meals and neighbors, fiscal year 2025</caption><tbody><tr><th scope="row">Meals</th><td>18.6 million</td></tr><tr><th scope="row">Neighbors</th><td>142,000</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_title:
                             -
@@ -951,7 +951,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>The smallest rise in five years, and still a rise. It has not turned around yet.</p><table><tbody><tr><th scope="row">Meals</th><td>19.4 million</td></tr><tr><th scope="row">Neighbors</th><td>148,000</td></tr></tbody></table>'
+                              value: '<p>The smallest rise in five years, and still a rise. It has not turned around yet.</p><table><caption>Meals and neighbors, fiscal year 2026</caption><tbody><tr><th scope="row">Meals</th><td>19.4 million</td></tr><tr><th scope="row">Neighbors</th><td>148,000</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_title:
                             -

@@ -43,7 +43,7 @@ default:
       value: 'APEX Nonprofit'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -62,7 +62,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Nonprofit moves food to 212 pantries in the Ashford Valley: find food near you, see nine programs, check our numbers and lend a hand."}'
+      value: '{"description":"APEX Nonprofit moves food to 212 pantries in the Ashford Valley: find food near you, see nine programs, check our numbers and lend a hand.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -79,6 +79,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Last year APEX Nonprofit put 19.4 million meals on the tables of 148,000 neighbors across seven counties.</p><p><a href="/find-help-services-near-you">Find food near you</a> <a href="/ways-to-give">Ways to give</a></p>'
@@ -125,6 +128,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -141,6 +147,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>We work with 212 partner pantries, kitchens and shelters to get good food to every person in the Ashford Valley who needs it.</p><p>And we keep working on the reasons they need it.</p><p>A truck to a township with no grocery store. A bag in a backpack on a Friday. A form filled in, so that a family finally gets the help it was already owed.</p>'
@@ -182,6 +191,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-pantry-counter-9a78c3'
@@ -257,6 +269,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Turn a card over to see how each number is counted. <a href="/our-impact">Our impact, measured</a></p>'
@@ -288,6 +303,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_views:
             -
               target_id: fw_stats_year
@@ -314,6 +332,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -330,6 +351,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>I have never asked anybody for anything in my life. I sat in the car outside that pantry for twenty minutes before I went in.</p></blockquote><p><strong>Denise Carver</strong>, Calhoun County. A sample story with an invented neighbor.</p><p>Denise works nights as a home health aide. When her hours were cut, the Beckwith Avenue pantry kept dinner on the table. Now she helps decide how we run it.</p>'
@@ -371,6 +395,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_carousel_body:
                     -
                       entity:
@@ -387,6 +414,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Her hours at work were cut. The pantry on Beckwith Avenue was open late, and it was a hard door to walk through.</p>'
@@ -427,6 +457,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>A bag of food came home in the school backpack, and both of her children ate a hot dinner.</p>'
@@ -467,6 +500,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Denise holds one of the two board seats kept for people who have used our services.</p>'
@@ -588,6 +624,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -604,6 +643,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-need-stacks-42cb14'
@@ -632,9 +674,12 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
-                      value: '<p>Need has risen every year since we started counting, and it has not turned around yet.</p><table><thead><tr><th scope="col">Fiscal year</th><th scope="col">Meals</th><th scope="col">Neighbors</th></tr></thead><tbody><tr><th scope="row">2022</th><td>14.1 million</td><td>108,000</td></tr><tr><th scope="row">2023</th><td>15.8 million</td><td>121,000</td></tr><tr><th scope="row">2024</th><td>17.2 million</td><td>133,000</td></tr><tr><th scope="row">2025</th><td>18.6 million</td><td>142,000</td></tr><tr><th scope="row">2026</th><td>19.4 million</td><td>148,000</td></tr></tbody></table><p>We also close what does not work, and <a href="/stories/a-program-we-closed">publish the number that closed it</a>.</p>'
+                      value: '<p>Need has risen every year since we started counting, and it has not turned around yet.</p><table><caption>Meals and neighbors by fiscal year, 2022 to 2026</caption><thead><tr><th scope="col">Fiscal year</th><th scope="col">Meals</th><th scope="col">Neighbors</th></tr></thead><tbody><tr><th scope="row">2022</th><td>14.1 million</td><td>108,000</td></tr><tr><th scope="row">2023</th><td>15.8 million</td><td>121,000</td></tr><tr><th scope="row">2024</th><td>17.2 million</td><td>133,000</td></tr><tr><th scope="row">2025</th><td>18.6 million</td><td>142,000</td></tr><tr><th scope="row">2026</th><td>19.4 million</td><td>148,000</td></tr></tbody></table><p>We also close what does not work, and <a href="/stories/a-program-we-closed">publish the number that closed it</a>.</p>'
                       format: fw_full
                   pb_content_title:
                     -
@@ -714,6 +759,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Nine of them. Pick a name to see what it does. <a href="/our-work-programs">All our work</a></p>'
@@ -734,6 +782,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -750,6 +801,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -766,6 +820,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-pantries-1b9000'
@@ -794,6 +851,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>We do not run a soup kitchen. We run the supply chain behind 212 pantries, kitchens and shelters.</p>'
@@ -885,6 +945,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -901,6 +964,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -917,6 +983,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-backpack-4ffd30'
@@ -945,6 +1014,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A bag of food a child can open alone, slipped into a backpack on Friday so nobody is singled out.</p>'
@@ -1036,6 +1108,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1052,6 +1127,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1068,6 +1146,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-mobile-market-dda237'
@@ -1096,6 +1177,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A refrigerated truck makes 34 stops a month where the nearest grocery store is over five miles away.</p>'
@@ -1187,6 +1271,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1203,6 +1290,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1219,6 +1309,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-senior-box-5211db'
@@ -1247,6 +1340,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A 30-pound box of groceries for 3,100 older neighbors every month, collected or brought to the door.</p>'
@@ -1338,6 +1434,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1354,6 +1453,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1370,6 +1472,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-fresh-rescue-b8c225'
@@ -1398,6 +1503,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>4.6 million pounds of good produce and groceries a year reach a kitchen instead of a landfill.</p>'
@@ -1489,6 +1597,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1505,6 +1616,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1521,6 +1635,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-benefits-e5429f'
@@ -1549,6 +1666,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Free one-to-one help with food, health and utility aid. We helped file 5,900 applications last year.</p>'
@@ -1640,6 +1760,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1656,6 +1779,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1672,6 +1798,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-culinary-b1ecf6'
@@ -1700,6 +1829,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A paid 16-week kitchen course. 41 of last year’s 48 graduates found work within three months.</p>'
@@ -1791,6 +1923,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1807,6 +1942,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1823,6 +1961,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-helpline-765edf'
@@ -1851,6 +1992,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Call 216-555-0111, and a person tells you which pantry is open right now and what to bring.</p>'
@@ -1942,6 +2086,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1958,6 +2105,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1974,6 +2124,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_nonprofit:nonprofit-program-cold-storage-738636'
@@ -2002,6 +2155,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>A pantry without cold storage can only take what does not spoil. We pay for the refrigerator.</p>'
@@ -2123,6 +2279,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -2139,6 +2298,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2155,6 +2317,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Twenty-five dollars is about 50 meals. A monthly gift lets us plan for winter.</p>'
@@ -2196,6 +2361,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Put dinner on a table this week.</p>'
@@ -2248,6 +2416,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2264,6 +2435,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Sort, pack or drive with 6,800 neighbors. Most shifts last two hours.</p>'
@@ -2305,6 +2479,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Two hours, and good company.</p>'
@@ -2357,6 +2534,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -2373,6 +2553,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Take two minutes to tell your state representative that no child should be hungry at school.</p>'
@@ -2414,6 +2597,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Change the reasons people go hungry.</p>'
@@ -2490,6 +2676,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -2506,6 +2695,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-news-form-415ee7'
@@ -2533,6 +2725,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: 'Latest news'
@@ -2564,6 +2759,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Benefits
@@ -2591,6 +2789,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Programs
@@ -2618,6 +2819,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: Safety
@@ -2645,6 +2849,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               title: 'All news and stories'
@@ -2670,6 +2877,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-events-supper-a1065c'
@@ -2697,6 +2907,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: 'Upcoming events'
@@ -2728,6 +2941,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Thursdays, 6 to 8 pm'
@@ -2755,6 +2971,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'First Saturdays'
@@ -2782,6 +3001,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'October 16, 2027'
@@ -2809,6 +3031,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_link_section_url:
                             -
                               title: 'All events'
@@ -2881,6 +3106,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_tab_section:
             -
               entity:
@@ -2897,6 +3125,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -2913,6 +3144,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_nonprofit:nonprofit-check-scale-df7da5'
@@ -2940,6 +3174,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Every pound is weighed at the dock when it arrives and again when it leaves. Divide the pounds by 1.2 and you have the meals. Last year that was 23.3 million pounds and 19.4 million meals.</p>'
@@ -2986,6 +3223,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -3002,6 +3242,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_nonprofit:nonprofit-check-neighbors-e8f644'
@@ -3029,6 +3272,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Neighbors are people, not visits. Partner sites sign people in, and we remove the repeats by household. The same family coming twelve times adds one family to the total, not twelve.</p>'
@@ -3075,6 +3321,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -3091,6 +3340,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_nonprofit:nonprofit-check-dollar-820284'
@@ -3118,6 +3370,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Six cents goes to fundraising and three cents to administration. A low office cost alone is a poor way to choose a charity, so look at what the food did as well.</p>'
@@ -3164,6 +3419,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -3180,6 +3438,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_nonprofit:nonprofit-check-closed-9bea68'
@@ -3207,6 +3468,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Each program names one number before it starts. Fresh Start, our delivery pilot, did not move its number in fourteen months, so we closed it and published why.</p>'
@@ -3280,6 +3544,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_main:
             -
               entity:
@@ -3296,6 +3563,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>One email a month: where the food went, who it reached and what we need next.</p>'

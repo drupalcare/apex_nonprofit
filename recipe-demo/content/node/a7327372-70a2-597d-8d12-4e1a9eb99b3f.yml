@@ -25,7 +25,7 @@ default:
       value: 'Our Work'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -838,7 +838,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Every truck starts here. Ashford has the most people, the most pantries and the sorting floor.</p><table><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
+                              value: '<p>Every truck starts here. Ashford has the most people, the most pantries and the sorting floor.</p><table><caption>Partner sites and market stops, Ashford County</caption><tbody><tr><th scope="row">Partner sites</th><td>58</td></tr><tr><th scope="row">Market stops a month</th><td>2</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -936,7 +936,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Open late, for people who work nights. It is where the Friday backpacks began.</p><table><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
+                              value: '<p>Open late, for people who work nights. It is where the Friday backpacks began.</p><table><caption>Partner sites and market stops, Calhoun County</caption><tbody><tr><th scope="row">Partner sites</th><td>37</td></tr><tr><th scope="row">Market stops a month</th><td>4</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -1034,7 +1034,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Fresh Rescue collects here in the morning, and the Mobile Market brings part of it back.</p><table><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Fresh Rescue collects here in the morning, and the Mobile Market brings part of it back.</p><table><caption>Partner sites and market stops, Delane County</caption><tbody><tr><th scope="row">Partner sites</th><td>24</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -1132,7 +1132,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Most pantries here are in church halls. Refrigeration grants let them take fresh food.</p><table><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Most pantries here are in church halls. Refrigeration grants let them take fresh food.</p><table><caption>Partner sites and market stops, Garrick County</caption><tbody><tr><th scope="row">Partner sites</th><td>21</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -1230,7 +1230,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Home to a third of our Senior Box members and nine of the backpack schools.</p><table><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
+                              value: '<p>Home to a third of our Senior Box members and nine of the backpack schools.</p><table><caption>Partner sites and market stops, Meridian County</caption><tbody><tr><th scope="row">Partner sites</th><td>31</td></tr><tr><th scope="row">Market stops a month</th><td>3</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -1328,7 +1328,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>It has the fewest partners, so it gets the most market stops, one or two every week.</p><table><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
+                              value: '<p>It has the fewest partners, so it gets the most market stops, one or two every week.</p><table><caption>Partner sites and market stops, Sutter County</caption><tbody><tr><th scope="row">Partner sites</th><td>18</td></tr><tr><th scope="row">Market stops a month</th><td>7</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -
@@ -1426,7 +1426,7 @@ default:
                               value: true
                           pb_content_body:
                             -
-                              value: '<p>Our second warehouse keeps the eastern routes short. Neighbors here saved their own stop.</p><table><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
+                              value: '<p>Our second warehouse keeps the eastern routes short. Neighbors here saved their own stop.</p><table><caption>Partner sites and market stops, Wexford County</caption><tbody><tr><th scope="row">Partner sites</th><td>23</td></tr><tr><th scope="row">Market stops a month</th><td>6</td></tr></tbody></table>'
                               format: fw_full
                           pb_content_link:
                             -

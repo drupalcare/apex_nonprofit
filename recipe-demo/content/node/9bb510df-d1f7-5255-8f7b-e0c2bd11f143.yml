@@ -22,7 +22,7 @@ default:
       value: 'Sort Night at the Foundry Road warehouse'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -153,7 +153,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<table><tbody><tr><th scope="row">When</th><td>Every Thursday</td></tr><tr><th scope="row">Time</th><td>6 to 8 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Cost</th><td>None, just your time</td></tr><tr><th scope="row">Wear</th><td>Closed shoes</td></tr><tr><th scope="row">Bring</th><td>A friend, if you like</td></tr></tbody></table>'
+                      value: '<table><caption>Sort Night shift details</caption><tbody><tr><th scope="row">When</th><td>Every Thursday</td></tr><tr><th scope="row">Time</th><td>6 to 8 pm</td></tr><tr><th scope="row">Where</th><td>Foundry Road warehouse</td></tr><tr><th scope="row">Cost</th><td>None, just your time</td></tr><tr><th scope="row">Wear</th><td>Closed shoes</td></tr><tr><th scope="row">Bring</th><td>A friend, if you like</td></tr></tbody></table>'
                       format: fw_full
                   pb_content_link:
                     -

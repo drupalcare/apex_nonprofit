@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 8f76154d-d067-44c2-a0c6-877afb0638ef
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_letter/confirmation
+  alias:
+    -
+      value: /form/fw-letter/confirmation
+  status:
+    -
+      value: true

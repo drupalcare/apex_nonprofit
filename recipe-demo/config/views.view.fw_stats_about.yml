@@ -122,7 +122,7 @@ display:
           exclude: false
           alter:
             alter_text: true
-            text: '<div class="vvj-media">{{ image }}</div><p class="vvj-back-text">{{ summary }}</p>'
+            text: '<div class="vvj-media">{{ image }}</div><div class="vvj-back-text">{{ summary }}</div>'
           element_class: ''
           element_default_classes: false
           hide_empty: false

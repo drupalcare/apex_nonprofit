@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 3171bfb1-5c67-4d72-b6d4-a6a8ab493b78
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_volunteer/confirmation
+  alias:
+    -
+      value: /form/fw-volunteer/confirmation
+  status:
+    -
+      value: true

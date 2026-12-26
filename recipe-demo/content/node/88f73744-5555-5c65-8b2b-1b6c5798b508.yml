@@ -23,10 +23,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Denise and the Friday bag'
+      value: 'Denise and the Friday bag (Sample)'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>What a bag of food in a school backpack changed at one kitchen table.</p><ul><li>Drawing: outside the pantry</li><li><strong>Sample story, invented neighbor</strong></li></ul>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -137,9 +131,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Denise Carver works nights as a home health aide in Calhoun County. In February her hours were cut, and the same week the rent was due. She did the sums twice. There was enough for the rent or for groceries, and not for both.</p><p>The pantry on Beckwith Avenue stays open late for people who work nights, so there was nothing to stop her going. She drove there after a shift and parked across the road with the engine off. The lights were on, and people were coming out with bags.</p><p>She watched the door for twenty minutes. Then she went in, and nobody asked her for proof of anything.</p>'
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>I have never asked anybody for anything in my life. I sat in the car outside that pantry for twenty minutes before I went in.</p>'
@@ -251,9 +239,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -270,9 +255,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The pantry kept dinner on the table. The Friday bag did something else.</p><p>It came home in a school backpack, packed so a child could open it alone, and it looked like any other backpack on the bus. Both children ate, and neither of them had to explain it to a friend.</p><p>The backpacks began at this pantry. Today 4,200 students in 42 schools carry one home.</p>'
@@ -314,9 +296,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_carousel_body:
                     -
                       entity:
@@ -333,9 +312,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Her hours at work were cut. The pantry on Beckwith Avenue was open late, and it was a hard door to walk through.</p>'
@@ -376,9 +352,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A bag of food came home in the school backpack, and both of her children ate a hot dinner.</p>'
@@ -419,9 +392,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Denise holds one of the two board seats kept for people who have used our services.</p>'
@@ -543,9 +513,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -562,9 +529,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_title:
                     -
                       value: 'More stories'
@@ -596,9 +560,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Ashford County'
@@ -626,9 +587,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Fresh Rescue'
@@ -656,9 +614,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Wexford County'
@@ -686,9 +641,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Benefits Navigation'
@@ -716,9 +668,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'What we learned'
@@ -747,9 +696,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_nonprofit:nonprofit-story-walter-a397eb'
@@ -825,9 +771,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -844,9 +787,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Ninety dollars sends food home with one student every Friday of the school year.</p>'

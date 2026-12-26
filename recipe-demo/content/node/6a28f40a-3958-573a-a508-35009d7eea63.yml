@@ -23,10 +23,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'The stop that nearly closed'
+      value: 'The stop that nearly closed (Sample)'
   created:
     -
-      value: 1797227666
+      value: 1798175411
   promote:
     -
       value: false
@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Two hundred neighbors signed a page, and the Mobile Market kept coming.</p><p>Sample story, invented neighbors</p>'
@@ -118,9 +115,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -137,9 +131,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>The stop on the edge of town was one of the smallest on the route. On paper, few people signed in there, because most walked up and took their food without writing a name.</p><p>When the route was being reviewed, that stop was marked for closing. A neighbor who walked there every month heard about it at the counter, and she took a page and a pen.</p>'
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<blockquote><p>We did not sign in because nobody asked us to. We were there every time.</p></blockquote><p>A neighbor, Wexford County</p>'
@@ -245,9 +233,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -264,9 +249,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Two hundred neighbors signed the page in a week. The crew took it to the next review, and the stop stayed on the route.</p><p>Since then every route review counts the people who take food at each stop, and not only the names on the sheet. Wexford now has six market stops a month, and the depot on Route 9 keeps the eastern routes short.</p>'
@@ -308,9 +290,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_carousel_body:
                     -
                       entity:
@@ -327,9 +306,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A route review marked the small stop for closing, because the sign-in sheet showed few names.</p>'
@@ -370,9 +346,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>A neighbor carried a page and a pen to the counter, and two hundred people signed it.</p>'
@@ -413,9 +386,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The truck still comes, and every stop now counts the people who take food, and not only the names on the sheet.</p>'
@@ -537,9 +507,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'More stories'
@@ -574,9 +541,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Calhoun County'
@@ -604,9 +568,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Ashford County'
@@ -634,9 +595,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Fresh Rescue'
@@ -664,9 +622,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'Benefits Navigation'
@@ -694,9 +649,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_title:
                     -
                       value: 'What we learned'
@@ -724,9 +676,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -743,9 +692,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Two hundred names kept a truck coming. See how every stop is counted.</p>'
