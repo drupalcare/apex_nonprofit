@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_nonprofit_scheme
-label: apex_nonprofit_scheme
+label: 'APEX Nonprofit'
 description: ''
 weight: 0
 created: 1797227821
