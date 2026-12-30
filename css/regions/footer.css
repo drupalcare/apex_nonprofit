@@ -41,7 +41,8 @@
   .hx-sc-menu-block-nav-help .apex-menu__link {
     inline-size: fit-content;
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
-    padding: 0;
+    margin-inline: calc(-1 * var(--apex-px8));
+    padding: 0 var(--apex-px8);
     text-decoration-line: underline;
   }
 

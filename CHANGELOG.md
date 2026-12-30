@@ -17,3 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Composer now requires the stable releases of APEX, APEX Builder, APEX Theme, Paragraphs Bundles, Selectify, Utilikit and Field Group, so a site with stable minimum stability can install the theme.
 - The color scheme is listed by its name, "APEX Nonprofit", instead of its machine name.
+
+### Fixed
+
+- Menu links have space on the left and right of the text on hover, so the hover background no longer touches the text.

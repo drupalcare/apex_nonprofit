@@ -42,12 +42,14 @@
 
     .hx-sc-main-menu .apex-menu__link {
       min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+      margin-inline: calc(-1 * var(--apex-px8));
       padding-block: 0;
-      padding-inline: 0;
+      padding-inline: var(--apex-px8);
       line-height: var(--apex-leading-base);
     }
 
     .hx-sc-main-menu .hx-sc-menu-give {
+      margin-inline: 0;
       padding-block: var(--apex-px4);
       padding-inline: calc(var(--apex-px24) - var(--apex-px2));
     }
