@@ -30,6 +30,99 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_nonprofit_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about-this-design
+              /about-us-our-mission
+              /contact
+              /events
+              /events/benefits-front-desk
+              /events/hunger-study-briefing
+              /events/long-table-supper
+              /events/thursday-sort-night
+              /events/volunteer-orientation
+              /financials-and-accountability
+              /find-help-services-near-you
+              /get-involved
+              /leadership-and-board
+              /leadership-and-board/denise-carver
+              /leadership-and-board/marcus-webb
+              /leadership-and-board/rosa-ibarra
+              /locations/beckwith-avenue-pantry
+              /locations/foundry-road-warehouse
+              /locations/route-9-depot
+              /news-and-stories
+              /news/benefits-forms
+              /news/fiscal-year-2026-numbers
+              /news/fresh-start-closed
+              /news/scam-warning
+              /newsletter
+              /our-impact
+              /our-work-programs
+              /programs/benefits-navigation
+              /programs/community-pantry-network
+              /programs/culinary-corps
+              /programs/food-helpline
+              /programs/fresh-rescue
+              /programs/mobile-market
+              /programs/refrigeration-grants
+              /programs/senior-box
+              /programs/weekend-backpack
+              /search
+              /sitemap
+              /stories/a-program-we-closed
+              /stories/denise-carver
+              /stories/marta
+              /stories/tomatoes-at-6am
+              /stories/walter-pruitt
+              /stories/wexford-stop
+              /take-action-advocacy
+              /user/login
+              /volunteer
+              /ways-to-give
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Nonprofit Theme Demo | APEX Nonprofit'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Nonprofit: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_nonprofit/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_nonprofit/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_location:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_article:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Article (card layout) on the APEX Nonprofit site: browse the full list and open any entry to read it in full.'

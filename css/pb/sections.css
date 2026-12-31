@@ -1340,7 +1340,7 @@ body:not(.hx-pg-home) .apex-page .apex-main .paragraphs-bundles.hx-sc-features-t
   border: 0;
 }
 
-body:not(.hx-pg-home) .apex-page .apex-main .pb-pattern-agenda-track.pb-pattern-agenda-track {
+body:not(.hx-pg-home) .apex-page .apex-main :is(.hx-sc-band-accordion-agenda, .hx-it-content-page-event-detail-steps-event-i1) .pb-pattern-agenda-track.pb-pattern-agenda-track {
   display: none;
 }
 

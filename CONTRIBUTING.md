@@ -7,8 +7,8 @@ in the public queue.
 
 ## Where a change belongs
 
-- This theme: the nonprofit look, the page order in
-  `partials/_composition.html.twig` and the two components.
+- This theme: the nonprofit look, the color scheme, the page styles, the
+  templates in `templates/` and the two recipes.
 - [apex_theme](https://www.drupal.org/project/apex_theme): page structure,
   regions and shared templates. If an issue shows with APEX Theme alone,
   report it there.
@@ -29,7 +29,7 @@ in the public queue.
 ```sh
 phpcs --standard=phpcs.xml .
 phpstan analyse -c phpstan.neon
-twig-cs-fixer lint templates/ partials/
+twig-cs-fixer lint templates/
 ```
 
 Check the file count as well as the exit code: phpcs exits 0 when it read no
@@ -40,4 +40,3 @@ files.
 - [ ] phpcs and phpstan pass, with a file count above zero
 - [ ] the change belongs in this theme, not in `apex_theme` or an APEX module
 - [ ] no new hardcoded color, length, duration or opacity
-- [ ] a change to the page order has a test in `tests/`

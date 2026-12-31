@@ -116,6 +116,7 @@
           const lang = document.documentElement.lang || '';
           const labelIdle = Drupal.t('Listen to this page');
           const labelActive = Drupal.t('Pause reading');
+          const labelPaused = Drupal.t('Resume reading');
 
           const bar = document.createElement('div');
           bar.className = 'apex-nonprofit-listen';
@@ -151,7 +152,6 @@
             state = next;
             if (state === 'idle') {
               toggle.textContent = labelIdle;
-              toggle.removeAttribute('aria-pressed');
               // Keep keyboard focus on a visible control.
               const hadFocus = document.activeElement === stop;
               stop.hidden = true;
@@ -160,17 +160,15 @@
               }
               return;
             }
-            toggle.textContent = labelActive;
-            toggle.setAttribute(
-              'aria-pressed',
-              state === 'paused' ? 'true' : 'false',
-            );
+            toggle.textContent = state === 'paused' ? labelPaused : labelActive;
             stop.hidden = false;
           }
 
           function finish() {
             run += 1;
             synth.cancel();
+            // cancel() leaves a paused voice paused; resume() clears that.
+            synth.resume();
             showState('idle');
           }
 
@@ -208,6 +206,8 @@
             }
             run += 1;
             synth.cancel();
+            // cancel() leaves a paused voice paused; resume() clears that.
+            synth.resume();
             showState('playing');
             speak(chunks, 0, run);
           }

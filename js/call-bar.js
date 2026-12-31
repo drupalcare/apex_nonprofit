@@ -84,22 +84,30 @@
 
           let scrolledPast = false;
           const update = () => {
-            const show = media.matches && scrolledPast;
+            // A focused link stays, so keyboard focus is never lost.
+            const show =
+              media.matches &&
+              (scrolledPast || bar.contains(document.activeElement));
             bar.hidden = !show;
             document.documentElement.classList.toggle(SHOWN_CLASS, show);
           };
 
           // Shown only once the link has left the screen at the top, never
-          // before the visitor has reached it.
+          // before the visitor has reached it. A link in a closed panel has
+          // no height and does not count.
           const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
+              const box = entry.boundingClientRect;
               scrolledPast =
-                !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
+                !entry.isIntersecting && box.height > 0 && box.bottom <= 0;
             });
             update();
           });
           observer.observe(source);
           media.addEventListener('change', update);
+          bar.addEventListener('focusout', () => {
+            window.requestAnimationFrame(update);
+          });
         },
       );
     },
